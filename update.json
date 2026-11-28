@@ -1,10 +1,10 @@
 {
     "channel": "beta",
-    "versionCode": 148,
-    "versionName": "2.7.0-beta47",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta47/OriginOS-Studio-2.7.0-beta47.apk",
+    "versionCode": 149,
+    "versionName": "2.7.0-beta48",
+    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta48/OriginOS-Studio-2.7.0-beta48.apk",
     "apkSizeBytes": 4727288,
     "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
     "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/beta/catalog.json",
-    "changelog": "• **Строгое сохранение текущих обоев экрана блокировки с виджетами и AOD (`VivoPreviewLauncher`, `VivoFullThemeBuilder`, `VivoLockscreenEngine`):** полностью удалена генерация подменных градиентов `default_lock_wallpaper.png` / `default_wallpaper.png` в контейнере AOD, добавлена автоматическая установка режима «Текущие» (`<Wallpaper/>`) при выборе живых виджетов и пресетов `.kwgt`, а также очистка `content/wallpaper` при сохранении пользовательских обоев — статические и живые обои экрана блокировки больше не заменяются.\n• **Стабильные живые виджеты на экране блокировки без вылетов (`StudioLockWidgetHostView`, `OriginAutoApplyService`):** устранена ошибка `NullPointerException` в `FrameLayout.onMeasure`, добавлен `FLAG_SHOW_WHEN_LOCKED` и точный фильтр экрана ввода пароля на Android 16 / OriginOS 7.\n• **Гармоничный виджет и часы на Always-On Display (`VivoAodEngine`):** нативная заставка AOD (стиль `353`) с реактивным удержанием через `AODContentProvider` и выверенной карточкой выбранного виджета под индикатором заряда."
+    "changelog": "• **Синхронизация обоев экрана блокировки с текущими обоями рабочего стола (`VivoFullThemeBuilder`, `VivoLockscreenEngine`, `LockscreenWidgetHostManager`):** устранена проблема, при которой в отдельном системном слоте `FLAG_LOCK` оставалась старая посторонняя картинка от прошлых тем; теперь при применении виджетов и режима «Текущие» экран блокировки синхронизируется с вашими актуальными обоями рабочего стола 1:1 в полном нативном разрешении дисплея (живые обои остаются прозрачными и не затрагиваются).\n• **Корректная палитра Material You для виджетов экрана блокировки:** обновление системного слота `FLAG_LOCK` выравнивает динамические цвета системных и сторонних виджетов (включая Календарь) под реальные обои пользователя.\n• **Автоматическое поддержание синхронности при смене обоев (`OriginAutoApplyService`):** при смене статических обоев рабочего стола фоновая служба автоматически обновляет слот экрана блокировки в режиме «Текущие»."
 }
