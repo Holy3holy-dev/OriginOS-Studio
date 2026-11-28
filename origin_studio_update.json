@@ -1,0 +1,11 @@
+{
+  "channel": "global",
+  "packageName": "rk.android.app.themedicons.vivo.global",
+  "versionCode": 135,
+  "versionName": "1.3.14",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-v1.3.14/OriginOS-Studio-Global-1.3.14.apk",
+  "apkSizeBytes": 4874759,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global/catalog.json",
+  "changelog": "• [Светлые 3D-глифы в стеклянных темах Super26 / Xiaomi .mtz и библиотека импортированных наборов] Устранён баг, из-за которого чёрный объектив камеры или отверстие шестерёнки в центре 3D-иконок сбивали анализатор пака на тёмно-серый цвет (#383B42) для непокрытых приложений и Google G; добавлена поддержка вложенных модулей `icons` Xiaomi .mtz с первым файлом `theme_values.xml` и постоянная библиотека импортированных наборов в окне «Выбор пакета иконок» (свободное переключение между паками и возврат без потери прозрачности);\n• [Подлинный запуск перекрашенного ярлыка SberPay без ошибки «По ссылке ничего не нашлось»] Удалена подстановка синтетических URI, вызывавших ошибку роутинга СберБанка; запуск замаскированных ярлыков переведён на системный `ShortcutService` (`LauncherApps.startShortcut` / `getShortcutIntent`) с разрешением Background Activity Launch для Android 14–16 и автопоиском актуального ID ярлыка;\n• [Кастомные иконки и перекрас обновлённого Google Gemini и Chrome Beta] Добавлены актуальные системные алиасы для нового Google Gemini (`Robin` / `BardEntryPointActivity`) и каналов `Chrome Beta / Dev / Canary`, а в тёмных карточных APK-иконпаках у непокрытых приложений автоматически очищается белая адаптивная подложка;\n• [Полный улучшенный английский перевод интерфейса (EN)] Полностью переведён и вычитан весь интерфейс приложения, включая все карточки, диалоги, тосты, пресеты и уведомления."
+}
