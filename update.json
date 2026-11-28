@@ -1,0 +1,11 @@
+{
+  "channel": "global",
+  "packageName": "rk.android.app.themedicons.vivo.global",
+  "versionCode": 134,
+  "versionName": "1.3.13",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-v1.3.13/OriginOS-Studio-Global-1.3.13.apk",
+  "apkSizeBytes": 4854279,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global/catalog.json",
+  "changelog": "• [Идеальные полупрозрачные стеклянные темы Xiaomi .mtz / Vivo .itz без белых квадратов] Устранён баг (на примере темы Super26 и любых стеклянных паков), из-за которого непокрытые приложения и значки Google превращались в глухие белые квадраты: сохраняется реальный альфа-канал стекла с хрустальным ободком, отсекаются шаблонные белые подложки #FFFFFF и сплошные белые маски MIUI, а глифы на прозрачном стекле остаются светлыми и читаемыми;\n• [Исправлен мгновенный запуск перекрашенного ярлыка SberPay и банковских диплинков] Устранена блокировка Android 15 Background Activity Launch в StudioShortcutProxyActivity и потеря замаскированных URI из dumpsys shortcut (dat=sberbankonline:...): добавлено автоматическое восстановление проверенного диплинка SberPay и экранной Activity бесконтактной оплаты (включая уже закреплённые на рабочем столе ярлыки);\n• [Покраска и кастомные иконки для Google Gemini, Переводчика и Authenticator + исправленный умный импорт .mtz] Сохранены исправления точного списка 27 пакетов VivoTheme и разделения requestCode 8111."
+}
