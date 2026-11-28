@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 219,
+  "versionName": "1.4.0-beta19",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b19/OriginOS-Studio-Global-Beta-1.4.0-beta19.apk",
+  "apkSizeBytes": 4899335,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 19 • Исправлены стеклянные 3D-темы Xiaomi .mtz / Vivo .itz (Super26) и переключение паков туда-обратно] Устранена проблема бледных/тёмно-серых глифов на непокрытых приложениях и значке Google G в стеклянных 3D-темах (где чёрный объектив камеры в центре сбивал детектор тона), исправлен парсер модулей `icons` в Xiaomi `.mtz` с `theme_values.xml` первым файлом и добавлена постоянная библиотека импортированных `.itz / .mtz` наборов прямо в диалоге выбора иконпаков для возврата любого пака в 1 касание;\n• [BETA 19 • Исправлен ярлык SberPay без шторки «По ссылке ничего не нашлось»] Удалена подстановка синтетических URI в банковский DeepLinkActivity; закреплённые и динамические ярлыки запускаются напрямую через системный ShortcutService (`LauncherApps.startShortcut` / `getShortcutIntent`) с разрешением BAL на Android 14–16 и автопоиском актуального ID ярлыка;\n• [BETA 19 • Покраска обновлённого Google Gemini и Chrome Beta в любых паках] Добавлены канонические алиасы и защита от фильтрации для новых компонентов Google Gemini (`bard` / `robin`) и Chrome Beta/Dev/Canary, а в тёмных карточных APK-иконпаках добавлена автоочистка белых адаптивных подложек;\n• [BETA 19 • Improved Full English Localization] Complete, natural English translation across all Studio tabs, Beta Engine, App Shortcuts Themer, 1×1 Icon Widgets, Setups, Wireless Debugging, and Online Catalog."
+}
