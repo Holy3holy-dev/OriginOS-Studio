@@ -1,10 +1,10 @@
 {
     "channel": "beta",
-    "versionCode": 151,
-    "versionName": "2.7.0-beta50",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta50/OriginOS-Studio-2.7.0-beta50.apk",
-    "apkSizeBytes": 4731384,
+    "versionCode": 152,
+    "versionName": "2.7.0-beta51",
+    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta51/OriginOS-Studio-2.7.0-beta51.apk",
+    "apkSizeBytes": 4735480,
     "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
     "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/beta/catalog.json",
-    "changelog": "• **Устранён вылет при перетаскивании и изменении размера виджетов в редакторе (`LockscreenWidgetHostManager`):** исправлен `NullPointerException` в `FrameLayout.onMeasure`, возникавший из-за синхронного вызова `removeAllViews()` во время активного `dispatchTouchEvent` при перетаскивании карточки виджета и движении ползунков ширины/высоты; теперь геометрия и значения ползунков обновляются плавно на месте без разрушения дерева `View`.\n• **Мгновенный показ виджетов при включении экрана и синхронизация обоев (`OriginAutoApplyService`, `VivoFullThemeBuilder`):** прогретые поверхности без пересоздания `SurfaceControl` и точное согласование с вашими текущими обоями рабочего стола."
+    "changelog": "• **Удобное интерактивное перетаскивание и масштабирование виджетов KWGT (`KwgtLockscreenConverter`):** в диалоге «⌚ Живой виджет KWGT на экран блокировки» добавлен интерактивный макет смартфона в пропорциях вашего экрана — перетаскивайте виджет одним пальцем в любое место (`X: 10..90%`, `Y: 6..86%`) и плавно меняйте размер щипком двумя пальцами (`45..185%`) с наглядной рамкой выделения и синхронным движением ползунков.\n• **Плавный рендер 60–120 FPS без вылетов и тормозов:** слои, PNG-битмапы и шрифты пресета `.kwgt` предзагружаются один раз при открытии редактора и рисуются в единый переиспользуемый буфер без лишних аллокаций памяти."
 }
