@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 220,
+  "versionName": "1.4.0-beta20",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b20/OriginOS-Studio-Global-Beta-1.4.0-beta20.apk",
+  "apkSizeBytes": 4915719,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 20 • Восстановлен перекрас Google и капсулы 2×1 YouTube на iQOO Z10R + Google Gemini] Восстановлена активация системного RRO палитры Vivo (`theme_custom_system_color_mode = 2` + `theme_custom_primary_color`) даже после сброса на стандартную тему, сэмплирование бело-серых APK-иконпаков (`MONOCHROMATIC`) и одиночный чистый импульс `0 -> 1` без конкурирующих таймеров; исправлена покраска значка и капсул Google Gemini (`bard` и активности `robin` внутри Google App) во всех режимах включая Гибридный режим Beta;\n• [BETA 20 • Кристально-белые глифы и самовосстановление стеклянных тем Super26 (.mtz / .itz)] На полупрозрачном стекле глифы непокрытых приложений и Google G всегда рендерятся ярко-белыми (`Tone 96`), а ранее сохранённые в библиотеке стеклянные паки автоматически очищаются от старых тёмно-серых фоллбэков и сохраняют прозрачность при любых переключениях между наборами;\n• [BETA 20 • Крупный максимальный размер 140% (234 px) без потери антиалиасинг-кромки] На масштабе 140% возвращён полный диаметр значков `234 px` (с сохранением чистого поля 3 px от краёв холста `240×240`, чтобы не возникали «огрызки» и баг скругления при сворачивании);\n• [BETA 20 • Штатная работа ярлыка бесконтактной оплаты SberPay] Прокси-активность переведена в полностью изолированную задачу (`singleInstance` + `taskAffinity=\"\"`, окно Студии больше никогда не всплывает при оплате), а демон `uid 2000` извлекает подлинный `Intent` ярлыка со всеми экстрами банка и запускает экран оплаты напрямую без блокировок BAL;\n• [BETA 20 • Полный английский перевод всего приложения] Переведены все 190 всплывающих уведомлений, диалоги, уведомления беспроводной отладки, карточки онлайн-каталога и виджеты."
+}
