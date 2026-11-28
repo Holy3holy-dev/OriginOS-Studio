@@ -1,10 +1,10 @@
 {
     "channel": "beta",
-    "versionCode": 149,
-    "versionName": "2.7.0-beta48",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta48/OriginOS-Studio-2.7.0-beta48.apk",
-    "apkSizeBytes": 4727288,
+    "versionCode": 150,
+    "versionName": "2.7.0-beta49",
+    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta49/OriginOS-Studio-2.7.0-beta49.apk",
+    "apkSizeBytes": 4731384,
     "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
     "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/beta/catalog.json",
-    "changelog": "• **Синхронизация обоев экрана блокировки с текущими обоями рабочего стола (`VivoFullThemeBuilder`, `VivoLockscreenEngine`, `LockscreenWidgetHostManager`):** устранена проблема, при которой в отдельном системном слоте `FLAG_LOCK` оставалась старая посторонняя картинка от прошлых тем; теперь при применении виджетов и режима «Текущие» экран блокировки синхронизируется с вашими актуальными обоями рабочего стола 1:1 в полном нативном разрешении дисплея (живые обои остаются прозрачными и не затрагиваются).\n• **Корректная палитра Material You для виджетов экрана блокировки:** обновление системного слота `FLAG_LOCK` выравнивает динамические цвета системных и сторонних виджетов (включая Календарь) под реальные обои пользователя.\n• **Автоматическое поддержание синхронности при смене обоев (`OriginAutoApplyService`):** при смене статических обоев рабочего стола фоновая служба автоматически обновляет слот экрана блокировки в режиме «Текущие»."
+    "changelog": "• **Мгновенный показ виджетов при включении экрана и бесшовная разблокировка (`OriginAutoApplyService`):** устранена задержка появления виджетов (~0,6 с) после нажатия кнопки питания за счёт прямого `DisplayListener` и прогретых графических поверхностей без пересоздания `SurfaceControl`, а также полностью убрано зависание виджетов блокировки поверх иконок рабочего стола во время анимации разблокировки.\n• **Точное совпадение ночного затемнения и кадрирования обоев (`VivoFullThemeBuilder`):** при активном системном режиме «Затемнение обоев в тёмном режиме» (`dimming_wallpaper_at_darkui_mode = 1`) фон экрана блокировки получает ту же яркость `0.866`, что и рабочий стол OriginOS, исключая скачок яркости при свайпе вверх."
 }
