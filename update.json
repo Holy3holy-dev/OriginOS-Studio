@@ -1,0 +1,11 @@
+{
+  "channel": "global",
+  "packageName": "rk.android.app.themedicons.vivo.global",
+  "versionCode": 133,
+  "versionName": "1.3.12",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-v1.3.12/OriginOS-Studio-Global-1.3.12.apk",
+  "apkSizeBytes": 4850183,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global/catalog.json",
+  "changelog": "• [Исправлен умный импорт тем Xiaomi .mtz / Vivo .itz на вкладке «Студия»] Устранена коллизия кода запроса 8110 между импортом архива темы и созданием ярлыков приложений (ошибка «Приложение не вернуло адрес ярлыка»);\n• [Покраска и кастомные иконки для Google Gemini, Переводчика и Authenticator] Список системно заблокированных пакетов синхронизирован строго с 27 пакетами VivoTheme.mGooglePackageNameList глобальной прошивки: Gemini (com.google.android.apps.bard), Google Переводчик и Authenticator окрашиваются во всех стилях Студии (включая тёмный AMOLED с цветными логотипами) и принимают авторские иконки из любых сторонних паков;\n• [Крупные папки 1×1 / 2×1, перекрас 27 GMS-пакетов и ровные 1×1 виджеты] Сохранены разблокировка встроенного режима папок, системный вотчдог перекраса Google и адаптивный холст виджетов иконок 1×1."
+}
