@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 217,
+  "versionName": "1.4.0-beta17",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b17/OriginOS-Studio-Global-Beta-1.4.0-beta17.apk",
+  "apkSizeBytes": 4874759,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 17 • Покраска и кастомные иконки для Google Gemini, Переводчика и Authenticator] Список системно заблокированных пакетов синхронизирован строго с 27 пакетами VivoTheme.mGooglePackageNameList глобальной прошивки: Gemini (com.google.android.apps.bard), Google Переводчик и Authenticator больше не вырезаются из .itz и снова полноценно окрашиваются во всех стилях Студии (включая тёмный AMOLED с цветными логотипами и DynamicSystemTintEngine), а также принимают авторские иконки из любых сторонних паков;\n• [BETA 17 • Исправлен умный импорт тем Xiaomi .mtz / Vivo .itz на вкладке «Студия»] Устранена коллизия кода запроса 8110 между импортом архива темы и созданием ярлыков приложений (ошибка «Приложение не вернуло адрес ярлыка»);\n• [Из BETA 16 • Без выбросов на рабочий стол, без гонок таймеров и 100% перекрас 27 GMS-пакетов] Сохранены все исправления иерархии фокуса, очереди синхронизации, разрыва самопетли LiveThemeSyncService и нативного перекраса всех 27 заблокированных GMS-приложений Google."
+}
