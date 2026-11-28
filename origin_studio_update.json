@@ -1,10 +1,10 @@
 {
     "channel": "beta",
-    "versionCode": 147,
-    "versionName": "2.7.0-beta46",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta46/OriginOS-Studio-2.7.0-beta46.apk",
+    "versionCode": 148,
+    "versionName": "2.7.0-beta47",
+    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta47/OriginOS-Studio-2.7.0-beta47.apk",
     "apkSizeBytes": 4727288,
     "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
     "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/beta/catalog.json",
-    "changelog": "• **Стабильные живые виджеты на экране блокировки без вылетов (`StudioLockWidgetHostView`, `OriginAutoApplyService`):** исправлена ошибка `NullPointerException` в `FrameLayout.onMeasure` при добавлении сторонних и системных виджетов Android с нулевым стартовым макетом `initialLayout`, добавлена тема `Theme_DeviceDefault_DayNight`, исключён перехват живого `AppWidgetHostView` окном предпросмотра, а для живого слоя на Android 16 / OriginOS 7 включён `FLAG_SHOW_WHEN_LOCKED` и точный фильтр экрана ввода пароля.\n• **Сохранение текущих системных обоев экрана блокировки по умолчанию («Текущие»):** при применении локскрина, живых виджетов и полной темы текущие статические и живые обои экрана блокировки теперь сохраняются нетронутыми (`<Wallpaper/>`), а макеты предпросмотра в Студии отображают реальные активные обои устройства.\n• **Гармоничный виджет и часы на Always-On Display (`VivoAodEngine`, `VivoPreviewLauncher`):** автоматическая сборка и двухэтапное применение нативного пакета заставки AOD (`com.vivo.nightpearl`, стиль `353`) с реактивным удержанием через штатный `AODContentProvider` и выверенной энергосберегающей карточкой выбранного виджета под системным индикатором заряда без наложений."
+    "changelog": "• **Строгое сохранение текущих обоев экрана блокировки с виджетами и AOD (`VivoPreviewLauncher`, `VivoFullThemeBuilder`, `VivoLockscreenEngine`):** полностью удалена генерация подменных градиентов `default_lock_wallpaper.png` / `default_wallpaper.png` в контейнере AOD, добавлена автоматическая установка режима «Текущие» (`<Wallpaper/>`) при выборе живых виджетов и пресетов `.kwgt`, а также очистка `content/wallpaper` при сохранении пользовательских обоев — статические и живые обои экрана блокировки больше не заменяются.\n• **Стабильные живые виджеты на экране блокировки без вылетов (`StudioLockWidgetHostView`, `OriginAutoApplyService`):** устранена ошибка `NullPointerException` в `FrameLayout.onMeasure`, добавлен `FLAG_SHOW_WHEN_LOCKED` и точный фильтр экрана ввода пароля на Android 16 / OriginOS 7.\n• **Гармоничный виджет и часы на Always-On Display (`VivoAodEngine`):** нативная заставка AOD (стиль `353`) с реактивным удержанием через `AODContentProvider` и выверенной карточкой выбранного виджета под индикатором заряда."
 }
