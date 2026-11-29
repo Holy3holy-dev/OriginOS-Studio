@@ -1,10 +1,10 @@
 {
     "channel": "beta",
-    "versionCode": 167,
-    "versionName": "2.7.0-beta63",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta63/OriginOS-Studio-2.7.0-beta63.apk",
-    "apkSizeBytes": 6642487,
+    "versionCode": 168,
+    "versionName": "2.7.0-beta64",
+    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta64/OriginOS-Studio-2.7.0-beta64.apk",
+    "apkSizeBytes": 6650679,
     "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
     "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/beta/catalog.json",
-    "changelog": "• **Перенастройка виджетов прямо с рабочего стола OriginOS + живые формулы Kustom:**\n  – добавлена системная поддержка `reconfigurable` (кнопка «Изменить / Настроить» при удержании виджета на столе) и быстрый менеджер конкретного слота KWGT (смена `.kwgt`, масштаб `50–220%`, выравнивание, действие тапа и город погоды);\n  – подключены живые формулы Kustom для погоды и системы (`$wi(temp)$`, `$wi(flik)$`, `$wi(cond)$`, `$wi(loc)$`, `$wf(max/min)$`, `$bi(level/temp/charging)$`, `$rm(mfree/fsfree)$`, `$nc(wifi)$`).\n• **Визуальный редактор отдельной иконки:** в окне редактирования любого приложения добавлен наглядный выбор из 4 режимов с живыми мини-превью (`Авто`, `Гравюра`, `В рамке`, `Оригинал 1:1`).\n• **Новые разделы «Виджеты KWGT» и «Стили AOD» во вкладке «Каталог»:** готовые облачные `.kwgt` пресеты и стили Always-On Display (включая чистый холст «Без часов») в 1 касание."
+    "changelog": "• **Чёткие внутренние вырезы и защита значков от забеливания:**\n  – исправлено пропадание внутренних отверстий и глазниц (наклонённый 3D-квадрат Roblox теперь сохраняет сквозную квадратную дырочку, а мультяшные логотипы вроде Brawl Stars — прорезанные глазницы вместо полубелой пелены);\n  – убрано сплошное забеливание цветных щитов, шестиугольников и медальонов: теперь сохраняется аккуратный контур формы и чёткая внутренняя эмблема/надпись.\n• **Настройка виджетов со стола (`reconfigurable`), живые формулы Kustom, режимы отдельной иконки и разделы KWGT / AOD в Каталоге.**"
 }
