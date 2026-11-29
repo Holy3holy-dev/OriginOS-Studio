@@ -1,10 +1,10 @@
 {
     "channel": "beta",
-    "versionCode": 163,
-    "versionName": "2.7.0-beta59",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta59/OriginOS-Studio-2.7.0-beta59.apk",
+    "versionCode": 164,
+    "versionName": "2.7.0-beta60",
+    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta60/OriginOS-Studio-2.7.0-beta60.apk",
     "apkSizeBytes": 6617911,
     "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
     "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/beta/catalog.json",
-    "changelog": "• **Рабочее добавление виджетов из Студии в 1 клик (`JUMP_ORIGIN`):**\n  – добавлено системное разрешение `com.bbk.launcher2.permission.JUMP_ORIGIN`, благодаря которому нажатие на любой виджет в Студии сразу открывает родной экран OriginOS на этом виджете с кнопкой «Добавить комплект» (без пустых запросов подтверждения);\n  – полностью убраны ложные модальные окна про тумблер ярлыков рабочего стола.\n• **Исправлено отображение превью и поиск в «Комплектах Origin»:**\n  – очищен старый инкрементальный кэш ресурсов, подменявший превью заглушками, и подключены новые стеклянные HD-превью `preview_studio_v2_*` для всех 14 виджетов;\n  – обновлены подписи виджетов (`... • Студия`), чтобы они не обрезались в карточке и при этом сразу находились по запросу «студия» в поиске «Комплектов Origin»."
+    "changelog": "• **Исправлена отрисовка виджетов KWGT и Плеера на рабочем столе:**\n  – устранён сбой `InflateException` (вечная белая плашка загрузки на столе) в макетах `widget_origin_kwgt.xml` и `widget_origin_music.xml` путём замены базового `<View>` на разрешённый в `RemoteViews` `<FrameLayout>`.\n• **Рабочее добавление виджетов из Студии в 1 клик (`JUMP_ORIGIN`):**\n  – нажатие на любой виджет в Студии сразу открывает родной экран OriginOS на выбранном виджете с кнопкой «Добавить комплект» без лишних диалогов.\n• **Новые стеклянные HD-превью и поиск в «Комплектах Origin»:**\n  – сглаженные стеклянные превью `preview_studio_v2_*` для всех 14 виджетов и поиск по запросу «студия»."
 }
