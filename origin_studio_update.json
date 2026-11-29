@@ -1,10 +1,10 @@
 {
     "channel": "beta",
-    "versionCode": 153,
-    "versionName": "2.7.0-beta52",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta52/OriginOS-Studio-2.7.0-beta52.apk",
-    "apkSizeBytes": 4727288,
+    "versionCode": 154,
+    "versionName": "2.7.0-beta53",
+    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta53/OriginOS-Studio-2.7.0-beta53.apk",
+    "apkSizeBytes": 4731384,
     "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
     "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/beta/catalog.json",
-    "changelog": "• **Полностью удалён фоновый автоперекрас (`LiveThemeSyncService`, `LiveThemeBootReceiver`, `WallpaperService`):** из манифеста и служб убраны фоновая пересборка значков, мониторинг обоев/системных настроек, задачи `JobScheduler` и пробуждения при загрузке — тема меняется только тогда, когда вы сами нажимаете «Применить».\n• **Глубокая оптимизация расхода заряда батареи и аудит багов:**\n  – в `OriginAutoApplyService` отключён постоянный поток событий `TYPE_WINDOW_CONTENT_CHANGED` во всех приложениях (включается только на несколько секунд при нажатии «Применить» в Студии) и убран постоянный поминутный `ACTION_TIME_TICK`, когда на рабочем столе нет виджетов KWGT или экран выключен;\n  – в `StudioMediaListenerService` добавлена фильтрация только медиа-сессий, дебаунс и игнорирование уведомлений мессенджеров/загрузок и выключенного экрана;\n  – устранены утечка сокета `LocalFontItzServer` после установки шрифта, дублирование сетевых потоков в `OriginWeatherWidget` и удержание временных `Bitmap` при рендере карточек каталога."
+    "changelog": "• **Убрана анимация руки со стрелкой и боковая шторка смахивания на экране блокировки (`GalleryFeatureController` / `GalleryGuideView` в `com.vivo.effectengine`):** во все генерируемые экраны блокировки (пресеты Студии, нативные виджеты, `.kwgt` и `.mtz`) встроен невидимый маркер подавления боковой галереи смахивания — рука со стрелкой и полукруг с кисточкой справа больше не появляются на любом устройстве Vivo.\n• **Выровнена геометрия и типографика Always-On Display (`VivoAodEngine`):**\n  – композиция AOD строго отцентрирована по центральной оси чёрного экрана (`50%`), соосно сканеру отпечатка и системным значкам уведомлений, без переноса бокового сдвига с обоев;\n  – введён единый расчёт кегля, базовой линии заглавных цифр (`0..9`), оптического центрирования контуров глифов и естественной ширины ячейки под конденсированные и широкие шрифты;\n  – добавлена поддержка слитных 4-цифровых часов без двоеточия (`0837` / `HHmm`), исправлено распознавание строк даты под часами и убрано растягивание/лишняя рамка на чисто типографических часах."
 }
