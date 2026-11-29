@@ -1,10 +1,10 @@
 {
     "channel": "beta",
-    "versionCode": 166,
-    "versionName": "2.7.0-beta62",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta62/OriginOS-Studio-2.7.0-beta62.apk",
-    "apkSizeBytes": 6626103,
+    "versionCode": 167,
+    "versionName": "2.7.0-beta63",
+    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta63/OriginOS-Studio-2.7.0-beta63.apk",
+    "apkSizeBytes": 6642487,
     "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
     "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/beta/catalog.json",
-    "changelog": "• **Устранены пустые поля и потеря места на столе в виджетах KWGT:**\n  – исправлен расчёт портретных размеров слота (`OPTION_APPWIDGET_SIZES` / `MIN_WIDTH × MAX_HEIGHT` вместо альбомного `MAX_WIDTH`), из-за которого виджет сжимался вдвое и требовал растягивания до `4×4`;\n  – добавлена попиксельная авто-обрезка прозрачных полей отрендеренного `.kwgt` с плотным вписыванием на `98.5%` рамки, снят лимит `minResize` до `40×40 dp` (свободное сжатие рамки до `4×2`, `4×1`, `2×1`, `1×1`), расширен масштаб до `220%` и добавлено выравнивание (сверху / по центру / снизу).\n• **Истинно чёрный AMOLED (`#000000`) и чистые силуэты игр без белых кругов.**"
+    "changelog": "• **Перенастройка виджетов прямо с рабочего стола OriginOS + живые формулы Kustom:**\n  – добавлена системная поддержка `reconfigurable` (кнопка «Изменить / Настроить» при удержании виджета на столе) и быстрый менеджер конкретного слота KWGT (смена `.kwgt`, масштаб `50–220%`, выравнивание, действие тапа и город погоды);\n  – подключены живые формулы Kustom для погоды и системы (`$wi(temp)$`, `$wi(flik)$`, `$wi(cond)$`, `$wi(loc)$`, `$wf(max/min)$`, `$bi(level/temp/charging)$`, `$rm(mfree/fsfree)$`, `$nc(wifi)$`).\n• **Визуальный редактор отдельной иконки:** в окне редактирования любого приложения добавлен наглядный выбор из 4 режимов с живыми мини-превью (`Авто`, `Гравюра`, `В рамке`, `Оригинал 1:1`).\n• **Новые разделы «Виджеты KWGT» и «Стили AOD» во вкладке «Каталог»:** готовые облачные `.kwgt` пресеты и стили Always-On Display (включая чистый холст «Без часов») в 1 касание."
 }
