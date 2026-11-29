@@ -1,10 +1,10 @@
 {
     "channel": "beta",
-    "versionCode": 168,
-    "versionName": "2.7.0-beta64",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta64/OriginOS-Studio-2.7.0-beta64.apk",
-    "apkSizeBytes": 6650679,
+    "versionCode": 169,
+    "versionName": "2.7.0-beta65",
+    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta65/OriginOS-Studio-2.7.0-beta65.apk",
+    "apkSizeBytes": 6658871,
     "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
     "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/beta/catalog.json",
-    "changelog": "• **Чёткие внутренние вырезы и защита значков от забеливания:**\n  – исправлено пропадание внутренних отверстий и глазниц (наклонённый 3D-квадрат Roblox теперь сохраняет сквозную квадратную дырочку, а мультяшные логотипы вроде Brawl Stars — прорезанные глазницы вместо полубелой пелены);\n  – убрано сплошное забеливание цветных щитов, шестиугольников и медальонов: теперь сохраняется аккуратный контур формы и чёткая внутренняя эмблема/надпись.\n• **Настройка виджетов со стола (`reconfigurable`), живые формулы Kustom, режимы отдельной иконки и разделы KWGT / AOD в Каталоге.**"
+    "changelog": "• **Новый дополнительный стиль «Стекло iOS 26» (`Clear` / `Tinted`):**\n  – добавлен отдельным стилем рядом с классическим «Жидким стеклом» OriginOS: 5 подрежимов (`Авто Clear`, `Светлое Clear`, `Тёмное Clear`, `Тёмное + цвет`, `Цветное стекло`), двойной френелевский блик строго по контуру формы и литой 3D-стеклянный символ с верхней световой фаской.\n• **Плавный перекрас в стиле iOS 26:**\n  – радужный ползунок оттенка (`Hue 0°..360°`), ползунки насыщенности и глубины, быстрый забор оттенка с текущих обоев и переключатель фона значков (`Авто / Светлый / Тёмный`).\n• **Формы и скругление как в стоке Vivo OriginOS:**\n  – 4 визуальные ступени (`Строгий`, `Квадрат Vivo`, `Мягкий`, `Круг`) + плавный ползунок скругления углов `12%..50%`."
 }
