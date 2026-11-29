@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 221,
+  "versionName": "1.4.0-beta21",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b21/OriginOS-Studio-Global-Beta-1.4.0-beta21.apk",
+  "apkSizeBytes": 4919815,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 21 • Исправлена системная смена шрифтов (.ttf / VF / Emoji) на Global OriginOS] Устранён сброс локальной карты `disassembleApplyItems` (`0x73 -> 0x72`) в `ResBasePreview.c0(ThemeItem)` при приходе ответа `/v3/resource/details` (`style == null` вместо `\"whole\"` в `openLocalFontPreview`), из-за которого в приложении Тем всплывал тост `Applied` без реальной смены `VivoFont.ttf`; добавлены кольцевая ротация слотов шрифтов (`oos_font_ring_v2`), автообход закэшированных в БД слотов (`st == -3`) и неблокирующий `uiautomator` с поддержкой ручного нажатия `Apply`;\n• [BETA 21 • Отображение точной версии и канала сборки в верхней шапке на всех экранах] В закреплённую верхнюю панель всех разделов Студии добавлен индикатор `Global Beta • v1.4.0-beta21 (221)` для мгновенной идентификации версии на видеозаписях и скриншотах;\n• [Включает все улучшения BETA 20] Перекрас Google и `Gemini` (`bard`/`robin`) на `iQOO Z10R`, кристально-белые глифы и самовосстановление стеклянных тем `Super26`, крупный масштаб `140%` (`234 px`), изолированный запуск оплаты `SberPay` и 100% английская локализация."
+}
