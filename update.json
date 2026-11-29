@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 223,
+  "versionName": "1.4.0-beta23",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b23/OriginOS-Studio-Global-Beta-1.4.0-beta23.apk",
+  "apkSizeBytes": 4923911,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 23 • Полное восстановление перекраса значков Google и живого системного цвета Vivo] Восстановлен проверенный конвейер окрашивания защищённых приложений Google (`OriginStudioGoogleIcons` `FabricatedOverlay` + `ThemeIconManager` + `com.android.launcher3` / `compatMix` + `<originostheme>0</originostheme>` и чистый `description.xml` без подмены под стоковую тему `id=20`): приложения Google снова окрашиваются в точный цвет карточки и глифа выбранного набора значков (включая светлые паки `Material 3 White` в 100% максимальном размере) или живой системной палитры телефона Vivo, с полным сохранением полупрозрачных `.itz`/`.mtz` тем (`Super26`) и исправленного установщика шрифтов;\n• [Индикатор версии в верхней шапке] На всех экранах Студии отображается актуальный бейдж `Global Beta • v1.4.0-beta23 (223)`."
+}
