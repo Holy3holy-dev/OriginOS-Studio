@@ -1,10 +1,10 @@
 {
     "channel": "beta",
-    "versionCode": 164,
-    "versionName": "2.7.0-beta60",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta60/OriginOS-Studio-2.7.0-beta60.apk",
-    "apkSizeBytes": 6617911,
+    "versionCode": 165,
+    "versionName": "2.7.0-beta61",
+    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta61/OriginOS-Studio-2.7.0-beta61.apk",
+    "apkSizeBytes": 6622007,
     "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
     "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/beta/catalog.json",
-    "changelog": "• **Исправлена отрисовка виджетов KWGT и Плеера на рабочем столе:**\n  – устранён сбой `InflateException` (вечная белая плашка загрузки на столе) в макетах `widget_origin_kwgt.xml` и `widget_origin_music.xml` путём замены базового `<View>` на разрешённый в `RemoteViews` `<FrameLayout>`.\n• **Рабочее добавление виджетов из Студии в 1 клик (`JUMP_ORIGIN`):**\n  – нажатие на любой виджет в Студии сразу открывает родной экран OriginOS на выбранном виджете с кнопкой «Добавить комплект» без лишних диалогов.\n• **Новые стеклянные HD-превью и поиск в «Комплектах Origin»:**\n  – сглаженные стеклянные превью `preview_studio_v2_*` для всех 14 виджетов и поиск по запросу «студия»."
+    "changelog": "• **Истинно чёрный стиль значков AMOLED (`#000000`):**\n  – убран серо-синий градиент и размытое двоение контуров: подложка всех значков `1×1`, карточек и живых системных иконок теперь 100% чёрная OLED `#000000` с чётким контрастным символом выбранной палитры без сжатия сторонних значков в мини-квадрат.\n• **Исправлены белые круги на играх и сложных иконках (`Material You`, `AMOLED`, `Жидкое стекло`):**\n  – устранена круговая заливка полнокадровых игровых обложек и изолюминантных круглых медальонов: теперь извлекается детальный графический силуэт без сплошных белых шаров."
 }
