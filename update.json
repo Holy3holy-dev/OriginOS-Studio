@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 224,
+  "versionName": "1.4.0-beta24",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b24/OriginOS-Studio-Global-Beta-1.4.0-beta24.apk",
+  "apkSizeBytes": 4923911,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 24 • Крупные папки 1×1 / 2×1 + родное тёмное размытие + увеличенные значки и перекрас Google] Объединены все преимущества без компромиссов (`<id>20</id><edition>1</edition><innertype>1</innertype>` + `<originostheme>1</originostheme>`): возвращён полноценный крупный размер папок 1×1 и капсульных папок 2×1, восстановлено глубокое нативное тёмное размытие папок и нижнего дока (`OriginFolderIconBlurView` + `NinePatchInsideBlurView`) и плавное закругление иконок при сворачивании — при полном сохранении увеличенного размера значков сторонних иконпаков (`+5.9%` без лишних внутренних полей) и рабочего перекраса защищённых приложений Google (`OriginStudioGoogleIcons` `FabricatedOverlay` + `ThemeIconManager` + `com.android.launcher3` / `compatMix`);\n• [Сохранение крупных папок при смене системного шрифта] Установщик шрифтов (`.ttf` / `VF` / `Emoji`) теперь сохраняет признаки полноразмерных папок в `description.xml`, чтобы применение шрифта не уменьшало папки на рабочем столе;\n• [Индикатор версии в верхней шапке] На всех экранах Студии отображается актуальный бейдж `Global Beta • v1.4.0-beta24 (224)`."
+}
