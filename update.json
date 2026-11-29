@@ -1,10 +1,10 @@
 {
     "channel": "beta",
-    "versionCode": 165,
-    "versionName": "2.7.0-beta61",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta61/OriginOS-Studio-2.7.0-beta61.apk",
-    "apkSizeBytes": 6622007,
+    "versionCode": 166,
+    "versionName": "2.7.0-beta62",
+    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta62/OriginOS-Studio-2.7.0-beta62.apk",
+    "apkSizeBytes": 6626103,
     "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
     "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/beta/catalog.json",
-    "changelog": "• **Истинно чёрный стиль значков AMOLED (`#000000`):**\n  – убран серо-синий градиент и размытое двоение контуров: подложка всех значков `1×1`, карточек и живых системных иконок теперь 100% чёрная OLED `#000000` с чётким контрастным символом выбранной палитры без сжатия сторонних значков в мини-квадрат.\n• **Исправлены белые круги на играх и сложных иконках (`Material You`, `AMOLED`, `Жидкое стекло`):**\n  – устранена круговая заливка полнокадровых игровых обложек и изолюминантных круглых медальонов: теперь извлекается детальный графический силуэт без сплошных белых шаров."
+    "changelog": "• **Устранены пустые поля и потеря места на столе в виджетах KWGT:**\n  – исправлен расчёт портретных размеров слота (`OPTION_APPWIDGET_SIZES` / `MIN_WIDTH × MAX_HEIGHT` вместо альбомного `MAX_WIDTH`), из-за которого виджет сжимался вдвое и требовал растягивания до `4×4`;\n  – добавлена попиксельная авто-обрезка прозрачных полей отрендеренного `.kwgt` с плотным вписыванием на `98.5%` рамки, снят лимит `minResize` до `40×40 dp` (свободное сжатие рамки до `4×2`, `4×1`, `2×1`, `1×1`), расширен масштаб до `220%` и добавлено выравнивание (сверху / по центру / снизу).\n• **Истинно чёрный AMOLED (`#000000`) и чистые силуэты игр без белых кругов.**"
 }
