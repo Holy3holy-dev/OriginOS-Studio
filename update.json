@@ -1,10 +1,10 @@
 {
     "channel": "beta",
-    "versionCode": 169,
-    "versionName": "2.7.0-beta65",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta65/OriginOS-Studio-2.7.0-beta65.apk",
-    "apkSizeBytes": 6658871,
+    "versionCode": 170,
+    "versionName": "2.7.0-beta66",
+    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.7.0-beta66/OriginOS-Studio-2.7.0-beta66.apk",
+    "apkSizeBytes": 6662967,
     "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
     "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/beta/catalog.json",
-    "changelog": "• **Новый дополнительный стиль «Стекло iOS 26» (`Clear` / `Tinted`):**\n  – добавлен отдельным стилем рядом с классическим «Жидким стеклом» OriginOS: 5 подрежимов (`Авто Clear`, `Светлое Clear`, `Тёмное Clear`, `Тёмное + цвет`, `Цветное стекло`), двойной френелевский блик строго по контуру формы и литой 3D-стеклянный символ с верхней световой фаской.\n• **Плавный перекрас в стиле iOS 26:**\n  – радужный ползунок оттенка (`Hue 0°..360°`), ползунки насыщенности и глубины, быстрый забор оттенка с текущих обоев и переключатель фона значков (`Авто / Светлый / Тёмный`).\n• **Формы и скругление как в стоке Vivo OriginOS:**\n  – 4 визуальные ступени (`Строгий`, `Квадрат Vivo`, `Мягкий`, `Круг`) + плавный ползунок скругления углов `12%..50%`."
+    "changelog": "• **Идеально круглые иконки в папках Vivo OriginOS:**\n  – устранено срезание 4 дуг круга и стеклянных рамок внутри больших и открытых папок `BBKLauncher2` при увеличенном размере значков.\n• **Исправлен виджет «Батарея и BT» на китайских прошивках Vivo CN:**\n  – устранено залипание старого процента и фантомного статуса `Зарядка ⚡` после отключения кабеля и заморозки фоновых таймеров системой `Vivo PEM / Hans`.\n• **Исправлен перекрас стоковых «Альбомов» Vivo и игр (`Zenless Zone Zero` и др.):**\n  – восстановлены тёмные горы рядом с солнцем в стоковых Альбомах `com.vivo.gallery`, исправлен рендер Unity-иконок с пустым `<foreground>` (`ZZZ`) и добавлены кросс-алиасы китайских и глобальных пакетов игр (`HoYoverse`, `Kuro Games`, `Tencent`) для сторонних иконпаков."
 }
