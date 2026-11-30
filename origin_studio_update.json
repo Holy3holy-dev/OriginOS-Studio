@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 229,
+  "versionName": "1.4.0-beta29",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b29/OriginOS-Studio-Global-Beta-1.4.0-beta29.apk",
+  "apkSizeBytes": 4940295,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 29 • Исправление установки шрифтов и Apple iOS 26.4 Emoji на iQOO / Global OriginOS (Индия, Азия, Европа, РФ)]\n  1) Устранена ошибка `ERR: invalid font file: /sdcard/Download/...`: добавлена защита от двойного запуска (`FONT_APPLY_IN_PROGRESS`), уникальное имя файла без ведущей точки (`stage_font_<ts>.ttf` + `fsync`) и резервная копия в `externalCacheDir` для `uid 2000`;\n  2) Устранена ошибка `START_FONT_DOWNLOAD_RC=0` (включая `iQOO 15R` / индийский кластер): Студия теперь проверяет все 10 слотов и умеет мгновенно переиспользовать **любой уже скачанный бесплатный шрифт пользователя** из системной базы `ResDbUtils` вообще без выхода в сеть;\n  3) Ускорена установка тяжёлого 35.3 МБ пакета `Apple iOS 26.4 Emoji` в 5–10 раз: упаковка больших эмодзи-шрифтов (> 6 МБ) переведена на `ZipEntry.STORED` без повторного сжатия PNG-глифов + увеличен запас ожидания распаковки;\n  4) Убраны сырые технические логи (`START_FONT_DOWNLOAD_RC=...`) из уведомлений — вместо них показываются понятные подсказки на русском и английском;\n• [Индикатор версии] В верхней шапке отображается `Global Beta • v1.4.0-beta29 (229)`."
+}
