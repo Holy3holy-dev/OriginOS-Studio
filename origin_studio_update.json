@@ -1,0 +1,11 @@
+{
+  "channel": "global",
+  "packageName": "rk.android.app.themedicons.vivo.global",
+  "versionCode": 148,
+  "versionName": "1.3.27",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-v1.3.27/OriginOS-Studio-Global-1.3.27.apk",
+  "apkSizeBytes": 4928007,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global/catalog.json",
+  "changelog": "• [Исправление автоприменения шрифтов на Android 17 / OriginOS 7 (`com.bbk.theme 24.1.0.2`)]\n  1) Исправлен ложный клик по некликабельной метке цены «Бесплатно» / «Free» (`tv_preview_new_price`) на карточке шрифта-контейнера: теперь движок нажимает строго по кнопке действия «Загрузить» / «Download» (`center_layout`);\n  2) Устранены ложные сбросы экрана превью шрифта за доли секунды на `com.bbk.theme 24.1.0.2`: `VBlankView` в блоке рекомендаций при видимом футере больше не считается ошибкой загрузки, добавлен пропуск спиннера `load_layout`, а проверка `cur_font_type` (`-777`) больше не даёт ложный `-3`, если одна из системных таблиц Android 17 не приняла запись;\n  3) Добавлен повторный тап по кнопке «Применить» после анимации открытия Activity, увеличено окно ожидания после 5-секундной блокировки `STOP_APP_SWITCHES` Android 15–17 (шаг `FONT_STAGE_RESET`) и добавлена телеметрия `FONT_PREVIEW_RESULT` / `FONT_DOWNLOAD_TAP`;\n• [Индикатор версии] В верхней шапке отображается `Global • v1.3.27 (148)`."
+}
