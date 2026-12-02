@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 233,
+  "versionName": "1.4.0-beta33",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b33/OriginOS-Studio-Global-Beta-1.4.0-beta33.apk",
+  "apkSizeBytes": 4952583,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 33 • Живое аппаратное стекло OriginOS 7 (Liquid Glass) для всех виджетов Студии!]\n  1) Добавлен новый стиль «Живое стекло» (STYLE_LIVE_GLASS) с настоящим аппаратным преломлением и размытием обоев в реальном времени через OEM API OriginOS 7 (`vivo.support.material.widget`, `setMaterial`, `setMaterialCustomized`, `setMaterialCornerRadius`, `setGlassEffectCustomized`, `setGlassEffectInnerStrokeLight`) для всех 9 фирменных виджетов: Часы, Календарь, Часы и Восход, Компактные часы, Аккумулятор, Фото в стекле, Заметка, Погода 4 дня и Плеер;\n  2) Добавлен переключатель «Живое стекло 1×1 (OriginOS 7)» на карточке виджетов-иконок 1×1: подложку плитки с реальным преломлением рисует системный рендерер Vivo, а поверх выводится чистый прозрачный глиф приложения с мягкой тенью;\n  3) Доступны 4 проверенных профиля преломления день/ночь (OriginOS 7 / Сильное / Мягкое / Чистое), защита от сброса оптики через `partiallyUpdateAppWidget` при фоновых обновлениях, 100% безопасный фоллбэк на прошивках без OEM API (Funtouch OS 14–15 / OriginOS 5–6) и блок проверки API в диагностике;\n• [Индикатор версии] В верхней шапке отображается `Global Beta • v1.4.0-beta33 (233)`."
+}
