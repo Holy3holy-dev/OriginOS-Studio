@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 243,
+  "versionName": "1.4.0-beta43",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b43/OriginOS-Studio-Global-Beta-1.4.0-beta43.apk",
+  "apkSizeBytes": 5830607,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 43 • Живое стекло 1×1 при добавлении списком, очередью и через «Сервисы Google»!]\n  1) Исправлено добавление приложений списком (1 кнопкой «＋», группой галочками или через «Сервисы Google»): при включённом «Живом стекле 1×1» диалог теперь автоматически работает в режиме настоящих стеклянных виджетов 1×1 (`GLOBAL_PIN_WIDGET`), без молчаливого отката на статические нестеклянные ярлыки `ShortcutManager`, а переключение режима сразу обновляет превью и подсказку;\n  2) В `OriginIconWidgetProvider` добавлена полноценная очередь пакетов (`setPendingPinQueue` / `getPendingPinQueue`) со сроком жизни 3 минуты и автопродлением на каждом шаге: отметьте сразу несколько приложений (например, 5 сервисов Google) — при активном движке они добавятся подряд автоматически, а без движка при перетаскивании «Иконка 1×1» из витрины будут привязываться друг за другом по порядку с живым стеклом и подсказкой, какое приложение следующее;\n  3) Устранена гонка в `OriginIconWidgetProvider.refreshAll` (теперь перед перерисовкой автоматически подхватывается следующий пакет из очереди), а одиночная кнопка «➕ Добавить стеклянную иконку 1×1» очищает старую очередь, чтобы всегда честно открывать экран выбора;\n• [BETA 42] Перекрас 1×1 живых иконок «Как в Студии», плавная анимация выхода по скруглённому Outline, поддержка `.otf` шрифтов и Журнал уведомлений `🔔`;\n• [Индикатор версии] В верхней шапке отображается `Global Beta • v1.4.0-beta43 (243)`."
+}
