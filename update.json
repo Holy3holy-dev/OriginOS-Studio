@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 241,
+  "versionName": "1.4.0-beta41",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b41/OriginOS-Studio-Global-Beta-1.4.0-beta41.apk",
+  "apkSizeBytes": 5817963,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 41 • Полноценные квадратные живые стеклянные иконки 1×1 (OriginOS 7)!]\n  1) Новая строго квадратная стеклянная плитка 1×1 (`@id/widget_icon_tile`, настраиваемый размер 54 / 58 / 60 / 64 / 68 dp под сетку рабочего стола) с отдельной подписью под стеклом (можно включить или скрыть) и плавным подбором скругления углов (`setMaterialCornerRadius` + `G2`) под выбранную форму значков Vivo (от квадрата до круга);\n  2) Значок внутри живого стекла берётся прямо из активного иконпака (`.apk` / `.itz` / `.mtz`), персональной замены приложения или заводской иконки приложения с автоматическим снятием однотонной непрозрачной подложки (`AdaptiveIconDrawable.getForeground()` + 4-связный BFS flood-fill с защитой внутренних полостей). Доступны 3 режима глифа: «Иконпак / Цвет» (по умолчанию), «Белый хрусталь» (стиль iOS 26 Clear) и «Цвет обоев» (акцент Material You);\n  3) Живое стекло 1×1 работает с кристальной чёткостью (`chooseMaterialBlurIteration(4)`, `CT=2 / groupID=3`) и автоматически следует системному тумблеру стекла OriginOS 7 через `LiveThemeSyncService` (`JOB_ID_GLASS_SYNC`);\n  4) Отдельная карточка «Живые стеклянные иконки 1×1 (OriginOS 7)» на вкладке «Виджеты» с живым превью, переключателями режима/размера/подписи и кнопками быстрого добавления на рабочий стол, а также обновлённые стеклянные превью в экране выбора приложения и сохранение настроек в пресетах;\n• [BETA 40] Кристальная чёткость `chooseMaterialBlurIteration(4)` 1-в-1 со штатными виджетами OriginOS 7 + автосинхронизация с системным стеклом;\n• [Индикатор версии] В верхней шапке отображается `Global Beta • v1.4.0-beta41 (241)`."
+}
