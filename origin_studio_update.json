@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 236,
+  "versionName": "1.4.0-beta36",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b36/OriginOS-Studio-Global-Beta-1.4.0-beta36.apk",
+  "apkSizeBytes": 5559372,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 36 • Исправление «Живого стекла» на Global OriginOS 7 + механизм добавления виджетов и PNG-превью из CN Beta 69!]\n  1) Живое стекло видно в статике на рабочем столе (не только при перетаскивании): добавлены штатные команды `setMaterialForceUpdateBg(true)` и `enableMaterialG2Style(true)` (как в системном TimeManager Vivo), исправлен `finalOpacity=1.0f` в пресете «Чистое», убран повторный `invalidateAllWidgets()` после добавления (который сбрасывал `VivoBlurRender`), добавлена лёгкая хрустальная вуаль с бликом по контуру и безопасные радиусы 16dp/20dp;\n  2) Исправлено залипание при добавлении 2-го и последующих виджетов подряд без перезапуска Студии: перенесён чистый механизм CN Beta 69 с мгновенным открытием витрины виджетов `JumpOriginWidgetActivity` (Global `com.android.launcher3` + CN `com.bbk.launcher2`) с флагами свежего запуска `FLAG_ACTIVITY_NEW_TASK | CLEAR_TOP | MULTIPLE_TASK`;\n  3) Перенесены все 10 чётких индивидуальных `xxhdpi` PNG-превью виджетов из CN Beta 69 (`preview_origin_*.png`) — каждый виджет в витрине лаунчера теперь отображается с красивой карточкой!\n• [Индикатор версии] В верхней шапке отображается `Global Beta • v1.4.0-beta36 (236)`."
+}
