@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 246,
+  "versionName": "1.4.0-beta46",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b46/OriginOS-Studio-Global-Beta-1.4.0-beta46.apk",
+  "apkSizeBytes": 5838799,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 46 • Крупные кастомные иконпаки, системные иконки Vivo и чёткие силуэты игр/МЭШ в Material 3!]\n  1) Ползунок «Размер значков на рабочем столе» (90%–135%) теперь реально масштабирует и импортированные кастомные иконпаки (`.itz`/`.mtz`) вместе с их маской и подложками (`supplementImportedNestedZipInPlace`), и карточки сторонних APK-иконпаков (отсечена внешняя мягкая тень `drop shadow` и прозрачные поля `AdaptiveIconDrawable`, чтобы кастомные иконпаки совпадали по крупности 1:1 с Material 3);\n  2) Расширена таблица системных алиасов Vivo в `IconResolver` (Настройки, Галерея, Камера, Файлы, Телефон, Сообщения, Часы, Календарь, Погода, Заметки, Темы, Здоровье, Кошелёк, Облако, Игры) и добавлен подбор популярных префиксов/суффиксов (`ic_`, `_alt`, `_1`, `_dark`, `_light`);\n  3) Улучшен движок извлечения глифов Material 3 (`ColorLogic`): устойчивый 96-й перцентиль (единичный блик не стирает градиентные логотипы вроде «МЭШ»), защита от пустого круга (`< 4%`) и сплошной кляксы (`> 78%`), а также полноцветный 3-канальный RGB-рельеф и цветной Собель — сложные игровые и цветные значки (МЭШ, Brawl Stars, Plants vs Zombies) теперь дают чёткий узнаваемый глиф;\n• [BETA 45] Фикс стеклянных значков на OriginOS 7 / Android 17 (Vivo X500 Pro): непрозрачная маска `0xFFFFFFFF` + автолечение старых `.itz`;\n• [Индикатор версии] В верхней шапке отображается `Global Beta • v1.4.0-beta46 (246)`."
+}
