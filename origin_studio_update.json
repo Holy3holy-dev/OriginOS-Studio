@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 257,
+  "versionName": "1.4.0-beta57",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b57/OriginOS-Studio-Global-Beta-1.4.0-beta57.apk",
+  "apkSizeBytes": 5859279,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 57 • 100% автопокраска 27 значков Google из любого исходного состояния + ускорение применения в 2.5× (подтверждено на живом iQOO I2505_RU)!]\n  1) Закрыт краевой случай `themed_icon_enabled=1` при `material_you_overlay_enable=0`:\n     • при выключении главного переключателя в «Системном стиле» Vivo оставляет скрытый `themed_icon_enabled=1`, но Google-иконки не красятся, пока не включены ОБА флага;\n     • в `ShizukuVivoThemeHelper` введена единая проверка `isSystemGoogleTintEnabledNow()` (`themed_icon_enabled == 1 && material_you_overlay_enable == 1`): теперь при любом выключенном тумблере (хоть оба `0/0`, хоть `1/0`, хоть `0/1`) автоматика сама открывает `LaunchColorStyleSettings`, доводит оба флага до `1/1`, закрывает окно и красит все 27 значков Google сразу вместе с паком!\n  2) Ускорение применения в 2.5× (47 с -> ~19 с) на устройствах с блокировкой `Settings.System` от shell:\n     • в `putSettingVerified` устранён ложный сброс circuit-breaker `sShellSettingsWriteBlocked = false` на ключах, значение которых уже совпадало до записи (например `theme_style=general`);\n• [BETA 56] Живой фикс таймаута `uiautomator dump` (`UI_DUMP_TIMEOUT_MS=5000 мс` вместо `1800 мс` на OriginOS 6/7, где дамп идёт 2.3–2.5 с), строгая проверка `rc == 0` против `START_SWITCHES_CANCELED` и защита от старого скрытого префа `KEY_GOOGLE_AUTO_TINT=false`;\n• [BETA 55] Автоматическая покраска Google без отдельного пункта и диалогов;\n• [Индикатор версии] В верхней шапке отображается `Global Beta • v1.4.0-beta57 (257)`."
+}
