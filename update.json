@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 259,
+  "versionName": "1.4.0-beta59",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b59/OriginOS-Studio-Global-Beta-1.4.0-beta59.apk",
+  "apkSizeBytes": 5863375,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 59 • Исправление установки шрифтов (Kabel и др.), ускорение применения иконок/шрифтов, автоочистка кэша и текстура Nothing Dot Matrix!]\n  1) Установка шрифтов на Android 16 (OriginOS 6, подтверждено на iQOO I2505_RU): устранена причина зависания и возврата к стоковому шрифту, когда SELinux запрещал `stat` маркера внутри `/data/bbkcore/theme/.dwd/.../F/`. Детектор `isFontStageCopyCompleted` теперь отслеживает обновление `mtime` каталога контейнера и завершение переноса в системных флагах, корректно переводя установку в Фазу 1 распаковки `/data/vfonts/`.\n  2) Скорость применения и экономия памяти: уменьшен вес и ускорен рендеринг растянутых капсул 2×1/1×2/2×2 (`320×160` / `320×320`), убран 3.5-секундный холостой цикл ожидания там, где SELinux закрывает `config.xml`, закэшированы флаги `sShellSettingsWriteBlocked` и `ResPreviewLocal` по `Build.FINGERPRINT` без 19 повторных `fork/exec`, а автоочистка `pruneOldIconPacksKeepingRecent` теперь удаляет старые `hybrid_A*.itz` (устранена утечка 5+ ГБ кэша).\n  3) Nothing Dot Matrix на Global: фирменная точечная матрица перенесена в альфа-канал `launcher/icon_bg_one.png`, благодаря чему 27 значков Google сохраняют перфорированную текстуру даже после системного `BlendMode.SRC_IN`.\n• [BETA 58] Настоящее 3D «Жидкое стекло» с ярким хрустальным кантом и бликом на значках Google и системных иконках Vivo;\n• [Индикатор версии] В верхней шапке отображается `Global Beta • v1.4.0-beta59 (259)`."
+}
