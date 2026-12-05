@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 268,
+  "versionName": "1.4.0-beta68",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b68/OriginOS-Studio-Global-Beta-1.4.0-beta68.apk",
+  "apkSizeBytes": 6146248,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 68 • Исправления стекла iOS 26, анимации закрытия и чистых значков 1×1 (без бейджа)]\n  1) Фикс анимации закрытия приложений (репорт Doni на iQOO Z11 5G): добавлены незаметные осевые альфа-якоря на кромке стеклянных и полупрозрачных импортированных иконок (.itz/.mtz) — иконки больше не раздуваются и не прыгают при сворачивании на рабочий стол.\n  2) Фикс «тающего» стекла iOS 26 на системных (Галерея, Телефон, Сообщения) и Часах: устранена отправка чёрного MONOCHROMATIC 000000 на чёрных обоях (заменён на хрустальный SPRITZ DCE6F6) и понижен порог детектора прозрачной линзы в упаковщике — стеклянный кант и квадрат часов больше не исчезают.\n  3) Чистые иконки 1×1 без синего значка палитры в углу: на Global режимом по умолчанию включён «Виджет 1×1», а быстрые ярлыки (SberPay, оплата, QR, чаты) теперь тоже можно ставить как чистые виджеты 1×1 в стиле пака или стекла без бейджа и без стирания маской.\n• [BETA 67] Пакетное добавление 1×1 виджетов, компактный выбор, скругление углов 0–100% и динамическая расцветка стекла;\n• [Индикатор версии] В верхней шапке отображается `Global Beta • v1.4.0-beta68 (268)`."
+}
