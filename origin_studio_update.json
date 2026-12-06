@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 271,
+  "versionName": "1.4.0-beta71",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b71/OriginOS-Studio-Global-Beta-1.4.0-beta71.apk",
+  "apkSizeBytes": 6158709,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 71 • Исправление перекраса иконок Google на Global (Android 15/16/17)!]\n  1) Строгая проверка `color_source` в Monet JSON (`doesOverlayJsonMatchTarget`): если система сбросила палитру на обои (`home_wallpaper`), Студия распознаёт рассинхрон и принудительно восстанавливает пресетную палитру;\n  2) Исправлен ранний пропуск импульса в Shizuku (`executePulseGoogleTintIfNeeded`): проверка совпадения Monet JSON выполняется до 12-секундного дедупликатора, а после записи JSON выдерживается пауза 450 мс до фронта `0→1`;\n  3) Усилен пост-синк верификатор (`verifyAndFallbackPostSyncFromApp`) и синхронизация палитры: при несовпадении JSON выполняется повторная запись + пауза 450 мс + фронт `0→1`, добавлен отложенный импульс при возврате на рабочий стол и уточнён расчёт дневного цвета глифа (`system_neutral2_700`, `n2Chroma`);\n• [BETA 70] 1-в-1 паритет живых 1×1→4×4 стеклянных иконок со статичными в доке и папках (54 dp, объёмный 3D-глиф iOS 26, нативная G2-оптика и двухслойная ночная маска);\n• [Индикатор версии] В верхней шапке отображается `Global Beta • v1.4.0-beta71 (271)`."
+}
