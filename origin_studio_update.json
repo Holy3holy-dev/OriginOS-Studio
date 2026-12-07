@@ -1,0 +1,11 @@
+{
+  "channel": "global-beta",
+  "packageName": "rk.android.app.themedicons.vivo.global.beta",
+  "versionCode": 272,
+  "versionName": "1.4.0-beta72",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b72/OriginOS-Studio-Global-Beta-1.4.0-beta72.apk",
+  "apkSizeBytes": 6331086,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/global-beta/catalog.json",
+  "changelog": "• [BETA 72 • Сложные иконки (Дуотон/Гравюра), «Стек виджетов • Студия» и фиксы живых виджетов 1×1..4×4!]\n  1) Конвейер сложных и игровых иконок: 3-тоновый HCT-дуотон с авто-инверсией светлых плиток в тёмной теме, BFS-вырезка однотонного фона, единый классификатор растра, 5 режимов (`Дуотон`, `Дуотон в рамке`, `Цвет в рамке`, `Оригинал`, `Гравюра`) в настройках формы и 5 живых мини-превью в диалоге редактирования;\n  2) Защита асимметричных маскотов (симметрия 4 углов в `stripOuterUniformPlateBorder`, порог `0.95f` в `isOpaqueBoxyLayer`, проверка `fgHasBoxyPlate`);\n  3) Новый виджет «Стек виджетов • Студия» (`2×2 → 4×2`): карусель из 12 встроенных виджетов Студии + любых приложений с редактором состава `MODE_STACK` и живым обновлением статуса/медиа без `<View>` в RemoteViews;\n  4) Хотфиксы живых виджетов `1×1..4×4`: адаптивная рефракция стекла (`computeAdaptiveRefractionParams`), порог G2-оптики `0.45f` для круглых плиток и капсул, капсульные радиусы `2×1..4×4`, отмена settle-таймеров, угловые альфа-якоря `stampLauncherAlphaRateAnchors`, удаление `clipToOutline` с tile и 47 EN-переводов в точном словаре `EXACT`;\n• [BETA 71] Исправлен перекрас иконок Google при быстрой смене палитр (`color_source` валидация, пауза 450 мс до `0→1`, `n2Chroma`);\n• [Индикатор версии] В верхней шапке отображается `Global Beta • v1.4.0-beta72 (272)`."
+}
