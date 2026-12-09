@@ -1,0 +1,22 @@
+name: Предложение функции или пресета в каталог
+description: Предложить улучшение Origin Studio или отправить тему/иконки/шрифт/KWGT для каталога
+title: "[Feature / Catalog]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Тип обращения
+      options:
+        - Новая функция / улучшение интерфейса
+        - Поддержка нового устройства / прошивки
+        - Публикация темы / иконок / шрифта / KWGT / AOD в каталог
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Подробное описание
+      placeholder: Опишите идею, целевую прошивку (CN / Global / обе) или приложите ссылку/превью для каталога.
+    validations:
+      required: true

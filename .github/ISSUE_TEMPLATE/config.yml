@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Telegram-канал H3H и сообщество
+    url: https://t.me/holy3holy
+    about: Новости, темы, шрифты и быстрые вопросы по прошивкам vivo / iQOO
+  - name: Таблица совместимости и FAQ
+    url: https://github.com/Holy3holy-dev/OriginOS-Studio/blob/main/COMPATIBILITY.md
+    about: Проверьте выбор сборки (CN / Global) и известные ограничения перед созданием отчёта

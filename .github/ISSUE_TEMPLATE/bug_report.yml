@@ -1,0 +1,56 @@
+name: Сообщить об ошибке (Bug Report)
+description: Отчёт о сбое или проблеме совместимости Origin Studio на vivo / iQOO
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Спасибо за помощь в улучшении Origin Studio! Пожалуйста, не прикрепляйте пароли, токены или чужие персональные данные.
+  - type: input
+    id: device
+    attributes:
+      label: Модель смартфона и версия Android
+      placeholder: "Например: vivo X200 Pro / iQOO 13, Android 15–17"
+    validations:
+      required: true
+  - type: dropdown
+    id: branch
+    attributes:
+      label: Установленная ветка и прошивка
+      options:
+        - CN Stable (v2.9.x) — China OriginOS
+        - CN Beta (v3.0.x) — China OriginOS
+        - Global Stable (v1.3.x) — Funtouch / Global OriginOS
+        - Global Beta (v1.4.x) — Funtouch / Global OriginOS
+        - Другая / тестовая сборка
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: Точная версия приложения (из шапки или настроек)
+      placeholder: "Например: v2.9.25 (build 139)"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      description: Подробно опишите действия, после которых возникла проблема.
+      placeholder: |
+        1. Открыл раздел...
+        2. Нажал...
+        3. Произошло...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемое и фактическое поведение
+    validations:
+      required: true
+  - type: textarea
+    id: diag
+    attributes:
+      label: Сводка диагностики (опционально)
+      description: Можно прикрепить текстовую сводку из раздела «Система → Отчёт прошивки» (проверив отсутствие личных данных).
