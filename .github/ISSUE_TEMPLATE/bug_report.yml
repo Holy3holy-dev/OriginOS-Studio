@@ -9,8 +9,8 @@ body:
   - type: input
     id: device
     attributes:
-      label: Модель смартфона и версия Android
-      placeholder: "Например: vivo X200 Pro / iQOO 13, Android 15–17"
+      label: Модель смартфона и версия Android / прошивки
+      placeholder: "Например: vivo X200 Pro / iQOO 13, Android 15–17, OriginOS 7 / Funtouch OS 15"
     validations:
       required: true
   - type: dropdown
@@ -22,14 +22,15 @@ body:
         - CN Beta (v3.0.x) — China OriginOS
         - Global Stable (v1.3.x) — Funtouch / Global OriginOS
         - Global Beta (v1.4.x) — Funtouch / Global OriginOS
-        - Другая / тестовая сборка
+        - Origin Studio 4.0 Unified (тест)
+        - Другая / локальная сборка
     validations:
       required: true
   - type: input
     id: app_version
     attributes:
-      label: Точная версия приложения (из шапки или настроек)
-      placeholder: "Например: v2.9.25 (build 139)"
+      label: Точная версия приложения и выбранный язык UI
+      placeholder: "Например: v2.9.25 (build 139) / v4.0.0-alpha1, Русский / English"
     validations:
       required: true
   - type: textarea
@@ -53,4 +54,4 @@ body:
     id: diag
     attributes:
       label: Сводка диагностики (опционально)
-      description: Можно прикрепить текстовую сводку из раздела «Система → Отчёт прошивки» (проверив отсутствие личных данных).
+      description: Можно прикрепить текстовую сводку из раздела «Система → Отчёт прошивки» (предварительно проверив отсутствие личных данных).
