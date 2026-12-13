@@ -1,0 +1,43 @@
+name: Community Catalog Sync & Keep-Alive
+
+on:
+  schedule:
+    # Раз в 3 дня: переносит одобренные работы в GitHub Releases и не даёт Supabase Free заснуть
+    - cron: '0 4 */3 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-community:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout public catalog repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Publish approved submissions & rebuild community_catalog.json
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          RELEASE_TAG: community-assets-v1
+        run: python backend/scripts/publish_approved_community.py
+
+      - name: Commit updated community_catalog.json
+        run: |
+          if [ -z "$(git status --porcelain community_catalog.json)" ]; then
+            echo "No changes in community_catalog.json"
+            exit 0
+          fi
+          git config user.name "OriginStudio Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add community_catalog.json
+          git commit -m "chore(community): sync approved community_catalog.json"
+          git push
