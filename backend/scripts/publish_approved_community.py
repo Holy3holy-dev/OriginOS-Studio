@@ -5,8 +5,12 @@
 """
 
 import hashlib
+import http.client
+import ipaddress
 import json
 import os
+import re
+import socket
 import tempfile
 import urllib.error
 import urllib.parse
@@ -22,7 +26,11 @@ RELEASE_TAG = os.environ.get("RELEASE_TAG", "community-assets-v1")
 FORBIDDEN_ARCHIVE_EXTS = (".apk", ".dex", ".so", ".exe", ".dll", ".sh", ".bat", ".cmd", ".jar")
 MAX_ARCHIVE_BYTES = 25 * 1024 * 1024
 MAX_UNCOMPRESSED_BYTES = 160 * 1024 * 1024
+MAX_EXTERNAL_BYTES = 2 * 1024 * 1024 * 1024
+MAX_EXTERNAL_UNCOMPRESSED_BYTES = 4 * 1024 * 1024 * 1024
 MAX_ZIP_RATIO = 120.0
+ALLOWED_ASSET_EXTS = (".itz", ".mtz", ".zip", ".kwgt", ".ttf", ".otf", ".mp4", ".webp", ".png", ".bin")
+CHUNK_BYTES = 1024 * 1024
 
 
 def http_json(url, method="GET", headers=None, body=None):
@@ -103,6 +111,186 @@ def upload_release_asset(release, filename, data, content_type="application/octe
         raise
 
 
+def upload_release_asset_file(release, filename, file_path, content_type="application/octet-stream"):
+    """Потоково загружает файл с диска в GitHub Releases без загрузки всего объёма в ОЗУ."""
+    file_size = os.path.getsize(file_path)
+    if file_size <= 0 or file_size > MAX_EXTERNAL_BYTES:
+        raise ValueError(f"Invalid asset file size: {file_size}")
+    base = release["upload_url"].split("{")[0]
+    url = f"{base}?name={urllib.parse.quote(filename)}"
+    parsed = urllib.parse.urlsplit(url)
+    path_with_query = parsed.path + (f"?{parsed.query}" if parsed.query else "")
+
+    headers = gh_headers(content_type)
+    headers["Content-Length"] = str(file_size)
+
+    conn = http.client.HTTPSConnection(parsed.netloc, timeout=600)
+    try:
+        conn.putrequest("POST", path_with_query)
+        for k, v in headers.items():
+            conn.putheader(k, v)
+        conn.endheaders()
+        with open(file_path, "rb") as fh:
+            while True:
+                chunk = fh.read(CHUNK_BYTES)
+                if not chunk:
+                    break
+                conn.send(chunk)
+        resp = conn.getresponse()
+        body = resp.read()
+        if resp.status == 422 and release.get("id"):
+            existing = find_existing_release_asset_url(release["id"], filename)
+            if existing:
+                return existing
+        if resp.status < 200 or resp.status >= 300:
+            err_preview = body.decode("utf-8", errors="replace")[:400]
+            raise RuntimeError(f"GitHub asset upload HTTP {resp.status}: {err_preview}")
+        res = json.loads(body.decode("utf-8"))
+        return res["browser_download_url"]
+    finally:
+        conn.close()
+
+
+def _assert_public_host(hostname):
+    """Запрещает обращения к локальным/внутренним адресам (защита от SSRF)."""
+    if not hostname:
+        raise ValueError("Missing URL host")
+    low = hostname.lower().rstrip(".")
+    if low == "localhost" or low.endswith((".local", ".internal", ".localhost")):
+        raise ValueError(f"Forbidden host: {hostname}")
+    try:
+        infos = socket.getaddrinfo(low, 443, type=socket.SOCK_STREAM)
+    except socket.gaierror as exc:
+        raise ValueError(f"Cannot resolve host {hostname}: {exc}") from exc
+    if not infos:
+        raise ValueError(f"Empty DNS answer for {hostname}")
+    for info in infos:
+        ip_str = info[4][0].split("%")[0]
+        ip = ipaddress.ip_address(ip_str)
+        if (
+            ip.is_private
+            or ip.is_loopback
+            or ip.is_link_local
+            or ip.is_multicast
+            or ip.is_reserved
+            or ip.is_unspecified
+        ):
+            raise ValueError(f"Forbidden non-public IP resolved for {hostname}: {ip_str}")
+
+
+class _SafeHttpsRedirectHandler(urllib.request.HTTPRedirectHandler):
+    """Проверяет каждый HTTPS-редирект на отсутствие SSRF и http-даунгрейда."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        next_url = urllib.parse.urljoin(req.full_url, newurl)
+        parsed = urllib.parse.urlsplit(next_url)
+        if parsed.scheme.lower() != "https" or not parsed.hostname:
+            raise ValueError("Redirect to non-HTTPS URL is forbidden")
+        _assert_public_host(parsed.hostname)
+        return super().redirect_request(req, fp, code, msg, headers, next_url)
+
+
+def normalize_external_download_url(raw_url):
+    """Проверяет и преобразует внешнюю HTTPS-ссылку (Google Drive / Dropbox / прямую) в прямой URL."""
+    url = (raw_url or "").strip()
+    if not url:
+        raise ValueError("Empty external URL")
+    parsed = urllib.parse.urlsplit(url)
+    if parsed.scheme.lower() != "https":
+        raise ValueError("Only https:// links are allowed")
+    if parsed.username or parsed.password:
+        raise ValueError("Credentials in URL are forbidden")
+    host = (parsed.hostname or "").lower()
+    if not host:
+        raise ValueError("Invalid URL host")
+    if host == "localhost" or host.endswith((".local", ".internal", ".localhost")):
+        raise ValueError(f"Forbidden host: {host}")
+    try:
+        ip = ipaddress.ip_address(host.strip("[]"))
+        if ip.is_private or ip.is_loopback or ip.is_link_local or ip.is_multicast or ip.is_reserved or ip.is_unspecified:
+            raise ValueError(f"Forbidden IP host: {host}")
+    except ValueError as ip_err:
+        if "Forbidden IP host" in str(ip_err):
+            raise
+
+    low_path = parsed.path.lower()
+    if low_path.endswith(".apk") or ".apk" in urllib.parse.unquote(low_path):
+        raise ValueError("APK files are forbidden")
+
+    # Преобразование ссылок Google Drive в прямую ссылку скачивания
+    if host == "drive.google.com":
+        m = re.search(r"/file/d/([A-Za-z0-9_-]{10,})", parsed.path)
+        file_id = m.group(1) if m else urllib.parse.parse_qs(parsed.query).get("id", [""])[0]
+        if file_id:
+            return f"https://drive.google.com/uc?export=download&confirm=t&id={urllib.parse.quote(file_id)}"
+
+    # Преобразование ссылок Dropbox в прямую отдачу файла (dl=1)
+    if host in ("dropbox.com", "www.dropbox.com"):
+        qs = urllib.parse.parse_qs(parsed.query, keep_blank_values=True)
+        qs["dl"] = ["1"]
+        new_query = urllib.parse.urlencode(qs, doseq=True)
+        return urllib.parse.urlunsplit(("https", parsed.netloc, parsed.path, new_query, ""))
+
+    return url
+
+
+def _pick_ext_from_response(url, content_disp, file_path):
+    """Определяет безопасное расширение по заголовку ответа, URL или сигнатуре PK."""
+    candidates = []
+    if content_disp:
+        m = re.search(r'filename\*?=(?:UTF-8\'\')?"?([^";]+)"?', content_disp, re.IGNORECASE)
+        if m:
+            candidates.append(urllib.parse.unquote(m.group(1).strip()))
+    candidates.append(urllib.parse.urlsplit(url).path)
+    for cand in candidates:
+        ext = os.path.splitext(cand)[1].lower()
+        if ext in FORBIDDEN_ARCHIVE_EXTS:
+            raise ValueError(f"Forbidden file extension: {ext}")
+        if ext in ALLOWED_ASSET_EXTS:
+            return ext
+    with open(file_path, "rb") as fh:
+        head = fh.read(4)
+    return ".zip" if head[:2] == b"PK" else ".bin"
+
+
+def download_external_url_to_file(raw_url, dest_path, max_bytes=MAX_EXTERNAL_BYTES):
+    """Потоково скачивает внешний ресурс во временный файл на диске и возвращает (size, sha256, ext)."""
+    norm_url = normalize_external_download_url(raw_url)
+    host = urllib.parse.urlsplit(norm_url).hostname
+    _assert_public_host(host)
+
+    opener = urllib.request.build_opener(_SafeHttpsRedirectHandler)
+    req = urllib.request.Request(norm_url, headers={"User-Agent": "OriginStudio-CommunityBot"})
+    hasher = hashlib.sha256()
+    total = 0
+
+    with opener.open(req, timeout=180) as resp:
+        final_url = resp.geturl()
+        ctype = (resp.headers.get("Content-Type") or "").lower()
+        if "text/html" in ctype:
+            raise ValueError("External URL returned HTML page instead of a direct downloadable file")
+        cl_hdr = resp.headers.get("Content-Length")
+        if cl_hdr and cl_hdr.isdigit() and int(cl_hdr) > max_bytes:
+            raise ValueError(f"External file exceeds limit: {cl_hdr} bytes")
+        content_disp = resp.headers.get("Content-Disposition") or ""
+
+        with open(dest_path, "wb") as out_fh:
+            while True:
+                chunk = resp.read(CHUNK_BYTES)
+                if not chunk:
+                    break
+                total += len(chunk)
+                if total > max_bytes:
+                    raise ValueError(f"External file exceeds max size ({max_bytes} bytes)")
+                hasher.update(chunk)
+                out_fh.write(chunk)
+
+    if total == 0:
+        raise ValueError("External file is empty")
+    ext = _pick_ext_from_response(final_url, content_disp, dest_path)
+    return total, hasher.hexdigest().lower(), ext
+
+
 def download_storage_object(storage_path):
     enc = urllib.parse.quote(storage_path.lstrip("/"), safe="/")
     url = f"{SUPABASE_URL}/storage/v1/object/pending-uploads/{enc}"
@@ -119,7 +307,7 @@ def download_storage_object(storage_path):
 
 
 def delete_storage_object(storage_path):
-    if not storage_path:
+    if not storage_path or storage_path.startswith(("http://", "https://")):
         return
     enc = urllib.parse.quote(storage_path.lstrip("/"), safe="/")
     url = f"{SUPABASE_URL}/storage/v1/object/pending-uploads/{enc}"
@@ -138,30 +326,51 @@ def delete_storage_object(storage_path):
         print(f"Warn: failed to cleanup {storage_path}: {exc}")
 
 
-def validate_payload(data, expected_sha256):
-    if len(data) == 0 or len(data) > MAX_ARCHIVE_BYTES:
-        raise ValueError(f"Invalid size: {len(data)}")
-    actual_sha = hashlib.sha256(data).hexdigest().lower()
+def validate_payload_file(file_path, expected_sha256="", max_bytes=MAX_ARCHIVE_BYTES, max_uncompressed=MAX_UNCOMPRESSED_BYTES):
+    """Проверяет файл на диске: размер, SHA-256 и отсутствие запрещённых файлов/zip-бомбы в архиве."""
+    size = os.path.getsize(file_path)
+    if size == 0 or size > max_bytes:
+        raise ValueError(f"Invalid size: {size}")
+
+    hasher = hashlib.sha256()
+    with open(file_path, "rb") as fh:
+        head = fh.read(2)
+        if head:
+            hasher.update(head)
+        while True:
+            chunk = fh.read(CHUNK_BYTES)
+            if not chunk:
+                break
+            hasher.update(chunk)
+    actual_sha = hasher.hexdigest().lower()
     if expected_sha256 and actual_sha != expected_sha256.lower():
         raise ValueError(f"SHA256 mismatch: expected={expected_sha256} actual={actual_sha}")
 
-    if data[:2] == b"PK":
-        with tempfile.NamedTemporaryFile(suffix=".zip", delete=False) as tf:
-            tf.write(data)
-            tmp_path = tf.name
-        try:
-            with zipfile.ZipFile(tmp_path, "r") as zf:
-                total_uncomp = 0
-                for info in zf.infolist():
-                    low = info.filename.lower()
-                    if low.endswith(FORBIDDEN_ARCHIVE_EXTS) or ".." in low:
-                        raise ValueError(f"Forbidden entry inside archive: {info.filename}")
-                    total_uncomp += info.file_size
-                if total_uncomp > MAX_UNCOMPRESSED_BYTES:
-                    raise ValueError(f"Zip-bomb protection triggered: {total_uncomp} bytes")
-                if len(data) > 0 and (total_uncomp / float(len(data))) > MAX_ZIP_RATIO:
-                    raise ValueError("Zip compression ratio exceeded")
-        finally:
+    if head == b"PK":
+        with zipfile.ZipFile(file_path, "r") as zf:
+            total_uncomp = 0
+            for info in zf.infolist():
+                low = info.filename.lower()
+                if low.endswith(FORBIDDEN_ARCHIVE_EXTS) or ".." in low:
+                    raise ValueError(f"Forbidden entry inside archive: {info.filename}")
+                total_uncomp += info.file_size
+            if total_uncomp > max_uncompressed:
+                raise ValueError(f"Zip-bomb protection triggered: {total_uncomp} bytes")
+            if size > 0 and (total_uncomp / float(size)) > MAX_ZIP_RATIO:
+                raise ValueError("Zip compression ratio exceeded")
+    return actual_sha, size
+
+
+def validate_payload(data, expected_sha256):
+    if not data:
+        raise ValueError("Invalid size: 0")
+    with tempfile.NamedTemporaryFile(suffix=".bin", delete=False) as tf:
+        tf.write(data)
+        tmp_path = tf.name
+    try:
+        validate_payload_file(tmp_path, expected_sha256)
+    finally:
+        if os.path.exists(tmp_path):
             os.unlink(tmp_path)
 
 
@@ -226,12 +435,31 @@ def main():
         if release is None:
             release = ensure_github_release()
         sub_id = item["id"]
-        ext = os.path.splitext(temp_path)[1].lower() or ".bin"
+        is_external_link = temp_path.lower().startswith("https://")
+        tmp_ext_path = ""
         try:
-            raw = download_storage_object(temp_path)
-            validate_payload(raw, item.get("sha256", ""))
-            asset_name = f"comm_{sub_id}{ext}"
-            rel_url = upload_release_asset(release, asset_name, raw)
+            if is_external_link:
+                fd, tmp_ext_path = tempfile.mkstemp(prefix=f"comm_{sub_id}_", suffix=".tmp")
+                os.close(fd)
+                actual_size, actual_sha, ext = download_external_url_to_file(
+                    temp_path, tmp_ext_path, MAX_EXTERNAL_BYTES
+                )
+                validate_payload_file(
+                    tmp_ext_path,
+                    expected_sha256="",
+                    max_bytes=MAX_EXTERNAL_BYTES,
+                    max_uncompressed=MAX_EXTERNAL_UNCOMPRESSED_BYTES,
+                )
+                asset_name = f"comm_{sub_id}{ext}"
+                rel_url = upload_release_asset_file(release, asset_name, tmp_ext_path)
+            else:
+                ext = os.path.splitext(temp_path)[1].lower() or ".bin"
+                raw = download_storage_object(temp_path)
+                validate_payload(raw, item.get("sha256", ""))
+                actual_size = len(raw)
+                actual_sha = item.get("sha256", "")
+                asset_name = f"comm_{sub_id}{ext}"
+                rel_url = upload_release_asset(release, asset_name, raw)
 
             prev_url = item.get("preview_url", "")
             prev_temp = item.get("preview_temp_path", "")
@@ -243,12 +471,19 @@ def main():
                         release, f"prev_{sub_id}{prev_ext}", prev_raw, "image/webp"
                     )
 
-            patch_submission(sub_id, {
+            patch_fields = {
                 "release_url": rel_url,
                 "preview_url": prev_url,
                 "storage_temp_path": "",
                 "preview_temp_path": "",
-            })
+            }
+            if is_external_link:
+                patch_fields["sha256"] = actual_sha
+                patch_fields["size_bytes"] = actual_size
+                item["sha256"] = actual_sha
+                item["size_bytes"] = actual_size
+
+            patch_submission(sub_id, patch_fields)
             delete_storage_object(temp_path)
             delete_storage_object(prev_temp)
             item["release_url"] = rel_url
@@ -270,6 +505,9 @@ def main():
             item["status"] = "rejected"
         except Exception as exc:
             print(f"Warn: transient error publishing {sub_id} (will retry next run): {exc}")
+        finally:
+            if tmp_ext_path and os.path.exists(tmp_ext_path):
+                os.unlink(tmp_ext_path)
 
     try:
         cleanup_rejected_storage()
