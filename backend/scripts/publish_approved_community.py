@@ -27,9 +27,18 @@ MAX_ZIP_RATIO = 120.0
 
 def http_json(url, method="GET", headers=None, body=None):
     req = urllib.request.Request(url, data=body, headers=headers or {}, method=method)
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        raw = resp.read()
-        return json.loads(raw.decode("utf-8")) if raw else None
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            raw = resp.read()
+            return json.loads(raw.decode("utf-8")) if raw else None
+    except urllib.error.HTTPError as exc:
+        if exc.code not in (404, 422):
+            try:
+                err_body = exc.read().decode("utf-8", errors="replace")[:400]
+            except Exception:
+                err_body = ""
+            print(f"HTTP {exc.code} on {method} {url}: {err_body}")
+        raise
 
 
 def sb_headers(extra=None):
@@ -37,6 +46,7 @@ def sb_headers(extra=None):
         "apikey": SERVICE_KEY,
         "Authorization": f"Bearer {SERVICE_KEY}",
         "Content-Type": "application/json",
+        "User-Agent": "OriginStudio-CommunityBot",
     }
     if extra:
         h.update(extra)
@@ -96,7 +106,14 @@ def upload_release_asset(release, filename, data, content_type="application/octe
 def download_storage_object(storage_path):
     enc = urllib.parse.quote(storage_path.lstrip("/"), safe="/")
     url = f"{SUPABASE_URL}/storage/v1/object/pending-uploads/{enc}"
-    req = urllib.request.Request(url, headers={"apikey": SERVICE_KEY, "Authorization": f"Bearer {SERVICE_KEY}"})
+    req = urllib.request.Request(
+        url,
+        headers={
+            "apikey": SERVICE_KEY,
+            "Authorization": f"Bearer {SERVICE_KEY}",
+            "User-Agent": "OriginStudio-CommunityBot",
+        },
+    )
     with urllib.request.urlopen(req, timeout=90) as resp:
         return resp.read()
 
@@ -107,7 +124,13 @@ def delete_storage_object(storage_path):
     enc = urllib.parse.quote(storage_path.lstrip("/"), safe="/")
     url = f"{SUPABASE_URL}/storage/v1/object/pending-uploads/{enc}"
     req = urllib.request.Request(
-        url, headers={"apikey": SERVICE_KEY, "Authorization": f"Bearer {SERVICE_KEY}"}, method="DELETE"
+        url,
+        headers={
+            "apikey": SERVICE_KEY,
+            "Authorization": f"Bearer {SERVICE_KEY}",
+            "User-Agent": "OriginStudio-CommunityBot",
+        },
+        method="DELETE",
     )
     try:
         urllib.request.urlopen(req, timeout=30).read()
