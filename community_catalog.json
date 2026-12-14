@@ -1,4 +1,46 @@
 {
   "schema_version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "12320007-6d22-4606-af33-d29d5d20eb2f",
+      "author_id": "dfa35c85-0525-4a7f-8618-0050bff12882",
+      "author_name": "E2EBot",
+      "kind": "font",
+      "title": "[E2E Test] Kabel HTTPS Link",
+      "description": "E2E test external https link <= 2GB",
+      "tags": [
+        "e2e",
+        "font",
+        "link"
+      ],
+      "region_scope": "all",
+      "release_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/comm_12320007-6d22-4606-af33-d29d5d20eb2f.ttf",
+      "preview_url": "",
+      "sha256": "72db381e630e70e83e6d9b04cf62d8289f5795c68f2d7c6b97b6c7d6c2124b92",
+      "size_bytes": 206348,
+      "likes_count": 0,
+      "comments_count": 0,
+      "created_at": "2026-12-14T03:36:45.693363+00:00"
+    },
+    {
+      "id": "ad7d771e-02e7-4e05-8b25-3a933d1cbe6d",
+      "author_id": "dfa35c85-0525-4a7f-8618-0050bff12882",
+      "author_name": "E2EBot",
+      "kind": "font",
+      "title": "[E2E Test] Kabel File",
+      "description": "E2E test font file upload",
+      "tags": [
+        "e2e",
+        "font"
+      ],
+      "region_scope": "all",
+      "release_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/comm_ad7d771e-02e7-4e05-8b25-3a933d1cbe6d.ttf",
+      "preview_url": "",
+      "sha256": "ee1501710c4ec1f1a76e0325e8968c103fb34bcdb9d0bac6d84e25d8c07403a7",
+      "size_bytes": 56900,
+      "likes_count": 0,
+      "comments_count": 0,
+      "created_at": "2026-12-14T03:36:45.361562+00:00"
+    }
+  ]
 }
