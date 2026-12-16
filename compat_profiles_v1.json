@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "profileVersion": "1.0",
+  "updatedAt": "2026-12-16",
+  "regions": {
+    "cn": {
+      "forceFreeLicenseFlagsOnStatusBar": true,
+      "cnMarkPaidFlagsOnStatusBar": false,
+      "globalPreferredDiyCategory": 10,
+      "globalFallbackCategoryOnHang": 1,
+      "globalApplyHangTimeoutMs": 15000,
+      "enableOriginOs7NativeApkPacks": true,
+      "allowCnId22MorphCards": false
+    },
+    "global": {
+      "forceFreeLicenseFlagsOnStatusBar": true,
+      "cnMarkPaidFlagsOnStatusBar": false,
+      "globalPreferredDiyCategory": 10,
+      "globalFallbackCategoryOnHang": 1,
+      "globalApplyHangTimeoutMs": 15000,
+      "enableOriginOs7NativeApkPacks": false,
+      "allowCnId22MorphCards": false
+    },
+    "pct_kz": {
+      "forceFreeLicenseFlagsOnStatusBar": true,
+      "cnMarkPaidFlagsOnStatusBar": false,
+      "globalPreferredDiyCategory": 10,
+      "globalFallbackCategoryOnHang": 1,
+      "globalApplyHangTimeoutMs": 15000,
+      "enableOriginOs7NativeApkPacks": true,
+      "allowCnId22MorphCards": false
+    }
+  },
+  "overrides": [
+    {
+      "id": "cn_itheme_24_2_antitrial",
+      "match": {
+        "region": "CN",
+        "themeAppMinVersion": "24.2"
+      },
+      "patch": {
+        "forceFreeLicenseFlagsOnStatusBar": true,
+        "cnMarkPaidFlagsOnStatusBar": false
+      }
+    },
+    {
+      "id": "global_os6_category_fallback",
+      "match": {
+        "region": "GLOBAL",
+        "apiMin": 34
+      },
+      "patch": {
+        "globalPreferredDiyCategory": 10,
+        "globalFallbackCategoryOnHang": 1,
+        "globalApplyHangTimeoutMs": 15000
+      }
+    },
+    {
+      "id": "pct_kz_global_profile",
+      "match": {
+        "region": "PCT",
+        "originOsMinMajor": 6
+      },
+      "patch": {
+        "globalPreferredDiyCategory": 10,
+        "globalFallbackCategoryOnHang": 1,
+        "enableOriginOs7NativeApkPacks": true
+      }
+    },
+    {
+      "id": "cn_originos7_native_apk",
+      "match": {
+        "region": "CN",
+        "originOsMinMajor": 7
+      },
+      "patch": {
+        "enableOriginOs7NativeApkPacks": true,
+        "allowCnId22MorphCards": false
+      }
+    }
+  ]
+}

@@ -23,3 +23,8 @@
 - Крупные бинарные APK-файлы новых сборок размещаются исключительно в **GitHub Releases**, а в `update.json` передаются `versionCode`, `versionName`, `apkUrl`, `apkSizeBytes`, `catalogUrl` и `changelog`.
 - Элементы каталога в `catalog.json` используют поля `id`, `kind` (`theme`, `iconpack`, `font`, `wallpaper`, `kwgt`, `aod`), `title`, `subtitle`, `author`, `previewUrl`, `downloadUrl`, `sizeBytes` и метаданные стиля.
 - Существующие URL веток `main`, `beta`, `global`, `global-beta` и структура JSON не удаляются и не ломаются при выпуске будущих версий **4.0 Unified**, чтобы пользователи старых сборок без сбоев получали OTA-уведомления и каталог.
+
+## Дополнительные JSON-файлы в корне `main`
+
+- `compat_profiles_v1.json` — облачные профили совместимости для **CN**, **Global** и **PCT** (оверрайды флагов `ThemeItem`, категорий применения и параметров совместимости для новых версий `com.bbk.theme` и `com.bbk.launcher2`); клиент читает файл с поддержкой `ETag`/`304`, а в оффлайне использует встроенный в APK профиль.
+- `community_catalog.json` — синхронизированный каталог одобренных публикаций сообщества.
