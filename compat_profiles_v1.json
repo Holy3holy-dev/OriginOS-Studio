@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "profileVersion": "1.0",
+  "profileVersion": "1.1",
   "updatedAt": "2026-12-16",
   "regions": {
     "cn": {
@@ -72,6 +72,17 @@
       "match": {
         "region": "CN",
         "originOsMinMajor": 7
+      },
+      "patch": {
+        "enableOriginOs7NativeApkPacks": true,
+        "allowCnId22MorphCards": false
+      }
+    },
+    {
+      "id": "cn_launcher_17_0_454_apk_packs",
+      "match": {
+        "region": "CN",
+        "launcherAppMinVersion": "17.0.0.454"
       },
       "patch": {
         "enableOriginOs7NativeApkPacks": true,

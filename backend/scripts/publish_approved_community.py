@@ -24,13 +24,17 @@ GITHUB_REPO = os.environ.get("GITHUB_REPOSITORY", "Holy3holy-dev/OriginOS-Studio
 RELEASE_TAG = os.environ.get("RELEASE_TAG", "community-assets-v1")
 
 FORBIDDEN_ARCHIVE_EXTS = (".apk", ".dex", ".so", ".exe", ".dll", ".sh", ".bat", ".cmd", ".jar")
-MAX_ARCHIVE_BYTES = 25 * 1024 * 1024
-MAX_UNCOMPRESSED_BYTES = 160 * 1024 * 1024
+CHUNKED_PATH_PREFIX = "chunked:"
+MAX_CHUNK_COUNT = 64
+MAX_MANIFEST_BYTES = 256 * 1024
+MAX_ARCHIVE_BYTES = 500 * 1024 * 1024
+MAX_UNCOMPRESSED_BYTES = 2 * 1024 * 1024 * 1024
 MAX_EXTERNAL_BYTES = 2 * 1024 * 1024 * 1024
 MAX_EXTERNAL_UNCOMPRESSED_BYTES = 4 * 1024 * 1024 * 1024
 MAX_ZIP_RATIO = 120.0
 ALLOWED_ASSET_EXTS = (".itz", ".mtz", ".zip", ".kwgt", ".ttf", ".otf", ".mp4", ".webp", ".png", ".bin")
 CHUNK_BYTES = 1024 * 1024
+YANDEX_DISK_HOSTS = ("disk.yandex.ru", "disk.yandex.com", "yadi.sk")
 
 
 def http_json(url, method="GET", headers=None, body=None):
@@ -253,10 +257,26 @@ def _pick_ext_from_response(url, content_disp, file_path):
     return ".zip" if head[:2] == b"PK" else ".bin"
 
 
+def resolve_yandex_disk_download_url(public_url):
+    """Преобразует публичную ссылку Яндекс.Диска в прямой HTTPS-URL через официальный публичный API."""
+    api_url = (
+        "https://cloud-api.yandex.net/v1/disk/public/resources/download?public_key="
+        + urllib.parse.quote(public_url, safe="")
+    )
+    data = http_json(api_url, headers={"User-Agent": "OriginStudio-CommunityBot"})
+    href = (data or {}).get("href", "").strip()
+    if not href:
+        raise ValueError("Yandex Disk public link did not return a download href")
+    return normalize_external_download_url(href)
+
+
 def download_external_url_to_file(raw_url, dest_path, max_bytes=MAX_EXTERNAL_BYTES):
     """Потоково скачивает внешний ресурс во временный файл на диске и возвращает (size, sha256, ext)."""
     norm_url = normalize_external_download_url(raw_url)
-    host = urllib.parse.urlsplit(norm_url).hostname
+    host = (urllib.parse.urlsplit(norm_url).hostname or "").lower()
+    if host in YANDEX_DISK_HOSTS:
+        norm_url = resolve_yandex_disk_download_url(norm_url)
+        host = (urllib.parse.urlsplit(norm_url).hostname or "").lower()
     _assert_public_host(host)
 
     opener = urllib.request.build_opener(_SafeHttpsRedirectHandler)
@@ -306,6 +326,117 @@ def download_storage_object(storage_path):
         return resp.read()
 
 
+def download_storage_object_to_stream(storage_path, out_fh, max_bytes, total_hasher=None):
+    """Потоково скачивает объект из pending-uploads прямо в файловый поток, возвращая (size, part_sha256)."""
+    enc = urllib.parse.quote(storage_path.lstrip("/"), safe="/")
+    url = f"{SUPABASE_URL}/storage/v1/object/pending-uploads/{enc}"
+    req = urllib.request.Request(
+        url,
+        headers={
+            "apikey": SERVICE_KEY,
+            "Authorization": f"Bearer {SERVICE_KEY}",
+            "User-Agent": "OriginStudio-CommunityBot",
+        },
+    )
+    part_hasher = hashlib.sha256()
+    part_total = 0
+    with urllib.request.urlopen(req, timeout=180) as resp:
+        while True:
+            chunk = resp.read(CHUNK_BYTES)
+            if not chunk:
+                break
+            part_total += len(chunk)
+            if part_total > max_bytes:
+                raise ValueError(f"Storage object exceeds limit ({max_bytes} bytes)")
+            out_fh.write(chunk)
+            part_hasher.update(chunk)
+            if total_hasher is not None:
+                total_hasher.update(chunk)
+    return part_total, part_hasher.hexdigest().lower()
+
+
+def _validate_manifest_path(manifest_path):
+    clean = (manifest_path or "").strip()
+    if not clean or clean.startswith("/") or "\\" in clean or ".." in clean or not clean.endswith("/manifest.json"):
+        raise ValueError(f"Invalid chunked manifest path: {manifest_path}")
+    parent_prefix = clean[:-len("manifest.json")]
+    if parent_prefix.count("/") < 2:
+        raise ValueError(f"Invalid chunked parent prefix: {parent_prefix}")
+    return clean, parent_prefix
+
+
+def assemble_chunked_storage_to_file(chunked_ref, dest_path, max_bytes=MAX_ARCHIVE_BYTES):
+    """
+    Потоково собирает чанковую загрузку (`chunked:<uid>/<uploadId>/manifest.json`) на диск runner'а,
+    проверяя целостность каждого чанка и защиту от path traversal.
+    Возвращает (actual_size, actual_sha256, ext, cleanup_paths).
+    """
+    manifest_raw_path = chunked_ref[len(CHUNKED_PATH_PREFIX):]
+    manifest_path, parent_prefix = _validate_manifest_path(manifest_raw_path)
+
+    raw_manifest = download_storage_object(manifest_path)
+    if not raw_manifest or len(raw_manifest) > MAX_MANIFEST_BYTES:
+        raise ValueError("Invalid or oversized chunked manifest")
+    try:
+        manifest = json.loads(raw_manifest.decode("utf-8"))
+    except Exception as exc:
+        raise ValueError(f"Malformed chunked manifest JSON: {exc}") from exc
+
+    parts = manifest.get("parts")
+    if not isinstance(parts, list) or not parts or len(parts) > MAX_CHUNK_COUNT:
+        raise ValueError("Invalid chunked manifest parts list")
+
+    file_name = str(manifest.get("file_name") or "asset.bin")
+    low_name = file_name.lower()
+    if any(low_name.endswith(bad) for bad in FORBIDDEN_ARCHIVE_EXTS):
+        raise ValueError(f"Forbidden file extension in manifest: {file_name}")
+
+    expected_total = int(manifest.get("total_size") or 0)
+    if expected_total <= 0 or expected_total > max_bytes:
+        raise ValueError(f"Invalid declared total_size in manifest: {expected_total}")
+
+    total_hasher = hashlib.sha256()
+    total_written = 0
+    cleanup_paths = []
+
+    with open(dest_path, "wb") as out_fh:
+        for idx, part in enumerate(parts):
+            if not isinstance(part, dict):
+                raise ValueError(f"Invalid part descriptor at index {idx}")
+            part_path = str(part.get("path") or "").strip()
+            if not part_path.startswith(parent_prefix) or ".." in part_path or "\\" in part_path:
+                raise ValueError(f"Forbidden chunk path outside upload prefix: {part_path}")
+            cleanup_paths.append(part_path)
+            remaining = max_bytes - total_written
+            if remaining <= 0:
+                raise ValueError(f"Chunked upload exceeds max size ({max_bytes} bytes)")
+            part_size, part_sha = download_storage_object_to_stream(
+                part_path, out_fh, remaining, total_hasher=total_hasher
+            )
+            decl_size = int(part.get("size") or 0)
+            if decl_size > 0 and part_size != decl_size:
+                raise ValueError(f"Chunk {idx} size mismatch: expected={decl_size} actual={part_size}")
+            decl_sha = str(part.get("sha256") or "").strip().lower()
+            if decl_sha and part_sha != decl_sha:
+                raise ValueError(f"Chunk {idx} SHA256 mismatch")
+            total_written += part_size
+
+    cleanup_paths.append(manifest_path)
+
+    if total_written != expected_total:
+        raise ValueError(f"Assembled size mismatch: expected={expected_total} actual={total_written}")
+
+    actual_sha = total_hasher.hexdigest().lower()
+    manifest_sha = str(manifest.get("sha256") or "").strip().lower()
+    if manifest_sha and actual_sha != manifest_sha:
+        raise ValueError(f"Manifest SHA256 mismatch: expected={manifest_sha} actual={actual_sha}")
+
+    ext = os.path.splitext(file_name)[1].lower()
+    if ext not in ALLOWED_ASSET_EXTS:
+        ext = _pick_ext_from_response("", "", dest_path)
+    return total_written, actual_sha, ext, cleanup_paths
+
+
 def delete_storage_object(storage_path):
     if not storage_path or storage_path.startswith(("http://", "https://")):
         return
@@ -324,6 +455,33 @@ def delete_storage_object(storage_path):
         urllib.request.urlopen(req, timeout=30).read()
     except Exception as exc:
         print(f"Warn: failed to cleanup {storage_path}: {exc}")
+
+
+def delete_storage_ref(storage_ref, known_cleanup_paths=None):
+    """Удаляет одиночный объект или всю группу чанков + manifest.json из pending-uploads."""
+    if not storage_ref or storage_ref.startswith(("http://", "https://")):
+        return
+    if known_cleanup_paths:
+        for p in known_cleanup_paths:
+            delete_storage_object(p)
+        return
+    if storage_ref.startswith(CHUNKED_PATH_PREFIX):
+        try:
+            manifest_path, parent_prefix = _validate_manifest_path(storage_ref[len(CHUNKED_PATH_PREFIX):])
+            try:
+                raw_manifest = download_storage_object(manifest_path)
+                manifest = json.loads(raw_manifest.decode("utf-8"))
+                for part in manifest.get("parts") or []:
+                    part_path = str((part or {}).get("path") or "").strip()
+                    if part_path.startswith(parent_prefix) and ".." not in part_path:
+                        delete_storage_object(part_path)
+            except Exception as exc:
+                print(f"Warn: could not expand chunked manifest {manifest_path} during cleanup: {exc}")
+            delete_storage_object(manifest_path)
+        except Exception as exc:
+            print(f"Warn: invalid chunked ref during cleanup {storage_ref}: {exc}")
+        return
+    delete_storage_object(storage_ref)
 
 
 def validate_payload_file(file_path, expected_sha256="", max_bytes=MAX_ARCHIVE_BYTES, max_uncompressed=MAX_UNCOMPRESSED_BYTES):
@@ -405,7 +563,7 @@ def cleanup_rejected_storage():
         sub_id = item.get("id", "")
         t_path = item.get("storage_temp_path", "")
         p_path = item.get("preview_temp_path", "")
-        delete_storage_object(t_path)
+        delete_storage_ref(t_path)
         delete_storage_object(p_path)
         if sub_id:
             try:
@@ -436,30 +594,49 @@ def main():
             release = ensure_github_release()
         sub_id = item["id"]
         is_external_link = temp_path.lower().startswith("https://")
-        tmp_ext_path = ""
+        is_chunked_upload = temp_path.startswith(CHUNKED_PATH_PREFIX)
+        tmp_work_path = ""
+        cleanup_paths = None
         try:
+            fd, tmp_work_path = tempfile.mkstemp(prefix=f"comm_{sub_id}_", suffix=".tmp")
+            os.close(fd)
             if is_external_link:
-                fd, tmp_ext_path = tempfile.mkstemp(prefix=f"comm_{sub_id}_", suffix=".tmp")
-                os.close(fd)
                 actual_size, actual_sha, ext = download_external_url_to_file(
-                    temp_path, tmp_ext_path, MAX_EXTERNAL_BYTES
+                    temp_path, tmp_work_path, MAX_EXTERNAL_BYTES
                 )
                 validate_payload_file(
-                    tmp_ext_path,
+                    tmp_work_path,
                     expected_sha256="",
                     max_bytes=MAX_EXTERNAL_BYTES,
                     max_uncompressed=MAX_EXTERNAL_UNCOMPRESSED_BYTES,
                 )
-                asset_name = f"comm_{sub_id}{ext}"
-                rel_url = upload_release_asset_file(release, asset_name, tmp_ext_path)
+            elif is_chunked_upload:
+                actual_size, actual_sha, ext, cleanup_paths = assemble_chunked_storage_to_file(
+                    temp_path, tmp_work_path, MAX_ARCHIVE_BYTES
+                )
+                validate_payload_file(
+                    tmp_work_path,
+                    expected_sha256=item.get("sha256", ""),
+                    max_bytes=MAX_ARCHIVE_BYTES,
+                    max_uncompressed=MAX_UNCOMPRESSED_BYTES,
+                )
             else:
                 ext = os.path.splitext(temp_path)[1].lower() or ".bin"
-                raw = download_storage_object(temp_path)
-                validate_payload(raw, item.get("sha256", ""))
-                actual_size = len(raw)
-                actual_sha = item.get("sha256", "")
-                asset_name = f"comm_{sub_id}{ext}"
-                rel_url = upload_release_asset(release, asset_name, raw)
+                if ext in FORBIDDEN_ARCHIVE_EXTS:
+                    raise ValueError(f"Forbidden file extension: {ext}")
+                with open(tmp_work_path, "wb") as out_fh:
+                    actual_size, actual_sha = download_storage_object_to_stream(
+                        temp_path, out_fh, MAX_ARCHIVE_BYTES
+                    )
+                validate_payload_file(
+                    tmp_work_path,
+                    expected_sha256=item.get("sha256", ""),
+                    max_bytes=MAX_ARCHIVE_BYTES,
+                    max_uncompressed=MAX_UNCOMPRESSED_BYTES,
+                )
+
+            asset_name = f"comm_{sub_id}{ext}"
+            rel_url = upload_release_asset_file(release, asset_name, tmp_work_path)
 
             prev_url = item.get("preview_url", "")
             prev_temp = item.get("preview_temp_path", "")
@@ -477,14 +654,14 @@ def main():
                 "storage_temp_path": "",
                 "preview_temp_path": "",
             }
-            if is_external_link:
+            if is_external_link or is_chunked_upload:
                 patch_fields["sha256"] = actual_sha
                 patch_fields["size_bytes"] = actual_size
                 item["sha256"] = actual_sha
                 item["size_bytes"] = actual_size
 
             patch_submission(sub_id, patch_fields)
-            delete_storage_object(temp_path)
+            delete_storage_ref(temp_path, cleanup_paths)
             delete_storage_object(prev_temp)
             item["release_url"] = rel_url
             item["preview_url"] = prev_url
@@ -498,7 +675,7 @@ def main():
                     "storage_temp_path": "",
                     "preview_temp_path": "",
                 })
-                delete_storage_object(temp_path)
+                delete_storage_ref(temp_path, cleanup_paths)
                 delete_storage_object(item.get("preview_temp_path", ""))
             except Exception as cleanup_exc:
                 print(f"Warn: failed to reject/cleanup {sub_id}: {cleanup_exc}")
@@ -506,8 +683,8 @@ def main():
         except Exception as exc:
             print(f"Warn: transient error publishing {sub_id} (will retry next run): {exc}")
         finally:
-            if tmp_ext_path and os.path.exists(tmp_ext_path):
-                os.unlink(tmp_ext_path)
+            if tmp_work_path and os.path.exists(tmp_work_path):
+                os.unlink(tmp_work_path)
 
     try:
         cleanup_rejected_storage()
