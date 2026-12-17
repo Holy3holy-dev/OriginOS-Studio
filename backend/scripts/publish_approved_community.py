@@ -24,6 +24,28 @@ GITHUB_REPO = os.environ.get("GITHUB_REPOSITORY", "Holy3holy-dev/OriginOS-Studio
 RELEASE_TAG = os.environ.get("RELEASE_TAG", "community-assets-v1")
 
 FORBIDDEN_ARCHIVE_EXTS = (".apk", ".dex", ".so", ".exe", ".dll", ".sh", ".bat", ".cmd", ".jar")
+FORBIDDEN_APK_INNER_EXTS = (".so", ".exe", ".dll", ".sh", ".bat", ".cmd", ".jar")
+FORBIDDEN_APK_PERMISSIONS = (
+    "android.permission.REQUEST_INSTALL_PACKAGES",
+    "android.permission.BIND_ACCESSIBILITY_SERVICE",
+    "android.permission.SYSTEM_ALERT_WINDOW",
+    "android.permission.WRITE_SECURE_SETTINGS",
+    "android.permission.MANAGE_EXTERNAL_STORAGE",
+    "android.permission.READ_SMS",
+    "android.permission.SEND_SMS",
+    "android.permission.RECEIVE_SMS",
+    "android.permission.READ_CONTACTS",
+    "android.permission.WRITE_CONTACTS",
+    "android.permission.READ_CALL_LOG",
+    "android.permission.CALL_PHONE",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.CAMERA",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_BACKGROUND_LOCATION",
+    "android.permission.READ_PHONE_STATE",
+    "android.permission.BIND_DEVICE_ADMIN",
+)
+MAX_APK_DEX_BYTES = 16 * 1024 * 1024
 CHUNKED_PATH_PREFIX = "chunked:"
 MAX_CHUNK_COUNT = 64
 MAX_MANIFEST_BYTES = 256 * 1024
@@ -32,7 +54,7 @@ MAX_UNCOMPRESSED_BYTES = 2 * 1024 * 1024 * 1024
 MAX_EXTERNAL_BYTES = 2 * 1024 * 1024 * 1024
 MAX_EXTERNAL_UNCOMPRESSED_BYTES = 4 * 1024 * 1024 * 1024
 MAX_ZIP_RATIO = 120.0
-ALLOWED_ASSET_EXTS = (".itz", ".mtz", ".zip", ".kwgt", ".ttf", ".otf", ".mp4", ".webp", ".png", ".bin")
+ALLOWED_ASSET_EXTS = (".itz", ".mtz", ".zip", ".apk", ".kwgt", ".ttf", ".otf", ".mp4", ".webp", ".png", ".bin")
 CHUNK_BYTES = 1024 * 1024
 YANDEX_DISK_HOSTS = ("disk.yandex.ru", "disk.yandex.com", "yadi.sk")
 
@@ -194,8 +216,12 @@ class _SafeHttpsRedirectHandler(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, next_url)
 
 
-def normalize_external_download_url(raw_url):
-    """Проверяет и преобразует внешнюю HTTPS-ссылку (Google Drive / Dropbox / прямую) в прямой URL."""
+def _is_iconpack_kind(kind):
+    return (kind or "").strip().lower() == "iconpack"
+
+
+def normalize_external_download_url(raw_url, kind=""):
+    """Проверяет и преобразует внешнюю HTTPS-ссылку (Google Drive / Dropbox / Яндекс.Диск / прямую) в прямой URL."""
     url = (raw_url or "").strip()
     if not url:
         raise ValueError("Empty external URL")
@@ -218,8 +244,8 @@ def normalize_external_download_url(raw_url):
             raise
 
     low_path = parsed.path.lower()
-    if low_path.endswith(".apk") or ".apk" in urllib.parse.unquote(low_path):
-        raise ValueError("APK files are forbidden")
+    if (low_path.endswith(".apk") or ".apk" in urllib.parse.unquote(low_path)) and not _is_iconpack_kind(kind):
+        raise ValueError("APK files are only allowed in the iconpack category")
 
     # Преобразование ссылок Google Drive в прямую ссылку скачивания
     if host == "drive.google.com":
@@ -238,7 +264,7 @@ def normalize_external_download_url(raw_url):
     return url
 
 
-def _pick_ext_from_response(url, content_disp, file_path):
+def _pick_ext_from_response(url, content_disp, file_path, kind=""):
     """Определяет безопасное расширение по заголовку ответа, URL или сигнатуре PK."""
     candidates = []
     if content_disp:
@@ -248,6 +274,10 @@ def _pick_ext_from_response(url, content_disp, file_path):
     candidates.append(urllib.parse.urlsplit(url).path)
     for cand in candidates:
         ext = os.path.splitext(cand)[1].lower()
+        if ext == ".apk":
+            if _is_iconpack_kind(kind):
+                return ".apk"
+            raise ValueError("APK files are only allowed in the iconpack category")
         if ext in FORBIDDEN_ARCHIVE_EXTS:
             raise ValueError(f"Forbidden file extension: {ext}")
         if ext in ALLOWED_ASSET_EXTS:
@@ -257,7 +287,7 @@ def _pick_ext_from_response(url, content_disp, file_path):
     return ".zip" if head[:2] == b"PK" else ".bin"
 
 
-def resolve_yandex_disk_download_url(public_url):
+def resolve_yandex_disk_download_url(public_url, kind=""):
     """Преобразует публичную ссылку Яндекс.Диска в прямой HTTPS-URL через официальный публичный API."""
     api_url = (
         "https://cloud-api.yandex.net/v1/disk/public/resources/download?public_key="
@@ -267,15 +297,15 @@ def resolve_yandex_disk_download_url(public_url):
     href = (data or {}).get("href", "").strip()
     if not href:
         raise ValueError("Yandex Disk public link did not return a download href")
-    return normalize_external_download_url(href)
+    return normalize_external_download_url(href, kind=kind)
 
 
-def download_external_url_to_file(raw_url, dest_path, max_bytes=MAX_EXTERNAL_BYTES):
+def download_external_url_to_file(raw_url, dest_path, max_bytes=MAX_EXTERNAL_BYTES, kind=""):
     """Потоково скачивает внешний ресурс во временный файл на диске и возвращает (size, sha256, ext)."""
-    norm_url = normalize_external_download_url(raw_url)
+    norm_url = normalize_external_download_url(raw_url, kind=kind)
     host = (urllib.parse.urlsplit(norm_url).hostname or "").lower()
     if host in YANDEX_DISK_HOSTS:
-        norm_url = resolve_yandex_disk_download_url(norm_url)
+        norm_url = resolve_yandex_disk_download_url(norm_url, kind=kind)
         host = (urllib.parse.urlsplit(norm_url).hostname or "").lower()
     _assert_public_host(host)
 
@@ -307,7 +337,7 @@ def download_external_url_to_file(raw_url, dest_path, max_bytes=MAX_EXTERNAL_BYT
 
     if total == 0:
         raise ValueError("External file is empty")
-    ext = _pick_ext_from_response(final_url, content_disp, dest_path)
+    ext = _pick_ext_from_response(final_url, content_disp, dest_path, kind=kind)
     return total, hasher.hexdigest().lower(), ext
 
 
@@ -365,7 +395,7 @@ def _validate_manifest_path(manifest_path):
     return clean, parent_prefix
 
 
-def assemble_chunked_storage_to_file(chunked_ref, dest_path, max_bytes=MAX_ARCHIVE_BYTES):
+def assemble_chunked_storage_to_file(chunked_ref, dest_path, max_bytes=MAX_ARCHIVE_BYTES, kind=""):
     """
     Потоково собирает чанковую загрузку (`chunked:<uid>/<uploadId>/manifest.json`) на диск runner'а,
     проверяя целостность каждого чанка и защиту от path traversal.
@@ -388,7 +418,10 @@ def assemble_chunked_storage_to_file(chunked_ref, dest_path, max_bytes=MAX_ARCHI
 
     file_name = str(manifest.get("file_name") or "asset.bin")
     low_name = file_name.lower()
-    if any(low_name.endswith(bad) for bad in FORBIDDEN_ARCHIVE_EXTS):
+    if low_name.endswith(".apk"):
+        if not _is_iconpack_kind(kind):
+            raise ValueError(f"APK files are only allowed in the iconpack category: {file_name}")
+    elif any(low_name.endswith(bad) for bad in FORBIDDEN_ARCHIVE_EXTS):
         raise ValueError(f"Forbidden file extension in manifest: {file_name}")
 
     expected_total = int(manifest.get("total_size") or 0)
@@ -484,8 +517,77 @@ def delete_storage_ref(storage_ref, known_cleanup_paths=None):
     delete_storage_object(storage_ref)
 
 
-def validate_payload_file(file_path, expected_sha256="", max_bytes=MAX_ARCHIVE_BYTES, max_uncompressed=MAX_UNCOMPRESSED_BYTES):
-    """Проверяет файл на диске: размер, SHA-256 и отсутствие запрещённых файлов/zip-бомбы в архиве."""
+def _extract_ascii_from_utf16le(raw_bytes, start_offset):
+    out = []
+    n = len(raw_bytes)
+    i = start_offset
+    while i + 1 < n:
+        lo = raw_bytes[i]
+        hi = raw_bytes[i + 1]
+        if hi == 0 and 0x20 <= lo <= 0x7E:
+            out.append(chr(lo))
+        else:
+            out.append(" ")
+        i += 2
+    return "".join(out)
+
+
+def validate_apk_icon_pack_file(file_path, max_uncompressed=MAX_UNCOMPRESSED_BYTES):
+    """Проверяет, что APK является безопасным иконпаком (appfilter/drawable, 0 .so, без опасных прав)."""
+    size = os.path.getsize(file_path)
+    has_manifest = False
+    has_iconpack_marker = False
+    dex_total = 0
+    total_uncomp = 0
+    manifest_bytes = b""
+
+    with zipfile.ZipFile(file_path, "r") as zf:
+        for info in zf.infolist():
+            low = info.filename.lower()
+            if ".." in low or low.endswith(FORBIDDEN_APK_INNER_EXTS):
+                raise ValueError(f"Unsafe APK icon pack entry: {info.filename}")
+            total_uncomp += info.file_size
+            if low == "androidmanifest.xml":
+                has_manifest = True
+                if info.file_size > 2 * 1024 * 1024:
+                    raise ValueError("Invalid APK icon pack: AndroidManifest.xml too large")
+                manifest_bytes = zf.read(info)
+            elif low.endswith(".dex"):
+                dex_total += info.file_size
+                if dex_total > MAX_APK_DEX_BYTES:
+                    raise ValueError(f"Unsafe APK icon pack: classes.dex exceeds {MAX_APK_DEX_BYTES} bytes")
+            elif (
+                low == "appfilter.xml"
+                or low.endswith(("/appfilter.xml", "/drawable.xml", "/icon_pack.xml", "/theme_resources.xml", "/iconpack.xml"))
+            ):
+                has_iconpack_marker = True
+
+    if total_uncomp > max_uncompressed:
+        raise ValueError(f"Zip-bomb protection triggered: {total_uncomp} bytes")
+    if size > 0 and (total_uncomp / float(size)) > MAX_ZIP_RATIO:
+        raise ValueError("Zip compression ratio exceeded")
+    if not has_manifest or len(manifest_bytes) < 16:
+        raise ValueError("Invalid APK icon pack: missing AndroidManifest.xml")
+    if not has_iconpack_marker:
+        raise ValueError("Invalid APK icon pack: missing appfilter.xml / drawable.xml")
+
+    utf8_view = manifest_bytes.decode("latin-1", errors="ignore")
+    utf16_even = _extract_ascii_from_utf16le(manifest_bytes, 0)
+    utf16_odd = _extract_ascii_from_utf16le(manifest_bytes, 1)
+    for perm in FORBIDDEN_APK_PERMISSIONS:
+        if perm in utf8_view or perm in utf16_even or perm in utf16_odd:
+            raise ValueError(f"Unsafe APK icon pack: forbidden permission {perm}")
+
+
+def validate_payload_file(
+    file_path,
+    expected_sha256="",
+    max_bytes=MAX_ARCHIVE_BYTES,
+    max_uncompressed=MAX_UNCOMPRESSED_BYTES,
+    kind="",
+    ext="",
+):
+    """Проверяет файл на диске: размер, SHA-256 и безопасность архива или APK-иконпака."""
     size = os.path.getsize(file_path)
     if size == 0 or size > max_bytes:
         raise ValueError(f"Invalid size: {size}")
@@ -503,6 +605,14 @@ def validate_payload_file(file_path, expected_sha256="", max_bytes=MAX_ARCHIVE_B
     actual_sha = hasher.hexdigest().lower()
     if expected_sha256 and actual_sha != expected_sha256.lower():
         raise ValueError(f"SHA256 mismatch: expected={expected_sha256} actual={actual_sha}")
+
+    if (ext or "").lower() == ".apk":
+        if not _is_iconpack_kind(kind):
+            raise ValueError("APK files are only allowed in the iconpack category")
+        if head != b"PK":
+            raise ValueError("Invalid APK file signature")
+        validate_apk_icon_pack_file(file_path, max_uncompressed=max_uncompressed)
+        return actual_sha, size
 
     if head == b"PK":
         with zipfile.ZipFile(file_path, "r") as zf:
@@ -593,6 +703,7 @@ def main():
         if release is None:
             release = ensure_github_release()
         sub_id = item["id"]
+        sub_kind = (item.get("kind") or "theme").strip().lower()
         is_external_link = temp_path.lower().startswith("https://")
         is_chunked_upload = temp_path.startswith(CHUNKED_PATH_PREFIX)
         tmp_work_path = ""
@@ -602,27 +713,34 @@ def main():
             os.close(fd)
             if is_external_link:
                 actual_size, actual_sha, ext = download_external_url_to_file(
-                    temp_path, tmp_work_path, MAX_EXTERNAL_BYTES
+                    temp_path, tmp_work_path, MAX_EXTERNAL_BYTES, kind=sub_kind
                 )
                 validate_payload_file(
                     tmp_work_path,
                     expected_sha256="",
                     max_bytes=MAX_EXTERNAL_BYTES,
                     max_uncompressed=MAX_EXTERNAL_UNCOMPRESSED_BYTES,
+                    kind=sub_kind,
+                    ext=ext,
                 )
             elif is_chunked_upload:
                 actual_size, actual_sha, ext, cleanup_paths = assemble_chunked_storage_to_file(
-                    temp_path, tmp_work_path, MAX_ARCHIVE_BYTES
+                    temp_path, tmp_work_path, MAX_ARCHIVE_BYTES, kind=sub_kind
                 )
                 validate_payload_file(
                     tmp_work_path,
                     expected_sha256=item.get("sha256", ""),
                     max_bytes=MAX_ARCHIVE_BYTES,
                     max_uncompressed=MAX_UNCOMPRESSED_BYTES,
+                    kind=sub_kind,
+                    ext=ext,
                 )
             else:
                 ext = os.path.splitext(temp_path)[1].lower() or ".bin"
-                if ext in FORBIDDEN_ARCHIVE_EXTS:
+                if ext == ".apk":
+                    if not _is_iconpack_kind(sub_kind):
+                        raise ValueError("APK files are only allowed in the iconpack category")
+                elif ext in FORBIDDEN_ARCHIVE_EXTS:
                     raise ValueError(f"Forbidden file extension: {ext}")
                 with open(tmp_work_path, "wb") as out_fh:
                     actual_size, actual_sha = download_storage_object_to_stream(
@@ -633,6 +751,8 @@ def main():
                     expected_sha256=item.get("sha256", ""),
                     max_bytes=MAX_ARCHIVE_BYTES,
                     max_uncompressed=MAX_UNCOMPRESSED_BYTES,
+                    kind=sub_kind,
+                    ext=ext,
                 )
 
             asset_name = f"comm_{sub_id}{ext}"
