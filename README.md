@@ -18,10 +18,10 @@
 
 | Ветка | Версия | Прошивка | Ссылка |
 | --- | --- | --- | --- |
-| **CN Stable** | `v2.9.25` (build `139`) | Китайский OriginOS 4–7 (`com.bbk.theme` CN) | **[Скачать OriginOS-Studio-2.9.25.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.9.25/OriginOS-Studio-2.9.25.apk)** |
-| **CN Beta** | `v3.0.0-beta19` (build `202`) | Китайский OriginOS 4–7 (ранний тест) | **[Скачать OriginOS-Studio-3.0.0-beta19.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v3.0.0-beta19/OriginOS-Studio-3.0.0-beta19.apk)** |
-| **Global Stable** | `v1.3.33` (build `154`) | Global Funtouch OS / Global OriginOS | **[Скачать OriginOS-Studio-Global-1.3.33.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-v1.3.33/OriginOS-Studio-Global-1.3.33.apk)** |
-| **Global Beta** | `v1.4.0-beta72` (build `272`) | Global Funtouch / OriginOS (экспериментальная) | **[Скачать OriginOS-Studio-Global-Beta-1.4.0-beta72.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/global-beta-v1.4.0-b72/OriginOS-Studio-Global-Beta-1.4.0-beta72.apk)** |
+| **CN Stable** | `v2.9.25` (build `139`) | Китайский OriginOS 4–7 (`com.bbk.theme` CN) | **[Скачать OriginOS-Studio-2.9.26.apk (Прямая ссылка)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.9.26/OriginOS-Studio-2.9.26.apk)** |
+| **CN Beta** | `v3.0.0-beta19` (build `202`) | Китайский OriginOS 4–7 (ранний тест) | **[Скачать OriginOS-Studio-2.9.26.apk (Прямая ссылка)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.9.26/OriginOS-Studio-2.9.26.apk)** |
+| **Global Stable** | `v1.3.33` (build `154`) | Global Funtouch OS / Global OriginOS | **[Скачать OriginOS-Studio-2.9.26.apk (Прямая ссылка)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.9.26/OriginOS-Studio-2.9.26.apk)** |
+| **Global Beta** | `v1.4.0-beta72` (build `272`) | Global Funtouch / OriginOS (экспериментальная) | **[Скачать OriginOS-Studio-2.9.26.apk (Прямая ссылка)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.9.26/OriginOS-Studio-2.9.26.apk)** |
 
 - **[Все релизы и архив предыдущих версий (GitHub Releases)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases)**
 - Установленные сборки автоматически получают обновления каталога тем, шрифтов, иконпаков, обоев и новых версий APK прямо внутри приложения.
