@@ -1,9 +1,9 @@
 {
-  "versionCode": 40002,
-  "versionName": "4.0.2",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.2/OriginOS-Studio-4.0.2.apk",
-  "apkSizeBytes": 10174922,
+  "versionCode": 40003,
+  "versionName": "4.0.3",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.3/OriginOS-Studio-4.0.3.apk",
+  "apkSizeBytes": 10202218,
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "🛠 OriginOS Studio 4.0.2 — срочный хотфикс стабильности\n\n• Полностью исправлен вылет приложения при перетаскивании ползунков «Плавное скругление углов» и «Размер символа внутри значка» (а также защищены все GlassSlider и GlassSwitch во всех разделах).\n• Исправлено смещение иконки Калькулятора (и восстановлен чёткий знак «=» внутри кружка) в стилях Material You / Стекло с системными векторами OriginOS.\n• Включает все исправления 4.0.1: защита от цикла перезапуска стола на Global Android 16, полный докрас сторонних иконок и AyuGram, переход и лайки Островка (Яндекс Музыка / VK / Spotify), 1-тап дамп SystemUI и 12 языков."
+  "changelog": "🛠 OriginOS Studio 4.0.3 — хотфикс шрифтов, iOS-эмодзи и CN Спец. возможностей\n\n• Починено вшивание 4 229 векторных COLR v3 эмодзи iOS в шрифт на Global («Применить шрифт + 🍎 iOS эмодзи») с живым прогрессом загрузки/слияния и честным выводом ошибок.\n• Закрыто применение чужого шрифта-носителя на Global (iekie Callasweet и др.): запрет клика по Apply при скачивании носителя, побайтовая проверка распакованного .ttf, автоповтор и гарантированный откат при сбое.\n• Добавлен 1-клик выбор системных шрифтов устройства (Vivo Sans, iQOO Sans, VivoType, Roboto) на экране «Шрифт» для мгновенного вшивания iOS-эмодзи (Global и CN).\n• На CN Android 13–16 (OriginOS 5–7, включая X300 Ultra) при включении службы автоприменения добавлен диалог с кнопкой быстрого снятия «Ограниченных настроек» (О приложении → ⋮ → Разрешить).\n• Переводы всех новых строк синхронизированы для 12 языков."
 }
