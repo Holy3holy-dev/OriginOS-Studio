@@ -1,9 +1,9 @@
 {
-  "versionCode": 40001,
-  "versionName": "4.0.1",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.1/OriginOS-Studio-4.0.1.apk",
-  "apkSizeBytes": 10174486,
+  "versionCode": 40002,
+  "versionName": "4.0.2",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.2/OriginOS-Studio-4.0.2.apk",
+  "apkSizeBytes": 10174922,
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "🛠 OriginOS Studio 4.0.1 — срочный хотфикс\n\n• Global Android 16 (критическое): устранён цикл перезагрузок рабочего стола / обновления темы на прошивках с ограничением записи Settings.System.\n• Global-перекраска иконок: гарантированный докрас сторонних приложений (TikTok, DeepSeek, Яндекс Музыка, игры) даже при выключенном системном монохроме; исправлен перекрас AyuGram / Telegram.\n• Мост Островка: исправлен переход по нажатию на песню на Android 16 (открывает сразу Яндекс Музыку / VK / Spotify вместо Студии) и добавлены лайки в Яндекс Музыке и ВКонтакте.\n• Добавлена кнопка «Дамп SystemUI (Статус-бар)» в «Система → Дополнительно».\n• Завершены переводы во всех 12 языках и исправлена обрезка бейджа версии в шапке."
+  "changelog": "🛠 OriginOS Studio 4.0.2 — срочный хотфикс стабильности\n\n• Полностью исправлен вылет приложения при перетаскивании ползунков «Плавное скругление углов» и «Размер символа внутри значка» (а также защищены все GlassSlider и GlassSwitch во всех разделах).\n• Исправлено смещение иконки Калькулятора (и восстановлен чёткий знак «=» внутри кружка) в стилях Material You / Стекло с системными векторами OriginOS.\n• Включает все исправления 4.0.1: защита от цикла перезапуска стола на Global Android 16, полный докрас сторонних иконок и AyuGram, переход и лайки Островка (Яндекс Музыка / VK / Spotify), 1-тап дамп SystemUI и 12 языков."
 }
