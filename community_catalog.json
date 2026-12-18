@@ -1,4 +1,67 @@
 {
   "schema_version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "5db8941f-74fb-4ca1-b8df-37be3b077ce9",
+      "author_id": "cef7e7da-097a-4004-a3b0-bca0cfbbb819",
+      "author_name": "HL",
+      "kind": "iconpack",
+      "title": "Prism Pearl 1.8",
+      "description": "Light pearlescent glass APK icon pack - 12000+ icons, 50000+ mappings for OriginOS 7 and Hybrid mode",
+      "tags": [
+        "prism",
+        "pearl",
+        "glass",
+        "light",
+        "apk",
+        "iconpack"
+      ],
+      "region_scope": "all",
+      "release_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/comm_5db8941f-74fb-4ca1-b8df-37be3b077ce9.apk",
+      "preview_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/prev_5db8941f-74fb-4ca1-b8df-37be3b077ce9.webp",
+      "sha256": "4fa11bafe46e9cd9a8090cc2ae745e972ed15103077ea36f926e76585f0b7e57",
+      "size_bytes": 119064777,
+      "likes_count": 0,
+      "comments_count": 0,
+      "created_at": "2026-12-18T01:56:24.658505+00:00"
+    },
+    {
+      "id": "2ee1d364-8a52-4d16-8804-529ee90b943f",
+      "author_id": "e44b2cf4-dbb9-4660-95fe-4ec7fe6befa8",
+      "author_name": "HL",
+      "kind": "iconpack",
+      "title": "PrismMonet Icons",
+      "description": "",
+      "tags": [
+        "monet",
+        "apk",
+        "icons"
+      ],
+      "region_scope": "all",
+      "release_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/comm_2ee1d364-8a52-4d16-8804-529ee90b943f.apk",
+      "preview_url": "",
+      "sha256": "2b409726baa34d971e5215e39c7c5d813eb87e9223caf4abdaa248694296b771",
+      "size_bytes": 124850960,
+      "likes_count": 0,
+      "comments_count": 0,
+      "created_at": "2026-12-17T15:28:18.914197+00:00"
+    },
+    {
+      "id": "3b555826-06dd-4235-bbcf-d0fcd80e1610",
+      "author_id": "e44b2cf4-dbb9-4660-95fe-4ec7fe6befa8",
+      "author_name": "HL",
+      "kind": "iconpack",
+      "title": "M3 White Icons",
+      "description": "",
+      "tags": [],
+      "region_scope": "all",
+      "release_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/comm_3b555826-06dd-4235-bbcf-d0fcd80e1610.itz",
+      "preview_url": "",
+      "sha256": "03f411047cb587b4647c84f4b52d207648380a7ee6e5eacc24a6cfba218d1b85",
+      "size_bytes": 123198530,
+      "likes_count": 0,
+      "comments_count": 0,
+      "created_at": "2026-12-17T14:48:08.615787+00:00"
+    }
+  ]
 }
