@@ -1,9 +1,9 @@
 {
-  "versionCode": 40004,
-  "versionName": "4.0.4",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.4/OriginOS-Studio-4.0.4.apk",
-  "apkSizeBytes": 10217318,
+  "versionCode": 40005,
+  "versionName": "4.0.5",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.5/OriginOS-Studio-4.0.5.apk",
+  "apkSizeBytes": 10223898,
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.0.4 — эмодзи Apple iOS 26.4, фикс автоустановки OTA и папка кэша\n\n• Эмодзи Apple iOS 26.4 (4 478 эмодзи, включая 7 новых Unicode 17.0 и 242 новые ZWJ-комбинации): обновлён векторный мастер COLR HD для вшивания в Vivo Sans / iQOO Sans / VivoType / Roboto и свой .ttf (CN + Global), а также чистый PNG-пакет 1:1 (CN); старый кэш iOS 18.4 очищается автоматически.\n• Исправлен запуск автоустановки OTA-обновлений: системный установщик теперь открывается сразу после загрузки без ложного ухода в фон, отложенный APK сохраняется между перезапусками, а клик по уведомлению «Скачано» мгновенно запускает установку.\n• В карточку «Система → Обновления и кэш» добавлена кнопка «📂 Папка кэша»: показывает скачанные APK, шрифты и пакеты с установкой APK в 1 касание, удалением и кнопкой «📂 Открыть в Файлах» (синхронизация в Загрузки/OriginStudio/Cache).\n• Переводы всех новых строк синхронизированы для 12 языков."
+  "changelog": "✨ OriginOS Studio 4.0.5 — Мост Островка (❤ Лайки) на Global, тест статус-бара Global OriginOS 6 и фикс архивных иконпаков\n\n• Исправлено применение архивных иконпаков (.itz / .zip, например ColorOS 16 Royal Violet): раньше при выборе стиля Студии (Material You, Стекло, Линза, AMOLED и др.) или повторном применении из библиотеки пакет мог сбрасываться на родные значки Vivo. Теперь иконки применяются 1-в-1 как на превью с правильным названием темы, а чистый режим «Оригинал» применяет архив библиотеки напрямую.\n• Мост встроенного Островка (❤ Лайки и сторонние плееры) теперь доступен прямо в Origin Lab и на Global OriginOS (Яндекс Музыка, Spotify, YouTube Music, VK Музыка, SimpMusic и др.).\n• В Origin Lab добавлен экспериментальный флаг «Тест статус-бара и цветов Островка (Global OriginOS 6)»: открывает разделы статус-бара и системных модулей и записывает безопасный оверлей SystemUI / SystemUI Plugin с подтверждёнными Global-ключами Островка (без затрагивания ядра vivo).\n• Диагностика отчётов дополнена проверкой com.vivo.musicwidgetmix и путей системных оверлеев; синхронизированы все 12 языков."
 }
