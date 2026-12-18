@@ -1,9 +1,9 @@
 {
-    "versionCode": 140,
-    "versionName": "2.9.26",
-    "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v2.9.26/OriginOS-Studio-2.9.26.apk",
-    "apkSizeBytes": 7013062,
-    "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
-    "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-    "changelog": "• **Исправление сброса и вылета служб «Специальные возможности» на Android 16 / OriginOS 6:**\n  – полностью удалена фоновая перезапись системного ключа `ENABLED_ACCESSIBILITY_SERVICES` из `OriginAutoApplyService`, которая при старте процесса могла триггерить систему перепривязывать и сбрасывать активные службы доступности;\n  – `isServiceEnabled` переведён в безопасный режим только для чтения; обработчики `onServiceConnected` и `onAccessibilityEvent` изолированы в `try/catch` от исключений Android 16 (SDK 36);\n\n• **Усиленная диагностика сбоев:**\n  – в отчёт совместимости добавлена история последних завершений процесса (`ProcessExitReasons` на Android 11+), статус `WRITE_SECURE_SETTINGS` и текущее состояние служб Спецвозможностей."
+  "versionCode": 40000,
+  "versionName": "4.0.0",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.0/OriginOS-Studio-4.0.0.apk",
+  "apkSizeBytes": 10136046,
+  "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
+  "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
+  "changelog": "🚀 OriginOS Studio 4.0.0 — большой единый релиз для CN и Global!\n\n• Единое приложение с автоопределением прошивки, обновлённым UI 4.0 (120 Гц), новым логотипом Solar Eclipse и 12 языками.\n• Новый раздел «Сообщество»: темы, иконпаки (включая APK), шрифты и виджеты с превью, лайками и установкой в 1 тап.\n• Мост встроенного Островка для сторонних плееров (Яндекс Музыка, Spotify, YouTube Music, VK и др.) с рабочей кнопкой «❤ Лайк».\n• Нативные APK-иконпаки (OriginOS 7+): 4 слота, гибридный докрасчик сторонних паков до 100%, замена отдельных иконок, шаринг APK, авто-смена «День / Ночь» и кастомные счётчики уведомлений.\n• Жидкое стекло 2.0, Супер-иконки (Камера, Звонилка/SMS, Карты, Chrome Voice/Lens, Календарь, Погода, Плеер, Настройки), Стеклянная мега-папка, Часы HyperOS, Расписание, новый Стек и точный ход часов.\n• Новый раздел «Анимации зарядки» (пресеты, MP4/GIF и 60/120 FPS оверлей).\n\nС CN Stable (2.9.25 / 2.9.26) ставится поверх с сохранением всех настроек и виджетов."
 }
