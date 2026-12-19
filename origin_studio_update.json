@@ -1,10 +1,10 @@
 {
-  "versionCode": 40007,
-  "versionName": "4.0.7",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.7/OriginOS-Studio-4.0.7.apk",
-  "apkSizeBytes": 7587394,
-  "sha256": "B802515A63449ACBA3378ECEA2357DF0E3C6B6A59311E3B0FAB52C1EFF0F3009",
+  "versionCode": 40008,
+  "versionName": "4.0.8",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.8/OriginOS-Studio-4.0.8.apk",
+  "apkSizeBytes": 7835822,
+  "sha256": "7EA590A917A36A282376F0D002FEFFB517E42649FDFD5CEAB17E8C5EDA1F3E0E",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.0.7 — объёмные 3D-эмодзи Apple iOS 26.4, PNG 1:1 на Global, фильтр Островка и масштабная оптимизация\n\n• 3D-эмодзи Apple iOS 26.4 (COLR v1 v2): полностью пересобран пакет для вшивания в любой .ttf шрифт (449 из 452 шрифтов каталога + системные и пользовательские) с градиентами и полупрозрачными бликами. Загрузка уменьшена в 2.6× (15.8 → 6.04 МБ).\n• Apple iOS 26.4 PNG 1:1 на Global: открыта кнопка установки оригинального пакета через Shizuku без перезаписи выбранного шрифта; ускорена упаковка CBDT в .itz.\n• Мост островка для музыки: фильтр «Все плееры» / «Только выбранные» для выбора приложений, захватываемых в Островок (в разделе «Система»).\n• Волна 1 оптимизаций: убран холостой 60 FPS GPU-шторм, асинхронный goAsync во всех 18 виджетах, точные часы 0 мс, погода Vivo, 6× сжатие тем, потоковый ApkV2Signer, Prism Monet, Backup v4.1, SHA-256 проверка OTA, Quick Tile 2.0, App Shortcuts и прямые переключатели OriginOS.\n• Исправлены Global AOD (I2407 AodPropertyRepo), геометрия не-стеклянных виджетов 1×1, отображение Origin Player UI и 12 локалей.\n• APK похудел с 9.76 МБ до 7.24 МБ (R8 + 12 локалей)."
+  "changelog": "✨ OriginOS Studio 4.0.8 — возвращён «Статус-бар» (CN), объёмные 3D-эмодзи iOS 26.4, PNG 1:1 на Global и фильтр Островка\n\n• Статус-бар (CN 0x70): возвращён в публичный релиз со всеми улучшениями — исправлена покраска и полярность цифр заряда (style 33), 7 быстрых пресетов цвета в 1 тап, цветные свотчи #HEX, 2-рядная «Молния зарядки», честное превью и отказ от проблемных 3P-иконок уведомлений.\n• Экспериментальные тумблеры Origin Lab (9 шт.) остаются скрыты в релизе и вынесены в тестовую сборку devTest.\n• 3D-эмодзи Apple iOS 26.4 (COLR v1 v2): для любого .ttf шрифта (449/452 шрифтов каталога), загрузка в 2.6× легче (15.8 → 6.04 МБ).\n• Apple iOS 26.4 PNG 1:1 на Global: установка через Shizuku без перезаписи выбранного шрифта; ускорена упаковка CBDT.\n• Мост островка для музыки: фильтр «Все плееры» / «Только выбранные» (в разделе «Система»).\n• Волна 1 оптимизаций и исправлений: 60 FPS GPU-шторм, goAsync в 18 виджетах, часы 0 мс, погода Vivo, 6× сжатие тем, Prism Monet, Backup v4.1, SHA-256 проверка OTA, Quick Tile 2.0, Global AOD (I2407), виджеты 1×1 и 12 локалей.\n• Размер APK: 7.47 МБ."
 }
