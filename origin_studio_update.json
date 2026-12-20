@@ -1,10 +1,10 @@
 {
-  "versionCode": 40012,
-  "versionName": "4.0.12",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.12/OriginOS-Studio-4.0.12.apk",
-  "apkSizeBytes": 7865474,
-  "sha256": "E12BDB029E2772749BFD4EB420B94FF2F2AA5D5E52EFB4D6BF08C67B6F7C9EB3",
+  "versionCode": 40013,
+  "versionName": "4.0.13",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.13/OriginOS-Studio-4.0.13.apk",
+  "apkSizeBytes": 7866834,
+  "sha256": "5A80AA2B56AA5F6AF3BC1F665D7E5A02FE5AE18A2AEC532EF03AA8EB7523C7FC",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.0.12 — фикс AOD с горами и «Комбинации» (OriginOS 6/7), надёжное применение шрифтов на Global X200 FE / Android 17\n\n• AOD и сквозная «Комбинация» (OriginOS 6/7): устранён откат на устаревший горный стиль AOD (style=1); кнопка «Восстановить заводской AOD» теперь всегда доступна в разделе «Экран блокировки и AOD», принудительно очищает зависший стиль и корректно восстанавливает/сохраняет режим «Комбинация» (aod_type=1, fake_id=-999) без слёта.\n• Шрифты на Global OriginOS 7 / Android 17 (vivo X200 FE и др.): полностью убраны слепые нажатия по кнопке «Применить» на чужих шрифтах, добавлена поддержка всех региональных локалей Индии (бенгали, маратхи, тамильский, телугу, гуджарати, каннада, малаялам, панджаби), локальный кэш скачанных слотов-носителей (независимый от закрытого SELinux /data/vfonts) и мгновенный выход после верифицированного применения шрифта без повторных переоткрытий «Тем».\n• Размер APK: 7.50 МБ."
+  "changelog": "✨ OriginOS Studio 4.0.13 — эмодзи iOS 26.4 COLR v1 v4 Ultra-HD (кривые Безье + 2D Gaussian Splatting), стандартный размер шрифта на Global и фикс «скачущего» AOD (INTEGRATION / ALL_DAY)\n\n• Эмодзи iOS 26.4 Ultra-HD (COLR v1 v4): новый мастер эмодзи для режима «Шрифт + эмодзи iOS» с квадратичными кривыми Безье и мягким 3D-светотеневым градиентом (2D Gaussian Splatting), на 2.4 МБ легче и на 7 832 глифа компактнее v3; старый кэш обновляется автоматически.\n• Стандартный размер шрифта на Global: исправлено навязывание широкого/жирного iQOOtype-Medium (теперь по умолчанию используется стандартный системный Roboto, с автомиграцией со старых версий) и убрана перезапись системного масштаба FONT_SCALE, если пользователь его явно не менял.\n• Always On Display (Global INTEGRATION & ALL_DAY): устранён «скачущий»/пропадающий AOD на iQOO Global (I2407 и др.) — сохраняется режим INTEGRATION (style=352, sub_id=3001, vivo_integration_aod_enable=1) при восстановлении, исправлена обратная полярность флага is_need_change_to_full_screen_aod в провайдере NightPearl, убрана вечная ложная тревога по системному manifest.xml на Android 16 и перезапись рантайм-статусов экрана.\n• Размер APK: 7.50 МБ."
 }
