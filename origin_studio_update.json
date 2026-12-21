@@ -1,10 +1,10 @@
 {
-  "versionCode": 40017,
-  "versionName": "4.0.17",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.17/OriginOS-Studio-4.0.17.apk",
-  "apkSizeBytes": 7883518,
-  "sha256": "BB324D2CBD3D877EE0D67E2176C445E6C11213E78FE58CC47262C8C9D72EE2CC",
+  "versionCode": 40018,
+  "versionName": "4.0.18",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.18/OriginOS-Studio-4.0.18.apk",
+  "apkSizeBytes": 7883638,
+  "sha256": "12E5AD8919CE3CE30E59825AD598435890E06FD2EEFCBD9832C9A7C576B1123C",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.0.17 — точное выравнивание ВСЕХ виджетов (4×1, 1×2, 2×2, 3×2, 4×2) по белой рамке BBKLauncher2 с учётом подписей иконок\n\n• Точная высота всех 1- и 2-строчных виджетов без нижнего «пузика»:\n  — StudioWidgetRenderer.resolveLauncherAlignedHeightDp и OriginIconWidgetProvider.resolveAlignedStretchedTileHeightDp теперь учитывают системный режим подписей иконок (item_icon_title_show): вычитают ровно 14 dp при включённых подписях и 5 dp при скрытых подписях;\n  — полностью убран нижний выступ (+34..42 px) у Часов-Солнца 4×1, Мега-папки 4×2, супер-карточек Chrome 4×2 / 2×2 / 1×2, Батареи 2×2, Погоды и Календаря — стекло теперь совпадает с белой рамкой BBKLauncher2 с точностью до 1 px.\n• Включает все новинки v4.0.16: режим «Живое стекло на любых живых обоях» (Wallpaper Engine и др.), слой захвата «Окно (CT=0)» и авто-обновление стекла при смене обоев.\n• Размер APK: 7.52 МБ."
+  "changelog": "✨ OriginOS Studio 4.0.18 — нулевой сдвиг (0 px сверху и 0 px снизу) всех виджетов внутри белой рамки BBKLauncher2\n\n• Компенсация вертикального центрирования AppWidgetHostView:\n  — на внешний корневой контейнер (widget_outer_frame) 14 разметок виджетов добавлен прозрачный нижний отступ (15 dp при включённых подписях иконок / 5 dp при скрытых), чтобы сумма (высота стекла + отступ) точно равнялась optHdp;\n  — убран остаточный сдвиг вниз (+15..20 px сверху и снизу) у Мега-папки 4×2, Spotify 4×2, Chrome 4×2 / 2×2 / 1×2, Часов-Солнца 4×1, Батареи 2×2, Погоды и Календаря — теперь стекло сидит строго внутри белой рамки BBKLauncher2 без единого пикселя выступа.\n• Включает живое стекло поверх сторонних живых обоев (Wallpaper Engine и др., CT=0) из v4.0.16 и все исправления v4.0.17.\n• Размер APK: 7.52 МБ."
 }
