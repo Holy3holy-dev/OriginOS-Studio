@@ -8,7 +8,7 @@
   <p><strong>Единый центр кастомизации смартфонов vivo и iQOO без root-прав (CN OriginOS &amp; Global Funtouch OS)</strong></p>
 
   <p>
-    <a href="https://github.com/Holy3holy-dev/OriginOS-Studio/releases/tag/v4.0.30"><img src="https://img.shields.io/badge/Release-v4.0.30-6D28D9?style=for-the-badge" alt="Release v4.0.30" /></a>
+    <a href="https://github.com/Holy3holy-dev/OriginOS-Studio/releases/tag/v4.0.32"><img src="https://img.shields.io/badge/Release-v4.0.32-6D28D9?style=for-the-badge" alt="Release v4.0.32" /></a>
     <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/CN_%2B_Global-Unified_APK-10B981?style=for-the-badge" alt="CN + Global Unified" /></a>
     <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/Android-8.1_--_17-0284C7?style=for-the-badge" alt="Android 8.1-17" /></a>
     <a href="#установка-и-быстрый-старт"><img src="https://img.shields.io/badge/Root-Не_требуется-F59E0B?style=for-the-badge" alt="No Root" /></a>
@@ -18,16 +18,16 @@
 
 ---
 
-## Скачать OriginOS Studio 4.0.30
+## Скачать OriginOS Studio 4.0.32
 
 Больше не нужно выбирать между четырьмя отдельными версиями (**CN Stable**, **CN Beta**, **Global Stable** и **Global Beta**) — начиная с **4.0.0** все прошивки объединены в **один единый APK** с автоопределением региона прошивки, облачными профилями совместимости и поддержкой **12 языков**.
 
 | Версия | Прошивки | Размер | Скачать |
 | --- | --- | --- | --- |
-| **`v4.0.30`** *(build `40030`)* | **OriginOS CN 4–7** &amp; **Global Funtouch OS / OriginOS** | `7.71 МБ` | **[⬇ Скачать OriginOS-Studio-4.0.30.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.30/OriginOS-Studio-4.0.30.apk)** |
+| **`v4.0.32`** *(build `40032`)* | **OriginOS CN 4–7** &amp; **Global Funtouch OS / OriginOS** | `7.73 МБ` | **[⬇ Скачать OriginOS-Studio-4.0.32.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.32/OriginOS-Studio-4.0.32.apk)** |
 
-- **SHA-256:** `B3AF726C31BE78C0E3D80FFB628C5F5FCA694B99652A7C5203F4702B93E24BB5` ([проверить `.sha256`](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.30/OriginOS-Studio-4.0.30.apk.sha256))
-- **[Страница релиза v4.0.30 и все прошлые версии (GitHub Releases)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases)**
+- **SHA-256:** `DC69B5A08BED4EC631E1E83FDD54B11CFAD3A4334E0EAFAF823C2D9902026CB7` ([проверить `.sha256`](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.32/OriginOS-Studio-4.0.32.apk.sha256))
+- **[Страница релиза v4.0.32 и все прошлые версии (GitHub Releases)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases)**
 
 > [!IMPORTANT]
 > **Как обновиться со старых версий:**
