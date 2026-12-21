@@ -1,10 +1,10 @@
 {
-  "versionCode": 40020,
-  "versionName": "4.0.20",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.20/OriginOS-Studio-4.0.20.apk",
-  "apkSizeBytes": 7899930,
-  "sha256": "BE4D1D95CBAB6A42458009F995C7A5921DAC5FF19442208E598977FD176F1F67",
+  "versionCode": 40021,
+  "versionName": "4.0.21",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.21/OriginOS-Studio-4.0.21.apk",
+  "apkSizeBytes": 7899994,
+  "sha256": "B2E072A127EAF2ADE9218272BC84BCFA94905EA1D24CAC29149C8308AA1A092D",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.0.20 — фикс анимации отпечатка на Global Android 17 (OriginOS 7) + мгновенный размер плиток лаунчера на CN/Global\n\n• Исправлен сбой применения анимации отпечатка на Global OriginOS 7 / Android 17 (SDK 37, iQOO I2508 и др.):\n  — SystemEffectsLabEngine больше не уводит Android 17 Global в заблокированный shell-контур Settings.System (shellBlocked=true), а пишет напрямую в Settings.Secure через WRITE_SECURE_SETTINGS (с best-effort зеркалированием в System), сохраняя работу Global OriginOS 6 (Android 16) и CN;\n  — при реальной блокировке Settings.System на Android 16 показывается точная причина и подсказка включить «Отладка по USB (Настройки безопасности)», а каждый запуск фиксируется в журнале диагностики.\n• Мгновенный размер плиток иконок и папок в лаунчере Vivo (CN & Global):\n  — на вкладке «Иконки» (под ползунком размера) и в карточке нативного APK-иконпака OriginOS 7 добавлены быстрые кнопки «Размер плиток в лаунчере Vivo» (Маленькие / Средние / Крупные на CN, Авто..Макс. на Global + переход в системные настройки) — теперь увеличение значков на китайке работает мгновенно и для APK-иконпаков без пересборки;\n  — уточнена подпись ползунка <scale factor> (масштаб fallback-иконок).\n• Размер APK: 7.53 МБ."
+  "changelog": "✨ OriginOS Studio 4.0.21 — точное выравнивание виджетов в белой рамке BBKLauncher2 при скрытых подписях иконок (X200 Pro mini CN и др.)\n\n• Исправлено вертикальное смещение виджетов (Chrome 4×1 / 4×2 / 4×3, Я.Музыка 1×2, Часы и др.) вниз относительно белой рамки, когда на рабочем столе Vivo скрыты подписи под значками (item_icon_title_show = 0):\n  — добавлен корневой контейнер widget_outer_frame в однострочную супер-иконку (widget_origin_super_icon.xml);\n  — в StudioWidgetRenderer.resolveLauncherBottomTrimDp нижний компенсирующий отступ при скрытых подписях выровнен до 14 dp (в BBKLauncher2 контейнер AppWidgetHostView всегда оставляет ~14–15 dp снизу под подпись виджета даже при скрытых подписях иконок);\n  — при включённых подписях иконок сохранены прежние 15 dp без изменений.\n• Включает все улучшения v4.0.20 (фикс анимации отпечатка на Global Android 17 / OriginOS 7 и мгновенный выбор размера плиток лаунчера Vivo на CN/Global).\n• Размер APK: 7.53 МБ."
 }
