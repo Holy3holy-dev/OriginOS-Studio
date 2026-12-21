@@ -1,10 +1,10 @@
 {
-  "versionCode": 40018,
-  "versionName": "4.0.18",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.18/OriginOS-Studio-4.0.18.apk",
-  "apkSizeBytes": 7883638,
-  "sha256": "12E5AD8919CE3CE30E59825AD598435890E06FD2EEFCBD9832C9A7C576B1123C",
+  "versionCode": 40019,
+  "versionName": "4.0.19",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.19/OriginOS-Studio-4.0.19.apk",
+  "apkSizeBytes": 7884558,
+  "sha256": "0E6816FFC175840AD9ACCB4506024B4972E46E2211F8FF157F5BABEF9E6BA6A1",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.0.18 — нулевой сдвиг (0 px сверху и 0 px снизу) всех виджетов внутри белой рамки BBKLauncher2\n\n• Компенсация вертикального центрирования AppWidgetHostView:\n  — на внешний корневой контейнер (widget_outer_frame) 14 разметок виджетов добавлен прозрачный нижний отступ (15 dp при включённых подписях иконок / 5 dp при скрытых), чтобы сумма (высота стекла + отступ) точно равнялась optHdp;\n  — убран остаточный сдвиг вниз (+15..20 px сверху и снизу) у Мега-папки 4×2, Spotify 4×2, Chrome 4×2 / 2×2 / 1×2, Часов-Солнца 4×1, Батареи 2×2, Погоды и Календаря — теперь стекло сидит строго внутри белой рамки BBKLauncher2 без единого пикселя выступа.\n• Включает живое стекло поверх сторонних живых обоев (Wallpaper Engine и др., CT=0) из v4.0.16 и все исправления v4.0.17.\n• Размер APK: 7.52 МБ."
+  "changelog": "✨ OriginOS Studio 4.0.19 — адаптивные отступы кнопок на круглых супер-карточках (Chrome/Google 4×2, Spotify 4×2 и др.)\n\n• Исправлен выход кнопок за скруглённую дугу на 2-строчных супер-карточках с круглыми краями («Капсула / Круг»):\n  — в SuperIconRemoteViewsBinder добавлен точный геометрический расчёт безопасных боковых отступов по дуге скругления (cornerDp > 26 dp): кнопки нижнего ряда (YouTube / Почта / Карты, кнопки плеера и др.) и верхний ряд больше не выпирают за круглую стеклянную границу;\n  — стандартные прямоугольные и сквиркл-углы (<= 26 dp) сохраняют прежние отступы 12 dp без изменений.\n• Включает нулевое выравнивание всех виджетов в белой рамке BBKLauncher2 (v4.0.18) и живое стекло поверх сторонних живых обоев (Wallpaper Engine, CT=0) из v4.0.16.\n• Размер APK: 7.52 МБ."
 }
