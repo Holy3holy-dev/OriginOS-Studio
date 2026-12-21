@@ -1,10 +1,10 @@
 {
-  "versionCode": 40015,
-  "versionName": "4.0.15",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.15/OriginOS-Studio-4.0.15.apk",
-  "apkSizeBytes": 7878110,
-  "sha256": "B2FCAF3B0FCD0608A75945688636E7E1B5CD8F0F1B00B86A5B64A08E1F0F044C",
+  "versionCode": 40016,
+  "versionName": "4.0.16",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.16/OriginOS-Studio-4.0.16.apk",
+  "apkSizeBytes": 7883438,
+  "sha256": "5AAE6A31725B82B9024CE648BB82E8BB3B4639CE9C8ADA9684BD79BADA331730",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.0.15 — исправление составных ZWJ-эмодзи iOS (🙂‍↕️, 🙂‍↔️, 😶‍🌫️, 😮‍💨, 😵‍💫, ❤️‍🔥, 🏳️‍🌈, 👨‍👩‍👧‍👦) при слиянии с тайскими, арабскими, хинди и системными шрифтами\n\n• Слияние шрифта с эмодзи Apple iOS 26.4 (OpenType GSUB.ccmp):\n  — устранена причина распада составных ZWJ-эмодзи на два отдельных смайла при объединении со шрифтами, у которых уже есть собственная таблица GSUB.ccmp (тайские iQOO Sans Thai / vivoSansThaiLps / NotoSansThai, арабские, Деванагари, вьетнамские, VivoSans, Roboto и др.);\n  — эмодзи-лукапы теперь объединяются напрямую внутрь существующей фичи ccmp/liga/rlig базового шрифта без дублирования тегов в LangSys, а массив LangSys.featureIndices строго сортируется по возрастанию для безотказного бинарного поиска в HarfBuzz.\n• Включает все улучшения v4.0.14 (Global OriginOS 6: 3-кнопочная навигация, 6 вкладок кастомизации, покраска 27 иконок Google, отпечаток Android 16; виджеты без фризов, сдвиг 1×1 ±24 dp, единая высота 1×1/2×1/4×1 без «пузика» и полноразмерные 2×2).\n• Размер APK: 7.51 МБ."
+  "changelog": "✨ OriginOS Studio 4.0.16 — идеальная геометрия 2-строчных виджетов без «пузика» и режим «Живое стекло на любых живых обоях» (Wallpaper Engine и др.)\n\n• Выравнивание всех 2-строчных виджетов (1×2, 2×2, 3×2, 4×2) в BBKLauncher2:\n  — убран нижний выступ (+12..15 px «пузико») у Батареи 2×2, Погоды, Календаря, Мега-папки 4×2, супер-иконок 1×2/2×2/4×2 (Chrome, Я.Музыка и др.) и растянутых иконок в 2 ряда — теперь их стекло совпадает до пикселя с белой рамкой лаунчера и штатными эталонами OriginOS.\n• Новая опция «Живое стекло на любых живых обоях» (Виджеты → Стиль и стекло):\n  — удерживает аппаратное Liquid Glass поверх Wallpaper Engine и других сторонних живых обоев (обходится сброс launcher_widget_support_blur, автоматически включается живой захват окна SurfaceFlinger CT=0 с groupID=0 и forceUpdateBg=true, виджеты сами перестраиваются при смене обоев);\n  — добавлена ручная кнопка слоя «Окно (CT=0)» рядом с CT=2/3/4/1 для прямого сравнения режимов.\n• Включает все исправления v4.0.15 (составные ZWJ-эмодзи iOS на тайских/арабских/системных шрифтах) и v4.0.14 (Global OriginOS 6, плавная вкладка виджетов, единый 1-строчный ряд).\n• Размер APK: 7.52 МБ."
 }
