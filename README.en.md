@@ -8,7 +8,7 @@
   <p><strong>Unified customization studio for vivo and iQOO smartphones without root (CN OriginOS &amp; Global Funtouch OS)</strong></p>
 
   <p>
-    <a href="https://github.com/Holy3holy-dev/OriginOS-Studio/releases/tag/v4.0.24"><img src="https://img.shields.io/badge/Release-v4.0.24-6D28D9?style=for-the-badge" alt="Release v4.0.24" /></a>
+    <a href="https://github.com/Holy3holy-dev/OriginOS-Studio/releases/tag/v4.0.25"><img src="https://img.shields.io/badge/Release-v4.0.25-6D28D9?style=for-the-badge" alt="Release v4.0.25" /></a>
     <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/CN_%2B_Global-Unified_APK-10B981?style=for-the-badge" alt="CN + Global Unified" /></a>
     <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/Android-8.1_--_17-0284C7?style=for-the-badge" alt="Android 8.1-17" /></a>
     <a href="#installation--quick-start"><img src="https://img.shields.io/badge/Root-Not_Required-F59E0B?style=for-the-badge" alt="No Root" /></a>
@@ -18,16 +18,16 @@
 
 ---
 
-## Download OriginOS Studio 4.0.24
+## Download OriginOS Studio 4.0.25
 
 No more choosing between four separate builds (**CN Stable**, **CN Beta**, **Global Stable**, and **Global Beta**) — starting with **4.0.0**, everything is unified into a **single APK** with automatic firmware region detection, cloud compatibility profiles, UI 4.0 at 120 Hz, and **12 languages**.
 
 | Version | Firmware | Size | Download |
 | --- | --- | --- | --- |
-| **`v4.0.24`** *(build `40024`)* | **OriginOS CN 4–7** &amp; **Global Funtouch OS / OriginOS** | `7.62 MB` | **[⬇ Download OriginOS-Studio-4.0.24.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.24/OriginOS-Studio-4.0.24.apk)** |
+| **`v4.0.25`** *(build `40025`)* | **OriginOS CN 4–7** &amp; **Global Funtouch OS / OriginOS** | `7.63 MB` | **[⬇ Download OriginOS-Studio-4.0.25.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.25/OriginOS-Studio-4.0.25.apk)** |
 
-- **SHA-256:** `9DA2631641B377B9D2745C490507166BCF5B2B9919A15C6E9CB20DCB346B5D24` ([verify `.sha256`](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.24/OriginOS-Studio-4.0.24.apk.sha256))
-- **[v4.0.24 Release Page &amp; Archive (GitHub Releases)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases)**
+- **SHA-256:** `2C45BDCD750AD7F296265276A27C887F13A6D483E01F1DF3AC4BF3F8E2478171` ([verify `.sha256`](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.25/OriginOS-Studio-4.0.25.apk.sha256))
+- **[v4.0.25 Release Page &amp; Archive (GitHub Releases)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases)**
 
 > [!IMPORTANT]
 > **Upgrading from older builds:**
@@ -71,7 +71,7 @@ No more choosing between four separate builds (**CN Stable**, **CN Beta**, **Glo
 
 ## Installation &amp; Quick Start
 
-1. Download and install **[OriginOS-Studio-4.0.24.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.24/OriginOS-Studio-4.0.24.apk)** — the app automatically detects CN or Global firmware on first launch (device model and region appear in the header).
+1. Download and install **[OriginOS-Studio-4.0.25.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.25/OriginOS-Studio-4.0.25.apk)** — the app automatically detects CN or Global firmware on first launch (device model and region appear in the header).
 2. Open the **System** tab to grant required permissions (theme storage access, system settings write permission; optional Accessibility auto-apply on CN; Shizuku or built-in wireless debugging helper on Global).
 3. On China OriginOS with **Privacy Space Protection** enabled in Security settings, exempt OriginOS Studio so it can list all installed applications.
 
