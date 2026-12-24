@@ -54,7 +54,7 @@ MAX_UNCOMPRESSED_BYTES = 2 * 1024 * 1024 * 1024
 MAX_EXTERNAL_BYTES = 2 * 1024 * 1024 * 1024
 MAX_EXTERNAL_UNCOMPRESSED_BYTES = 4 * 1024 * 1024 * 1024
 MAX_ZIP_RATIO = 120.0
-ALLOWED_ASSET_EXTS = (".itz", ".mtz", ".zip", ".apk", ".kwgt", ".ttf", ".otf", ".mp4", ".webp", ".png", ".bin")
+ALLOWED_ASSET_EXTS = (".itz", ".mtz", ".zip", ".apk", ".kwgt", ".oswidget", ".ttf", ".otf", ".mp4", ".webp", ".png", ".bin")
 CHUNK_BYTES = 1024 * 1024
 YANDEX_DISK_HOSTS = ("disk.yandex.ru", "disk.yandex.com", "yadi.sk")
 
@@ -220,6 +220,14 @@ def _is_iconpack_kind(kind):
     return (kind or "").strip().lower() == "iconpack"
 
 
+def _is_widget_kind(kind):
+    return (kind or "").strip().lower() == "widget"
+
+
+def _is_apk_allowed_kind(kind):
+    return _is_iconpack_kind(kind) or _is_widget_kind(kind)
+
+
 def normalize_external_download_url(raw_url, kind=""):
     """Проверяет и преобразует внешнюю HTTPS-ссылку (Google Drive / Dropbox / Яндекс.Диск / прямую) в прямой URL."""
     url = (raw_url or "").strip()
@@ -244,8 +252,8 @@ def normalize_external_download_url(raw_url, kind=""):
             raise
 
     low_path = parsed.path.lower()
-    if (low_path.endswith(".apk") or ".apk" in urllib.parse.unquote(low_path)) and not _is_iconpack_kind(kind):
-        raise ValueError("APK files are only allowed in the iconpack category")
+    if (low_path.endswith(".apk") or ".apk" in urllib.parse.unquote(low_path)) and not _is_apk_allowed_kind(kind):
+        raise ValueError("APK files are only allowed in the iconpack and widget categories")
 
     # Преобразование ссылок Google Drive в прямую ссылку скачивания
     if host == "drive.google.com":
@@ -275,9 +283,9 @@ def _pick_ext_from_response(url, content_disp, file_path, kind=""):
     for cand in candidates:
         ext = os.path.splitext(cand)[1].lower()
         if ext == ".apk":
-            if _is_iconpack_kind(kind):
+            if _is_apk_allowed_kind(kind):
                 return ".apk"
-            raise ValueError("APK files are only allowed in the iconpack category")
+            raise ValueError("APK files are only allowed in the iconpack and widget categories")
         if ext in FORBIDDEN_ARCHIVE_EXTS:
             raise ValueError(f"Forbidden file extension: {ext}")
         if ext in ALLOWED_ASSET_EXTS:
@@ -419,8 +427,8 @@ def assemble_chunked_storage_to_file(chunked_ref, dest_path, max_bytes=MAX_ARCHI
     file_name = str(manifest.get("file_name") or "asset.bin")
     low_name = file_name.lower()
     if low_name.endswith(".apk"):
-        if not _is_iconpack_kind(kind):
-            raise ValueError(f"APK files are only allowed in the iconpack category: {file_name}")
+        if not _is_apk_allowed_kind(kind):
+            raise ValueError(f"APK files are only allowed in the iconpack and widget categories: {file_name}")
     elif any(low_name.endswith(bad) for bad in FORBIDDEN_ARCHIVE_EXTS):
         raise ValueError(f"Forbidden file extension in manifest: {file_name}")
 
@@ -579,6 +587,59 @@ def validate_apk_icon_pack_file(file_path, max_uncompressed=MAX_UNCOMPRESSED_BYT
             raise ValueError(f"Unsafe APK icon pack: forbidden permission {perm}")
 
 
+def validate_apk_widget_file(file_path, max_uncompressed=MAX_UNCOMPRESSED_BYTES):
+    """Проверяет, что APK является безопасным виджетом (APPWIDGET_UPDATE/appwidget, 0 .so, без опасных прав)."""
+    size = os.path.getsize(file_path)
+    has_manifest = False
+    has_xml_meta = False
+    dex_total = 0
+    total_uncomp = 0
+    manifest_bytes = b""
+
+    with zipfile.ZipFile(file_path, "r") as zf:
+        for info in zf.infolist():
+            low = info.filename.lower()
+            if ".." in low or low.endswith(FORBIDDEN_APK_INNER_EXTS):
+                raise ValueError(f"Unsafe APK widget entry: {info.filename}")
+            total_uncomp += info.file_size
+            if low == "androidmanifest.xml":
+                has_manifest = True
+                if info.file_size > 2 * 1024 * 1024:
+                    raise ValueError("Invalid APK widget: AndroidManifest.xml too large")
+                manifest_bytes = zf.read(info)
+            elif low.endswith(".dex"):
+                dex_total += info.file_size
+                if dex_total > MAX_APK_DEX_BYTES:
+                    raise ValueError(f"Unsafe APK widget: classes.dex exceeds {MAX_APK_DEX_BYTES} bytes")
+            elif low.startswith("res/xml") and low.endswith(".xml"):
+                has_xml_meta = True
+
+    if total_uncomp > max_uncompressed:
+        raise ValueError(f"Zip-bomb protection triggered: {total_uncomp} bytes")
+    if size > 0 and (total_uncomp / float(size)) > MAX_ZIP_RATIO:
+        raise ValueError("Zip compression ratio exceeded")
+    if not has_manifest or len(manifest_bytes) < 16:
+        raise ValueError("Invalid APK widget: missing AndroidManifest.xml")
+
+    utf8_view = manifest_bytes.decode("latin-1", errors="ignore")
+    utf16_even = _extract_ascii_from_utf16le(manifest_bytes, 0)
+    utf16_odd = _extract_ascii_from_utf16le(manifest_bytes, 1)
+    has_widget_action = (
+        "APPWIDGET_UPDATE" in utf8_view
+        or "APPWIDGET_UPDATE" in utf16_even
+        or "APPWIDGET_UPDATE" in utf16_odd
+        or "android.appwidget.provider" in utf8_view
+        or "android.appwidget.provider" in utf16_even
+        or "android.appwidget.provider" in utf16_odd
+    )
+    if not (has_widget_action or has_xml_meta):
+        raise ValueError("Invalid APK widget: missing APPWIDGET_UPDATE / android.appwidget.provider")
+
+    for perm in FORBIDDEN_APK_PERMISSIONS:
+        if perm in utf8_view or perm in utf16_even or perm in utf16_odd:
+            raise ValueError(f"Unsafe APK widget: forbidden permission {perm}")
+
+
 def validate_payload_file(
     file_path,
     expected_sha256="",
@@ -587,7 +648,7 @@ def validate_payload_file(
     kind="",
     ext="",
 ):
-    """Проверяет файл на диске: размер, SHA-256 и безопасность архива или APK-иконпака."""
+    """Проверяет файл на диске: размер, SHA-256 и безопасность архива или APK-иконпака/виджета."""
     size = os.path.getsize(file_path)
     if size == 0 or size > max_bytes:
         raise ValueError(f"Invalid size: {size}")
@@ -607,11 +668,14 @@ def validate_payload_file(
         raise ValueError(f"SHA256 mismatch: expected={expected_sha256} actual={actual_sha}")
 
     if (ext or "").lower() == ".apk":
-        if not _is_iconpack_kind(kind):
-            raise ValueError("APK files are only allowed in the iconpack category")
+        if not _is_apk_allowed_kind(kind):
+            raise ValueError("APK files are only allowed in the iconpack and widget categories")
         if head != b"PK":
             raise ValueError("Invalid APK file signature")
-        validate_apk_icon_pack_file(file_path, max_uncompressed=max_uncompressed)
+        if _is_widget_kind(kind):
+            validate_apk_widget_file(file_path, max_uncompressed=max_uncompressed)
+        else:
+            validate_apk_icon_pack_file(file_path, max_uncompressed=max_uncompressed)
         return actual_sha, size
 
     if head == b"PK":
@@ -738,8 +802,8 @@ def main():
             else:
                 ext = os.path.splitext(temp_path)[1].lower() or ".bin"
                 if ext == ".apk":
-                    if not _is_iconpack_kind(sub_kind):
-                        raise ValueError("APK files are only allowed in the iconpack category")
+                    if not _is_apk_allowed_kind(sub_kind):
+                        raise ValueError("APK files are only allowed in the iconpack and widget categories")
                 elif ext in FORBIDDEN_ARCHIVE_EXTS:
                     raise ValueError(f"Forbidden file extension: {ext}")
                 with open(tmp_work_path, "wb") as out_fh:
