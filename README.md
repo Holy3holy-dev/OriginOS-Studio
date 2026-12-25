@@ -8,7 +8,7 @@
   <p><strong>Единый центр кастомизации смартфонов vivo и iQOO без root-прав (CN OriginOS &amp; Global Funtouch OS)</strong></p>
 
   <p>
-    <a href="https://github.com/Holy3holy-dev/OriginOS-Studio/releases/tag/v4.2.0"><img src="https://img.shields.io/badge/Release-v4.2.0-6D28D9?style=for-the-badge" alt="Release v4.2.0" /></a>
+    <a href="https://github.com/Holy3holy-dev/OriginOS-Studio/releases/tag/v4.3.0"><img src="https://img.shields.io/badge/Release-v4.3.0-6D28D9?style=for-the-badge" alt="Release v4.3.0" /></a>
     <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/CN_%2B_Global-Unified_APK-10B981?style=for-the-badge" alt="CN + Global Unified" /></a>
     <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/Android-8.1_--_17-0284C7?style=for-the-badge" alt="Android 8.1-17" /></a>
     <a href="#установка-и-быстрый-старт"><img src="https://img.shields.io/badge/Root-Не_требуется-F59E0B?style=for-the-badge" alt="No Root" /></a>
@@ -18,16 +18,16 @@
 
 ---
 
-## Скачать OriginOS Studio 4.2.0
+## Скачать OriginOS Studio 4.3.0
 
 Больше не нужно выбирать между четырьмя отдельными версиями (**CN Stable**, **CN Beta**, **Global Stable** и **Global Beta**) — начиная с **4.0.0** все прошивки объединены в **один единый APK** с автоопределением региона прошивки, облачными профилями совместимости и поддержкой **12 языков**.
 
 | Версия | Прошивки | Размер | Скачать |
 | --- | --- | --- | --- |
-| **`v4.2.0`** *(build `40200`)* | **OriginOS CN 4–7** &amp; **Global Funtouch OS / OriginOS** | `8.24 МБ` | **[⬇ Скачать OriginOS-Studio-4.2.0.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.2.0/OriginOS-Studio-4.2.0.apk)** |
+| **`v4.3.0`** *(build `40300`)* | **OriginOS CN 4–7** &amp; **Global Funtouch OS / OriginOS** | `8.28 МБ` | **[⬇ Скачать OriginOS-Studio-4.3.0.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.3.0/OriginOS-Studio-4.3.0.apk)** |
 
-- **SHA-256:** `A2E5448FA71F08A59F087702484DF77BB16F6BB403010D80764E097BC53CEBAE` ([проверить `.sha256`](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.2.0/OriginOS-Studio-4.2.0.apk.sha256))
-- **[Страница релиза v4.2.0 и все прошлые версии (GitHub Releases)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases)**
+- **SHA-256:** `60BEB44ED930E1385FCF12CDF4A86232ED8D4BA6B50ECE098FBE672B38D819AD` ([проверить `.sha256`](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.3.0/OriginOS-Studio-4.3.0.apk.sha256))
+- **[Страница релиза v4.3.0 и все прошлые версии (GitHub Releases)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases)**
 
 > [!IMPORTANT]
 > **Как обновиться со старых версий:**
@@ -72,7 +72,7 @@
 
 ## Установка и быстрый старт
 
-1. Скачайте и установите **[OriginOS-Studio-4.2.0.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.2.0/OriginOS-Studio-4.2.0.apk)** — приложение само определит CN или Global прошивку при первом запуске (паспорт устройства и регион отображаются прямо в шапке).
+1. Скачайте и установите **[OriginOS-Studio-4.3.0.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.3.0/OriginOS-Studio-4.3.0.apk)** — приложение само определит CN или Global прошивку при первом запуске (паспорт устройства и регион отображаются прямо в шапке).
 2. Откройте вкладку **Система** и выдайте базовые разрешения (доступ к файлам тем, изменение системных настроек; для CN — опциональная служба автоприменения; для Global — Shizuku или встроенная беспроводная отладка для шрифтов и системных параметров).
 3. На китайских прошивках с активным **«Изолированным пространством»** в системном приложении «Безопасность» выведите OriginOS Studio из изоляции, чтобы отображался полный список всех приложений.
 
