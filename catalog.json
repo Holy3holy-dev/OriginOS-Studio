@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "id": "itz_vice_coast_2_clear",
+      "kind": "iconpack",
+      "title": "Vice Coast 2: Clear (16 046)",
+      "subtitle": "10 286 уникальных неоновых иконок в стиле GTA 6 / Vice City без фона (16 046 привязок) • Идеально под Хрустальную линзу и стекло OriginOS 7",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Vice_Coast_2_Full_Clear.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_clear_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_clear_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_clear_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_clear_3.png"
+      ],
+      "primaryColor": "#1A102E",
+      "accentColor": "#FF5EC4",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 126363241,
+      "tags": "vice coast gta6 gta 6 vice city neon неон закат пальмы clear прозрачные без фона 16000 itz"
+    },
+    {
+      "id": "itz_vice_coast_2_midnight",
+      "kind": "iconpack",
+      "title": "Vice Coast 2: Midnight (16 046)",
+      "subtitle": "10 286 неоновых иконок Vice City на глубокой фиолетово-тёмной подложке с запасом под скругление (16 046 привязок) • Топ для AMOLED",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Vice_Coast_2_Full_Midnight.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_midnight_3.png"
+      ],
+      "primaryColor": "#150D26",
+      "accentColor": "#38F2FF",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 141152675,
+      "tags": "vice coast gta6 gta 6 vice city neon неон закат пальмы midnight amoled dark темные 16000 itz"
+    },
+    {
+      "id": "itz_vice_coast_2_lite_clear",
+      "kind": "iconpack",
+      "title": "Vice Coast 2: Lite Clear (613)",
+      "subtitle": "Компактная версия Vice Coast без фона (589 иллюстраций, 613 главных приложений РФ и мира) • Быстрая загрузка 33 МБ",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Vice_Coast_2_Lite_Clear.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_lite_clear_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_lite_clear_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_lite_clear_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_lite_clear_3.png"
+      ],
+      "primaryColor": "#1A102E",
+      "accentColor": "#FF7AD9",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 35014815,
+      "tags": "vice coast gta6 gta 6 vice city lite clear прозрачные легкая 613 itz"
+    },
+    {
+      "id": "itz_vice_coast_2_lite_midnight",
+      "kind": "iconpack",
+      "title": "Vice Coast 2: Lite Midnight (613)",
+      "subtitle": "Компактная версия Vice Coast на тёмной подложке Midnight (589 иллюстраций, 613 главных приложений) • Быстрая загрузка 26 МБ",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Vice_Coast_2_Lite_Midnight.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_lite_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_lite_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_lite_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_vice_coast_2_lite_midnight_3.png"
+      ],
+      "primaryColor": "#150D26",
+      "accentColor": "#60EFFF",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 27553918,
+      "tags": "vice coast gta6 gta 6 vice city lite midnight dark amoled легкая 613 itz"
+    },
+    {
       "id": "itz_eclipse_3_2_plain",
       "kind": "iconpack",
       "title": "Eclipse 3.2 Plain (16 033)",
