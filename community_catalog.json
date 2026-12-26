@@ -2,6 +2,61 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "55144b9a-1dc5-476b-b23e-6cee537f2472",
+      "author_id": "b19ac722-5479-4f10-a4eb-379c61497621",
+      "author_name": "Holy3holy-dev",
+      "kind": "iconpack",
+      "title": "Eclipse",
+      "description": "",
+      "tags": [
+        "dark"
+      ],
+      "region_scope": "all",
+      "release_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/comm_55144b9a-1dc5-476b-b23e-6cee537f2472.itz",
+      "preview_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/prev_55144b9a-1dc5-476b-b23e-6cee537f2472.webp",
+      "sha256": "a4f0ea6a48edfdd09373e4d7b2778ed5fb812b8c7a0523c51be548cd4b5305e2",
+      "size_bytes": 159556021,
+      "likes_count": 0,
+      "comments_count": 0,
+      "created_at": "2026-12-26T00:26:03.096712+00:00"
+    },
+    {
+      "id": "e1adb3a8-2aab-4eca-a632-e534d5dd1642",
+      "author_id": "75401486-eb10-4e56-891f-9adecc27d88c",
+      "author_name": "ssk",
+      "kind": "theme",
+      "title": "one you pack",
+      "description": "",
+      "tags": [
+        "oneyou"
+      ],
+      "region_scope": "all",
+      "release_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/comm_e1adb3a8-2aab-4eca-a632-e534d5dd1642.itz",
+      "preview_url": "",
+      "sha256": "36d2863b9e1600e93517b4190973b341fffd5537e623ec2d20b2c7de56feb6dd",
+      "size_bytes": 9107416,
+      "likes_count": 0,
+      "comments_count": 0,
+      "created_at": "2026-12-25T23:54:58.473631+00:00"
+    },
+    {
+      "id": "295ccdbe-675a-42de-b782-950a5bf0d856",
+      "author_id": "b19ac722-5479-4f10-a4eb-379c61497621",
+      "author_name": "Holy3holy-dev",
+      "kind": "iconpack",
+      "title": "Nocturnal",
+      "description": "",
+      "tags": [],
+      "region_scope": "all",
+      "release_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/comm_295ccdbe-675a-42de-b782-950a5bf0d856.itz",
+      "preview_url": "",
+      "sha256": "81912beda366e7a7b3558a37418dab8b4d162ecd2cadcf25419ad51a37115b04",
+      "size_bytes": 29564189,
+      "likes_count": 0,
+      "comments_count": 0,
+      "created_at": "2026-12-25T22:36:34.864182+00:00"
+    },
+    {
       "id": "6f3147d3-336d-4058-8f08-7d7f741af456",
       "author_id": "c41cfcec-06ac-448f-87fe-8d36e80f1d9e",
       "author_name": "sixcoins",
@@ -67,7 +122,7 @@
       "preview_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/prev_a0c2b3b9-c696-4da8-a7d4-2b7deff651b6.webp",
       "sha256": "b4c84f67f04ddf5265f73b6937ae999e41c543b721f5de88b9bf9a420210b15a",
       "size_bytes": 2364269,
-      "likes_count": 2,
+      "likes_count": 3,
       "comments_count": 0,
       "created_at": "2026-12-19T04:50:27.860044+00:00"
     },
@@ -91,7 +146,7 @@
       "preview_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/prev_5db8941f-74fb-4ca1-b8df-37be3b077ce9.webp",
       "sha256": "4fa11bafe46e9cd9a8090cc2ae745e972ed15103077ea36f926e76585f0b7e57",
       "size_bytes": 119064777,
-      "likes_count": 5,
+      "likes_count": 6,
       "comments_count": 2,
       "created_at": "2026-12-18T01:56:24.658505+00:00"
     },
@@ -112,7 +167,7 @@
       "preview_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/prev_2ee1d364-8a52-4d16-8804-529ee90b943f.webp",
       "sha256": "2b409726baa34d971e5215e39c7c5d813eb87e9223caf4abdaa248694296b771",
       "size_bytes": 124850960,
-      "likes_count": 6,
+      "likes_count": 8,
       "comments_count": 0,
       "created_at": "2026-12-17T15:28:18.914197+00:00"
     },
