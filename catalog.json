@@ -1,6 +1,266 @@
 {
   "items": [
     {
+      "id": "itz_eclipse_3_2_plain",
+      "kind": "iconpack",
+      "title": "Eclipse 3.2 Plain (16 033)",
+      "subtitle": "Готическая чёрно-серебряная гравюрная коллекция из 16 033 значков без рамок • Идеально для AMOLED и стеклянных виджетов 1×1",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Eclipse_3_2_Plain.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_eclipse_3_2_plain_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_eclipse_3_2_plain_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_eclipse_3_2_plain_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_eclipse_3_2_plain_3.png"
+      ],
+      "primaryColor": "#121318",
+      "accentColor": "#D4D8E2",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 159556021,
+      "tags": "eclipse затмение готика гравюра чб монохром amoled dark 16000 frameless plain itz"
+    },
+    {
+      "id": "itz_relics_ultramarines_plain",
+      "kind": "iconpack",
+      "title": "WH40K Relics: Ultramarines (Plain)",
+      "subtitle": "16 033 значка Warhammer 40k · Ультрамарины без рамок • Отлично сочетается со стеклянными виджетами 1×1 и сквирклами OriginOS 7",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Relics_Ultramarines_Plain.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_ultramarines_plain_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_ultramarines_plain_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_ultramarines_plain_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_ultramarines_plain_3.png"
+      ],
+      "primaryColor": "#131D36",
+      "accentColor": "#60A5FA",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 193271517,
+      "tags": "warhammer wh40k relics ultramarines ультрамарины plain без рамок 16000 itz"
+    },
+    {
+      "id": "itz_relics_ultramarines_round",
+      "kind": "iconpack",
+      "title": "WH40K Relics: Ultramarines (Round)",
+      "subtitle": "16 033 значка Warhammer 40k · Ультрамарины в круглых золотых медальонах • Глубокий рельеф и геральдика Ордена",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Relics_Ultramarines_Round.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_ultramarines_round_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_ultramarines_round_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_ultramarines_round_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_ultramarines_round_3.png"
+      ],
+      "primaryColor": "#131D36",
+      "accentColor": "#93C5FD",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 225982490,
+      "tags": "warhammer wh40k relics ultramarines ультрамарины round круглые медальоны 16000 itz"
+    },
+    {
+      "id": "itz_relics_ultramarines_square",
+      "kind": "iconpack",
+      "title": "WH40K Relics: Ultramarines (Square)",
+      "subtitle": "16 033 значка Warhammer 40k · Ультрамарины в квадратных золотых рамках • Строгая геометрия под сетку OriginOS",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Relics_Ultramarines_Square.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_ultramarines_square_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_ultramarines_square_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_ultramarines_square_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_ultramarines_square_3.png"
+      ],
+      "primaryColor": "#131D36",
+      "accentColor": "#FBBF24",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 205352340,
+      "tags": "warhammer wh40k relics ultramarines ультрамарины square квадратные рамки 16000 itz"
+    },
+    {
+      "id": "itz_relics_guard_plain",
+      "kind": "iconpack",
+      "title": "WH40K Relics: Guard (Plain)",
+      "subtitle": "16 033 значка Warhammer 40k · Имперская Гвардия без рамок • Тактический металл и оливковая палитра для стекла и сквирклов",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Relics_Guard_Plain.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_guard_plain_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_guard_plain_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_guard_plain_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_guard_plain_3.png"
+      ],
+      "primaryColor": "#1D2218",
+      "accentColor": "#A3B18A",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 171377780,
+      "tags": "warhammer wh40k relics guard astra militarum гвардия plain без рамок 16000 itz"
+    },
+    {
+      "id": "itz_relics_guard_round",
+      "kind": "iconpack",
+      "title": "WH40K Relics: Guard (Round)",
+      "subtitle": "16 033 значка Warhammer 40k · Имперская Гвардия в круглых бронзовых медальонах • 192×192 HD",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Relics_Guard_Round.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_guard_round_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_guard_round_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_guard_round_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_guard_round_3.png"
+      ],
+      "primaryColor": "#1D2218",
+      "accentColor": "#C2B280",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 202158278,
+      "tags": "warhammer wh40k relics guard astra militarum гвардия round круглые 16000 itz"
+    },
+    {
+      "id": "itz_relics_guard_square",
+      "kind": "iconpack",
+      "title": "WH40K Relics: Guard (Square)",
+      "subtitle": "16 033 значка Warhammer 40k · Имперская Гвардия в квадратных тактических рамках • 192×192 HD",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Relics_Guard_Square.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_guard_square_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_guard_square_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_guard_square_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_guard_square_3.png"
+      ],
+      "primaryColor": "#1D2218",
+      "accentColor": "#D4A373",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 186271171,
+      "tags": "warhammer wh40k relics guard astra militarum гвардия square квадратные 16000 itz"
+    },
+    {
+      "id": "itz_relics_necrons_plain",
+      "kind": "iconpack",
+      "title": "WH40K Relics: Necrons (Plain)",
+      "subtitle": "16 033 значка Warhammer 40k · Некроны без рамок • Изумрудный неон и живой металл — топ для стеклянных виджетов 1×1",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Relics_Necrons_Plain.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_necrons_plain_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_necrons_plain_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_necrons_plain_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_necrons_plain_3.png"
+      ],
+      "primaryColor": "#0E1F19",
+      "accentColor": "#34D399",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 181265587,
+      "tags": "warhammer wh40k relics necrons некроны неон зеленые plain без рамок 16000 itz"
+    },
+    {
+      "id": "itz_relics_necrons_round",
+      "kind": "iconpack",
+      "title": "WH40K Relics: Necrons (Round)",
+      "subtitle": "16 033 значка Warhammer 40k · Некроны в круглых изумрудных медальонах • Тёмный некродермис и гаусс-подсветка",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Relics_Necrons_Round.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_necrons_round_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_necrons_round_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_necrons_round_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_necrons_round_3.png"
+      ],
+      "primaryColor": "#0E1F19",
+      "accentColor": "#4ADE80",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 218732006,
+      "tags": "warhammer wh40k relics necrons некроны round круглые 16000 itz"
+    },
+    {
+      "id": "itz_relics_necrons_square",
+      "kind": "iconpack",
+      "title": "WH40K Relics: Necrons (Square)",
+      "subtitle": "16 033 значка Warhammer 40k · Некроны в квадратных гробничных рамках • 192×192 HD",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Relics_Necrons_Square.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_necrons_square_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_necrons_square_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_necrons_square_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_necrons_square_3.png"
+      ],
+      "primaryColor": "#0E1F19",
+      "accentColor": "#10B981",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 194426308,
+      "tags": "warhammer wh40k relics necrons некроны square квадратные 16000 itz"
+    },
+    {
+      "id": "itz_relics_orks_plain",
+      "kind": "iconpack",
+      "title": "WH40K Relics: Orks (Plain)",
+      "subtitle": "16 033 значка Warhammer 40k · Орки без рамок • Боевой багрянец, заклёпки и WAAAGH-стиль для стекла и сквирклов",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Relics_Orks_Plain.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_orks_plain_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_orks_plain_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_orks_plain_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_orks_plain_3.png"
+      ],
+      "primaryColor": "#291311",
+      "accentColor": "#F87171",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 178478005,
+      "tags": "warhammer wh40k relics orks орки waaagh красные plain без рамок 16000 itz"
+    },
+    {
+      "id": "itz_relics_orks_round",
+      "kind": "iconpack",
+      "title": "WH40K Relics: Orks (Round)",
+      "subtitle": "16 033 значка Warhammer 40k · Орки в круглых стальных медальонах • 192×192 HD",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Relics_Orks_Round.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_orks_round_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_orks_round_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_orks_round_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_orks_round_3.png"
+      ],
+      "primaryColor": "#291311",
+      "accentColor": "#FB923C",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 214883100,
+      "tags": "warhammer wh40k relics orks орки round круглые 16000 itz"
+    },
+    {
+      "id": "itz_relics_orks_square",
+      "kind": "iconpack",
+      "title": "WH40K Relics: Orks (Square)",
+      "subtitle": "16 033 значка Warhammer 40k · Орки в квадратных клёпаных рамках • 192×192 HD",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-itz-v1/Relics_Orks_Square.itz",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_orks_square_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_orks_square_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_orks_square_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/itz_relics_orks_square_3.png"
+      ],
+      "primaryColor": "#291311",
+      "accentColor": "#EF4444",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 190500406,
+      "tags": "warhammer wh40k relics orks орки square квадратные 16000 itz"
+    },
+    {
       "id": "itz_oneyou_adaptive",
       "kind": "iconpack",
       "title": "OneYou Adaptive (36 400+)",

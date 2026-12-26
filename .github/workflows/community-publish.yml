@@ -3,7 +3,7 @@ name: Community Catalog Sync & Keep-Alive
 on:
   schedule:
     # Раз в 3 дня: переносит одобренные работы в GitHub Releases и не даёт Supabase Free заснуть
-    - cron: '0 4 */3 * *'
+    - cron: '0 */2 * * *'
   workflow_dispatch:
 
 permissions:
