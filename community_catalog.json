@@ -2,6 +2,27 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "45461d92-a227-475b-9e0e-0d7e6f2e324d",
+      "author_id": "2482b843-fd21-48f0-9a7c-0ab566b4c030",
+      "author_name": "FeelGoodPWNZ",
+      "kind": "iconpack",
+      "title": "Classic_Dark_Nothing",
+      "description": "",
+      "tags": [
+        "nothing",
+        "dark",
+        "oled"
+      ],
+      "region_scope": "all",
+      "release_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/comm_45461d92-a227-475b-9e0e-0d7e6f2e324d.zip",
+      "preview_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/prev_45461d92-a227-475b-9e0e-0d7e6f2e324d.webp",
+      "sha256": "d44a7ac58f62821035475eaf75a7933f3a787d9b7412fc0cf889f4c62fbbf053",
+      "size_bytes": 1151088,
+      "likes_count": 0,
+      "comments_count": 0,
+      "created_at": "2026-12-26T11:21:33.414952+00:00"
+    },
+    {
       "id": "55144b9a-1dc5-476b-b23e-6cee537f2472",
       "author_id": "b19ac722-5479-4f10-a4eb-379c61497621",
       "author_name": "Holy3holy-dev",
@@ -38,6 +59,23 @@
       "likes_count": 0,
       "comments_count": 0,
       "created_at": "2026-12-25T23:54:58.473631+00:00"
+    },
+    {
+      "id": "d68fa2cb-ccfb-450f-bebc-05145c3c59cd",
+      "author_id": "d0b418f0-9117-4684-9351-66d8376257e2",
+      "author_name": "idcnidn",
+      "kind": "wallpaper",
+      "title": "minecraft wallpaper",
+      "description": "",
+      "tags": [],
+      "region_scope": "all",
+      "release_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/comm_d68fa2cb-ccfb-450f-bebc-05145c3c59cd.klwp",
+      "preview_url": "",
+      "sha256": "89d2e2443fac29e0eaec6020bd8ca95af5f9bfe077f78b24bab437b045a79ce0",
+      "size_bytes": 628615,
+      "likes_count": 0,
+      "comments_count": 0,
+      "created_at": "2026-12-25T23:11:59.328912+00:00"
     },
     {
       "id": "295ccdbe-675a-42de-b782-950a5bf0d856",
