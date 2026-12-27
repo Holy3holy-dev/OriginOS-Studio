@@ -57,6 +57,7 @@ MAX_ZIP_RATIO = 120.0
 ALLOWED_ASSET_EXTS = (".itz", ".mtz", ".zip", ".apk", ".kwgt", ".oswidget", ".ttf", ".otf", ".mp4", ".webp", ".png", ".bin")
 CHUNK_BYTES = 1024 * 1024
 YANDEX_DISK_HOSTS = ("disk.yandex.ru", "disk.yandex.com", "yadi.sk")
+MANAGED_RELEASE_ASSET_RE = re.compile(r"^(?:comm|prev)_([0-9a-fA-F-]{8,})\.[A-Za-z0-9]+$")
 
 
 def http_json(url, method="GET", headers=None, body=None):
@@ -96,13 +97,20 @@ def gh_headers(content_type="application/json"):
     }
 
 
-def ensure_github_release():
+def find_github_release():
     url = f"https://api.github.com/repos/{GITHUB_REPO}/releases/tags/{RELEASE_TAG}"
     try:
         return http_json(url, headers=gh_headers())
     except urllib.error.HTTPError as exc:
-        if exc.code != 404:
-            raise
+        if exc.code == 404:
+            return None
+        raise
+
+
+def ensure_github_release():
+    existing = find_github_release()
+    if existing is not None:
+        return existing
     create_url = f"https://api.github.com/repos/{GITHUB_REPO}/releases"
     payload = json.dumps({
         "tag_name": RELEASE_TAG,
@@ -114,13 +122,58 @@ def ensure_github_release():
     return http_json(create_url, method="POST", headers=gh_headers(), body=payload)
 
 
+def list_release_assets(release_id):
+    assets = []
+    page = 1
+    while True:
+        url = f"https://api.github.com/repos/{GITHUB_REPO}/releases/{release_id}/assets?per_page=100&page={page}"
+        chunk = http_json(url, headers=gh_headers()) or []
+        assets.extend(chunk)
+        if len(chunk) < 100:
+            break
+        page += 1
+    return assets
+
+
 def find_existing_release_asset_url(release_id, filename):
-    url = f"https://api.github.com/repos/{GITHUB_REPO}/releases/{release_id}/assets?per_page=100"
-    assets = http_json(url, headers=gh_headers()) or []
-    for asset in assets:
+    for asset in list_release_assets(release_id):
         if asset.get("name") == filename and asset.get("browser_download_url"):
             return asset["browser_download_url"]
     return ""
+
+
+def delete_release_asset(asset_id):
+    url = f"https://api.github.com/repos/{GITHUB_REPO}/releases/assets/{asset_id}"
+    req = urllib.request.Request(url, headers=gh_headers(), method="DELETE")
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        resp.read()
+
+
+def cleanup_orphaned_release_assets(release, active_submission_ids):
+    """Удаляет из GitHub Releases ассеты работ, которые сняты с публикации или удалены в Supabase."""
+    release_id = (release or {}).get("id")
+    if not release_id:
+        return 0
+    keep = {str(sid).strip().lower() for sid in (active_submission_ids or ()) if sid}
+    removed = 0
+    for asset in list_release_assets(release_id):
+        name = str(asset.get("name") or "")
+        match = MANAGED_RELEASE_ASSET_RE.match(name)
+        if not match:
+            continue
+        sub_id = match.group(1).lower()
+        if sub_id in keep:
+            continue
+        asset_id = asset.get("id")
+        if not asset_id:
+            continue
+        try:
+            delete_release_asset(asset_id)
+            removed += 1
+            print(f"Removed orphaned release asset: {name}")
+        except Exception as exc:
+            print(f"Warn: failed to delete orphaned release asset {name}: {exc}")
+    return removed
 
 
 def upload_release_asset(release, filename, data, content_type="application/octet-stream"):
@@ -826,18 +879,20 @@ def main():
             prev_temp = item.get("preview_temp_path", "")
             if prev_temp and not prev_url:
                 prev_raw = download_storage_object(prev_temp)
-                if 32 < len(prev_raw) <= 200 * 1024:
+                if 32 < len(prev_raw) <= 2 * 1024 * 1024:
                     prev_ext = os.path.splitext(prev_temp)[1].lower() or ".webp"
                     prev_url = upload_release_asset(
                         release, f"prev_{sub_id}{prev_ext}", prev_raw, "image/webp"
                     )
 
+            final_preview_url = prev_url
             patch_fields = {
                 "release_url": rel_url,
-                "preview_url": prev_url,
+                "preview_url": final_preview_url,
                 "storage_temp_path": "",
-                "preview_temp_path": "",
             }
+            if not prev_temp or final_preview_url:
+                patch_fields["preview_temp_path"] = ""
             if is_external_link or is_chunked_upload:
                 patch_fields["sha256"] = actual_sha
                 patch_fields["size_bytes"] = actual_size
@@ -846,9 +901,10 @@ def main():
 
             patch_submission(sub_id, patch_fields)
             delete_storage_ref(temp_path, cleanup_paths)
-            delete_storage_object(prev_temp)
+            if prev_temp and final_preview_url:
+                delete_storage_object(prev_temp)
             item["release_url"] = rel_url
-            item["preview_url"] = prev_url
+            item["preview_url"] = final_preview_url
             print(f"Published {sub_id} -> {rel_url}")
         except ValueError as exc:
             print(f"Rejected {sub_id} during validation: {exc}")
@@ -874,6 +930,22 @@ def main():
         cleanup_rejected_storage()
     except Exception as exc:
         print(f"Warn: rejected storage cleanup failed: {exc}")
+
+    # Удаляем из GitHub Releases файлы работ, которые были сняты с публикации или удалены в Supabase
+    if GITHUB_TOKEN:
+        try:
+            active_ids = {
+                str(x["id"]).lower()
+                for x in approved
+                if x.get("status") == "approved" and x.get("id")
+            }
+            rel_for_cleanup = release if release is not None else find_github_release()
+            if rel_for_cleanup is not None:
+                removed_cnt = cleanup_orphaned_release_assets(rel_for_cleanup, active_ids)
+                if removed_cnt:
+                    print(f"Cleaned up {removed_cnt} orphaned GitHub release assets.")
+        except Exception as exc:
+            print(f"Warn: orphaned release assets cleanup failed: {exc}")
 
     # 2. Сборка статического community_catalog.json (раздаётся с GitHub + jsDelivr, 0 egress для Supabase)
     published = [

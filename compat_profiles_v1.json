@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "profileVersion": "1.1",
-  "updatedAt": "2026-12-16",
+  "profileVersion": "1.2",
+  "updatedAt": "2026-12-19",
   "regions": {
     "cn": {
       "forceFreeLicenseFlagsOnStatusBar": true,
@@ -47,12 +47,23 @@
       "id": "global_os6_category_fallback",
       "match": {
         "region": "GLOBAL",
-        "apiMin": 34
+        "apiMin": 34,
+        "originOsMaxMajor": 6
       },
       "patch": {
         "globalPreferredDiyCategory": 10,
         "globalFallbackCategoryOnHang": 1,
         "globalApplyHangTimeoutMs": 15000
+      }
+    },
+    {
+      "id": "global_originos7_native_apk",
+      "match": {
+        "region": "GLOBAL",
+        "originOsMinMajor": 7
+      },
+      "patch": {
+        "enableOriginOs7NativeApkPacks": true
       }
     },
     {
