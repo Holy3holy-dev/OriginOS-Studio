@@ -1,6 +1,132 @@
 {
   "items": [
     {
+      "id": "apk_h3h_vice_coast_midnight",
+      "kind": "iconpack",
+      "title": "Vice Coast 2: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле GTA 6 / Vice City на тёмном фоне • Работает напрямую в лаунчере и Origin Studio",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Vice-Coast-2-Full-Midnight.apk",
+      "packageName": "studio.h3h.icons.vicecoastv2fullmidnight",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_vice_coast_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_vice_coast_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_vice_coast_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_vice_coast_midnight_3.png"
+      ],
+      "primaryColor": "#150D26",
+      "accentColor": "#38F2FF",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 97163519,
+      "tags": "vice coast gta6 gta 6 vice city neon неон закат пальмы midnight amoled dark apk нативный иконпак 10000 28000"
+    },
+    {
+      "id": "apk_h3h_cyberpunk_midnight",
+      "kind": "iconpack",
+      "title": "Cyberpunk: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле Night City: жёлтый техно-неон и циан на тёмной броне • Без пересборки .itz",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Cyberpunk-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.cyberpunkmidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_cyberpunk_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_cyberpunk_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_cyberpunk_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_cyberpunk_midnight_3.png"
+      ],
+      "primaryColor": "#0E141C",
+      "accentColor": "#FACC15",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 68217087,
+      "tags": "cyberpunk киберпанк 2077 night city neon неон техно yellow cyan midnight dark amoled apk нативный иконпак"
+    },
+    {
+      "id": "apk_h3h_eva_midnight",
+      "kind": "iconpack",
+      "title": "EVA: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в палитре Evangelion Unit-01: фиолетовая броня и кислотно-зелёные акценты",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/EVA-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.evamidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_eva_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_eva_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_eva_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_eva_midnight_3.png"
+      ],
+      "primaryColor": "#1A102B",
+      "accentColor": "#84CC16",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 69314815,
+      "tags": "eva evangelion евангелион unit 01 anime аниме mecha меха purple green midnight dark amoled apk нативный иконпак"
+    },
+    {
+      "id": "apk_h3h_outlaw_frontier",
+      "kind": "iconpack",
+      "title": "Outlaw: Frontier 254 (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 254 авторские иллюстрации Дикого Запада + 28 837 привязок) в винтажном вестерн-стиле",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Outlaw-Frontier-254.apk",
+      "packageName": "studio.h3h.icons.outlawfrontierv254",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_outlaw_frontier_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_outlaw_frontier_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_outlaw_frontier_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_outlaw_frontier_3.png"
+      ],
+      "primaryColor": "#1A120E",
+      "accentColor": "#E07A3F",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 78625023,
+      "tags": "outlaw frontier rdr red dead western вестерн дикий запад vintage винтаж ретро dark apk нативный иконпак"
+    },
+    {
+      "id": "apk_h3h_outlaw_midnight",
+      "kind": "iconpack",
+      "title": "Outlaw: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле вестерн-гравюры с привычными узнаваемыми логотипами на тёмном фоне",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Outlaw-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.outlawmidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_outlaw_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_outlaw_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_outlaw_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_outlaw_midnight_3.png"
+      ],
+      "primaryColor": "#1A120E",
+      "accentColor": "#DC2626",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 78366975,
+      "tags": "outlaw midnight rdr red dead western вестерн дикий запад красные темные dark amoled apk нативный иконпак"
+    },
+    {
+      "id": "apk_h3h_eclipse_plain",
+      "kind": "iconpack",
+      "title": "Eclipse 3.2 Plain (APK)",
+      "subtitle": "Нативный APK-иконпак (10 267 иконок, 28 823 привязки) — готическая чёрно-серебряная гравюра без внешних рамок для AMOLED",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Eclipse-3.2-Plain.apk",
+      "packageName": "studio.h3h.icons.eclipsev3v2plain",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_eclipse_plain_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_eclipse_plain_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_eclipse_plain_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_eclipse_plain_3.png"
+      ],
+      "primaryColor": "#0F1117",
+      "accentColor": "#D4D8E2",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 103920456,
+      "tags": "eclipse затмение готика гравюра чб монохром серебро amoled dark plain без рамок apk нативный иконпак"
+    },
+    {
       "id": "itz_vice_coast_2_clear",
       "kind": "iconpack",
       "title": "Vice Coast 2: Clear (16 046)",
