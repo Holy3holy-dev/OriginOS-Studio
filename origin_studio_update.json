@@ -1,10 +1,10 @@
 {
-  "versionCode": 40406,
-  "versionName": "4.4.6",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.6/OriginOS-Studio-4.4.6.apk",
-  "apkSizeBytes": 10551772,
-  "sha256": "46529FAF845310F85F34BAC8BE651317D7AB534819898C47E510557A10BD2F9C",
+  "versionCode": 40407,
+  "versionName": "4.4.7",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.7/OriginOS-Studio-4.4.7.apk",
+  "apkSizeBytes": 10560080,
+  "sha256": "DC43237B86E290E107BFB271A08912A67E586AC09C57A5CCCCBB8D79EE9EF245",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "🎨 OriginOS Studio 4.4.6 — Кастомные значки VPN и Bluetooth (стили + свои PNG 36 px) без Root для CN и Global\n\n• Конструктор статус-бара → Сеть и значки → Значки VPN и Bluetooth:\n  — 7 стилей VPN: Сток, Перевёрнутый ключ (родной Global), Ключ AOSP, Щит, Замок, Минимал VPN и загрузка своей картинки PNG из галереи.\n  — 6 стилей Bluetooth: Сток, Минимал, Капсула (с точкой подключения), Жирный, Орбита и загрузка своей картинки PNG из галереи.\n  — Автообработка загруженных картинок: сохраняет альфа-маску прозрачных PNG, автоматически очищает сплошной фон у обычных картинок и подгоняет силуэт к эталонной высоте 36 px (12 dp @ xxhdpi), не вытесняя соседние иконки.\n• Покрас Bluetooth в тон цветного статус-бара:\n  — При активном «Общем цвете значков» слот vivo_bluetooth_connected_dark автоматически перекрашивается в цвет статус-бара (больше не остаётся чёрным на светлых обоях).\n• Полная интеграция:\n  — Отображение в живом превью, сохранение/импорт в JSON-пресетах статус-бара и перевод на все 12 языков.\n• Размер APK: 10.06 МБ (895/895 автотестов пройдено)."
+  "changelog": "🔐 OriginOS Studio 4.4.7 — Исправление отпечатка пальца на CN и Global (Android 14–16)\n\n• Исправлено применение анимаций и иконок отпечатка пальца (Система 0x70 → Отпечаток):\n  — Единая запись в системную таблицу Settings.System на Android ≤ 16 (CN и Global) по логике родного FingerprintUI — ключи больше не уходят мимо экрана блокировки на iQOO/vivo CN Android 15–16.\n  — Игнорируются остаточные записи прошлых версий в Settings.Secure, добавлено зеркалирование и чистый сброс на сток через settings delete.\n  — Поддержка встроенной беспроводной отладки (Wireless ADB) без обязательного Shizuku: статус-плашка движка и запуск мастера подключения в 1 тап.\n• Удобство интерфейса:\n  — Кнопки «Применить анимацию / Сток Vivo / Оживающий значок» подняты сразу под сетку эффектов, обновлены подсказки и все 12 языков.\n• Размер APK: 10.07 МБ (895/895 автотестов пройдено)."
 }
