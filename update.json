@@ -1,10 +1,10 @@
 {
-  "versionCode": 40407,
-  "versionName": "4.4.7",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.7/OriginOS-Studio-4.4.7.apk",
-  "apkSizeBytes": 10560080,
-  "sha256": "DC43237B86E290E107BFB271A08912A67E586AC09C57A5CCCCBB8D79EE9EF245",
+  "versionCode": 40408,
+  "versionName": "4.4.8",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.8/OriginOS-Studio-4.4.8.apk",
+  "apkSizeBytes": 10814780,
+  "sha256": "48A26C4ABDED07A13519AB323D7792AE11A125C372E5229CE222A7FF48DA149D",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "🔐 OriginOS Studio 4.4.7 — Исправление отпечатка пальца на CN и Global (Android 14–16)\n\n• Исправлено применение анимаций и иконок отпечатка пальца (Система 0x70 → Отпечаток):\n  — Единая запись в системную таблицу Settings.System на Android ≤ 16 (CN и Global) по логике родного FingerprintUI — ключи больше не уходят мимо экрана блокировки на iQOO/vivo CN Android 15–16.\n  — Игнорируются остаточные записи прошлых версий в Settings.Secure, добавлено зеркалирование и чистый сброс на сток через settings delete.\n  — Поддержка встроенной беспроводной отладки (Wireless ADB) без обязательного Shizuku: статус-плашка движка и запуск мастера подключения в 1 тап.\n• Удобство интерфейса:\n  — Кнопки «Применить анимацию / Сток Vivo / Оживающий значок» подняты сразу под сетку эффектов, обновлены подсказки и все 12 языков.\n• Размер APK: 10.07 МБ (895/895 автотестов пройдено)."
+  "changelog": "✨ OriginOS Studio 4.4.8 — 6 встроенных наборов статус-бара, UX-полировка и надёжность CN + Global\n\n• 6 встроенных наборов статус-бара без ручного импорта ZIP:\n  — iOS 26 (20 обычных + 20 зарядных кадров 88×44, Wi-Fi, сеть и 7 системных масок IPSUI).\n  — Outlaw, EVA, Cyberpunk 2.0, а также доукомплектованные Eclipse и Vice Coast: по 20 кадров батареи 46×46, Wi-Fi, сеть, 7 масок IPSUI, фирменные VPN и Bluetooth.\n  — Итого в конструкторе: 61 стиль батареи, 40 Wi-Fi, 62 сети, 16 IPSUI, 12 VPN и 11 Bluetooth — включение в 1 тап из пресетов или независимый выбор любого слота.\n• Улучшения интерфейса и удобства:\n  — Обновлённые переключатели, ползунки и диалоги с закрытием свайпом, выравнивание шапки, корректные WindowInsets и скрытие дока при клавиатуре.\n  — Понятное название статус-бара на главном экране, сохранение скролла в каруселях, полировка каталога APK-иконпаков, иконок, обоев, виджетов и 0x70.\n• Надёжность на CN и Global:\n  — Безопасная очистка /data/local/tmp по белому списку, улучшенная работа Shizuku и Wireless ADB, асинхронные права, чистый бэкап и очистка кэша.\n• Размер APK: 10.31 МБ (958/958 автотестов пройдено, 12 языков)."
 }
