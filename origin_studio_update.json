@@ -1,10 +1,10 @@
 {
-  "versionCode": 40410,
-  "versionName": "4.4.10",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.10/OriginOS-Studio-4.4.10.apk",
-  "apkSizeBytes": 10823100,
-  "sha256": "3391F0CC2C4192A57CFEAE2D7868081E617F84AC0CA2E9213C60B2B9F80E6D91",
+  "versionCode": 40411,
+  "versionName": "4.4.11",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.11/OriginOS-Studio-4.4.11.apk",
+  "apkSizeBytes": 10824820,
+  "sha256": "86EAD5F3BB54186787720113FAB0F9F60261760342012BF1CE3A850C307D68C2",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "🛠️ OriginOS Studio 4.4.10 — Часы HyperOS на OriginOS 7, диалоги твиков, Root-стекло и Дуотон\n\n• Виджет «Часы HyperOS» (OriginOS 7):\n  — Исправлено открытие системного приложения «Часы» по тапу на виджет после свежего обновления OriginOS 7 (добавлено разрешение SET_ALARM, приоритетный явный запуск пакета системных часов с резервом на ACTION_SHOW_ALARMS).\n• Системные твики (CN + Global):\n  — Вместо обрезаемого Android 12+ тоста при ошибке записи теперь открывается полнотекстовый стеклянный диалог с быстрым переходом в «Для разработчиков» или «Изменение системных настроек».\n  — Точное различение отката/неподдерживаемого моделью параметра (True Tone, Edge Music Lighting без системного сервиса) и блокировки защитой USB.\n• Root-стекло (Xposed):\n  — Камера ZEISS больше не выбеливается в плоский белый круг (сохранён 3D-объём чёрного зрачка и блика).\n  — Исправлено выгрызание белого циферблата Компаса на 3 и 9 часах.\n  — Добавлены прозрачные живые стеклянные Часы (NativeGlassClockDrawable) без белого квадрата.\n• Перекрас иконок «Дуотон»:\n  — Убраны острые квадратные края у полноширинных <foreground>-сцен (AccuBattery) и асимметричные краевые обрубки рамки (Auto Clicker).\n• Размер APK: 10.32 МБ (966/966 автотестов пройдено, 12 языков)."
+  "changelog": "🛠️ OriginOS Studio 4.4.11 — Диагностика OriginOS 7 / Android 17, честные подсказки Vivo и True Tone\n\n• Системные твики и диагностика (CN + Global):\n  — Убраны несуществующие на Vivo подсказки про «Отладка по USB (Настройки безопасности)» и «Отключить мониторинг разрешений» во всех диалогах, тостах и 12 языках.\n  — В окне ошибки записи теперь выводится реальная строка ответа прошивки («Ответ ОС: ...») и честное пояснение ограничений Settings.System на OriginOS 6/7 (Android 16–17) без Root.\n  — Каждая неудача записи скрытых твиков теперь фиксируется в studio_diag_events.log, а в секцию [6] диагностического отчёта добавлены 16 ключевых параметров твиков (True Tone, MEMC, светомузыка, ZEISS, ШИМ, герцовка).\n• Адаптивный цветовой тон (True Tone) и 4G-демон:\n  — Автопробуждение сопряжённого встроенного 4G-демона перед записью твиков Settings.System.\n  — Для True Tone (vivo_auto_eye_cct_enable) добавлена честная поддержка Settings.Secure на сборках OriginOS 7 / Android 17, где система переносит ключ туда.\n• Размер APK: 10.32 МБ (967/967 автотестов пройдено, 12 языков)."
 }
