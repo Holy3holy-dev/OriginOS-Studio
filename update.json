@@ -1,10 +1,10 @@
 {
-  "versionCode": 40411,
-  "versionName": "4.4.11",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.11/OriginOS-Studio-4.4.11.apk",
-  "apkSizeBytes": 10824820,
-  "sha256": "86EAD5F3BB54186787720113FAB0F9F60261760342012BF1CE3A850C307D68C2",
+  "versionCode": 40412,
+  "versionName": "4.4.12",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.12/OriginOS-Studio-4.4.12.apk",
+  "apkSizeBytes": 10828328,
+  "sha256": "3A5740CDB8B9E6E111BE2A08BD327D4AFD1AE2AE4425C523019F7DD1926D0538",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "🛠️ OriginOS Studio 4.4.11 — Диагностика OriginOS 7 / Android 17, честные подсказки Vivo и True Tone\n\n• Системные твики и диагностика (CN + Global):\n  — Убраны несуществующие на Vivo подсказки про «Отладка по USB (Настройки безопасности)» и «Отключить мониторинг разрешений» во всех диалогах, тостах и 12 языках.\n  — В окне ошибки записи теперь выводится реальная строка ответа прошивки («Ответ ОС: ...») и честное пояснение ограничений Settings.System на OriginOS 6/7 (Android 16–17) без Root.\n  — Каждая неудача записи скрытых твиков теперь фиксируется в studio_diag_events.log, а в секцию [6] диагностического отчёта добавлены 16 ключевых параметров твиков (True Tone, MEMC, светомузыка, ZEISS, ШИМ, герцовка).\n• Адаптивный цветовой тон (True Tone) и 4G-демон:\n  — Автопробуждение сопряжённого встроенного 4G-демона перед записью твиков Settings.System.\n  — Для True Tone (vivo_auto_eye_cct_enable) добавлена честная поддержка Settings.Secure на сборках OriginOS 7 / Android 17, где система переносит ключ туда.\n• Размер APK: 10.32 МБ (967/967 автотестов пройдено, 12 языков)."
+  "changelog": "🛠️ OriginOS Studio 4.4.12 — Исправление вылета лаунчера на Часах (Root-стекло) и автоочистка «Стеклянной живой папки»\n\n• Root-стекло (Xposed · BBKLauncher2):\n  — Исправлен вылет лаунчера при прокрутке списка приложений до системных Часов (перевод на безопасный 0-alloc Canvas.clipOutRect + оверлей живого циферблата без подмены заводского Drawable — ClassCastException исключён, стрелки продолжают тикать штатно).\n• Стеклянная живая папка (виджет, окно раскрытия и редактор):\n  — Исправлены пустые дыры и «невидимки» после удаления приложений с телефона: удалённые пакеты автоматически вычищаются при обновлении виджета, превью, открытии папки и входе в редактор.\n  — Мгновенная самоочистка всех мега- и микропапок сразу после удаления приложения с телефона (PACKAGE_FULLY_REMOVED).\n  — В редакторе папки любые удалённые или скрытые пакеты больше не пропадают из списка, а показываются наверху с пометкой «(удалено)» и снимаются в 1 тап.\n• Размер APK: 10.33 МБ (968/968 автотестов пройдено, 12 языков)."
 }
