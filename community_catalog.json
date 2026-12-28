@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "59c24820-b933-4c94-950f-1977ad0b561b",
+      "author_id": "0a5332e5-a551-492c-85ef-b653a8b2f6b9",
+      "author_name": "arc",
+      "kind": "theme",
+      "title": "bold ru & eng",
+      "description": "",
+      "tags": [],
+      "region_scope": "cn",
+      "release_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/comm_59c24820-b933-4c94-950f-1977ad0b561b.itz",
+      "preview_url": "",
+      "sha256": "aea4ac57ef27a75f03d441fa030dd61fcbd186dc15d52c2bb201b22900144985",
+      "size_bytes": 26778667,
+      "likes_count": 0,
+      "comments_count": 0,
+      "created_at": "2026-12-28T13:11:39.931447+00:00"
+    },
+    {
       "id": "45461d92-a227-475b-9e0e-0d7e6f2e324d",
       "author_id": "2482b843-fd21-48f0-9a7c-0ab566b4c030",
       "author_name": "FeelGoodPWNZ",
@@ -37,7 +54,7 @@
       "preview_url": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/community-assets-v1/prev_55144b9a-1dc5-476b-b23e-6cee537f2472.webp",
       "sha256": "a4f0ea6a48edfdd09373e4d7b2778ed5fb812b8c7a0523c51be548cd4b5305e2",
       "size_bytes": 159556021,
-      "likes_count": 1,
+      "likes_count": 2,
       "comments_count": 0,
       "created_at": "2026-12-26T00:26:03.096712+00:00"
     },
