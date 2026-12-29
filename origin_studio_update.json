@@ -1,10 +1,10 @@
 {
-  "versionCode": 40413,
-  "versionName": "4.4.13",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.13/OriginOS-Studio-4.4.13.apk",
-  "apkSizeBytes": 12205304,
-  "sha256": "BC164CF09122489453DD24AF4F782B63CD02BED5576E60E4A9FBD0D849D3AA05",
+  "versionCode": 40414,
+  "versionName": "4.4.14",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.14/OriginOS-Studio-4.4.14.apk",
+  "apkSizeBytes": 12213056,
+  "sha256": "E5FFD07AA43D211BBD7F26634A881E3F79C401FC5F69322BDD1025CB1EC25C70",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.4.13 — Новый раздел «Тематические» в каталоге, 10 аниме-иконпаков и 11 аниме-статус-баров\n\n• Каталог · Раздел «Тематические» (33 пака):\n  — Выделена отдельная категория для авторских тематических иконпаков (системные и минималистичные паки остались в «Иконпаки»).\n  — Добавлены 10 новых нативных APK-иконпаков Midnight Full (по 10 286 иконок, 28 837 привязок): Bleach, Chainsaw Man, Death Note, Demon Slayer, Edgerunners, Naruto, One Piece, Solo Leveling, Attack on Titan, Tokyo Ghoul.\n  — Туда же перенесены Warhammer 40K Relics (12 паков), Vice Coast (APK + 4 .itz), Eclipse (APK + .itz), Cyberpunk, EVA и Outlaw (2 APK).\n• Конструктор Статус-бара · Категория «Аниме» (11 полных наборов):\n  — Встроены Bleach, Chainsaw Man, Death Note, Demon Slayer, Edgerunners, Jujutsu Kaisen, Naruto, One Piece, Solo Leveling, Attack on Titan и Tokyo Ghoul (638 новых PNG).\n  — Каждый набор включает 40 кадров батареи 88×44 (20 обычных + 20 зарядки), Wi-Fi, мобильную сеть, 7 системных значков IPSUI, Bluetooth и VPN — включается в 1 тап или собирается по частям.\n  — Итого в движке: 72 стиля батареи, 51 набор Wi-Fi, 73 набора сети, 27 IPSUI, 23 VPN и 22 Bluetooth.\n• Размер APK: 11.64 МБ (970/970 автотестов пройдено, 12 языков)."
+  "changelog": "✨ OriginOS Studio 4.4.14 — Подфильтры «Тематические», быстрая связка со статус-баром, перекрас сложных иконок и ускорение каталога\n\n• Каталог · Раздел «Тематические» и парные статус-бары:\n  — Добавлена лента подфильтров: Все · Аниме · Игры и Sci-Fi · APK · .itz.\n  — Для 21 парного иконпака (10 аниме-паков, EVA, Cyberpunk, Outlaw, Eclipse, Vice Coast, iOS 26, Nothing, Pixel) добавлена кнопка «⚡ Статус-бар в стиль» — в 1 тап выставляет соответствующий встроенный пресет статус-бара.\n• Движок иконок и скорость витрины:\n  — Режимы перекраса «Чёткий» и «Контур» теперь корректно работают и на сложных многоцветных, банковских и игровых иконках; в «Дуотоне» автоматически подтягивается контраст блеклых трафаретов, а отделение градиентного фона точнее на мягких подложках.\n  — Ускорена и стабилизирована загрузка превью в каталоге (6 сетевых потоков, дедупликация запросов, атомарная запись кэша без битых картинок).\n• Архитектура и Сообщество:\n  — Разгружены контроллеры каталога и статус-бара, включена серверная поддержка категории «Виджеты» в Сообществе.\n• Размер APK: 11.65 МБ (974/974 автотестов пройдено, 12 языков)."
 }
