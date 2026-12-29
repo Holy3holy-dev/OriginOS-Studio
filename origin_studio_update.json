@@ -1,10 +1,10 @@
 {
-  "versionCode": 40419,
-  "versionName": "4.4.19",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.19/OriginOS-Studio-4.4.19.apk",
-  "apkSizeBytes": 12248036,
-  "sha256": "C9D6F9D31D0344CD87792D42657DDE6A13998A9CA8879217912ACAD77F944EB2",
+  "versionCode": 40420,
+  "versionName": "4.4.20",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.20/OriginOS-Studio-4.4.20.apk",
+  "apkSizeBytes": 12253028,
+  "sha256": "B7B3CEAE7647D128193FD6978B3B5DB21AD325A1FBAA601CA438E22C707599C1",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.4.19 — Равномерное распределение рядов по высоте экрана на скрытых сетках 4×5, 5×6, 5×7 (OriginOS 6 и OriginOS 7, Root / Xposed)\n\n• Root / Xposed · Устранено прижатие иконок кверху и пустое пространство над доком на скрытых сетках:\n  — Для скрытых сеток 4×5, 5×6 и 5×7 вертикальный зазор heightGap (в a4.h.I на OS6 и k5.h.V на OS7) автоматически балансируется по эталонной высоте полной сетки 4×7 данного экрана — ряды равномерно заполняют высоту до дока без наезда на индикатор страниц и без отрицательных зазоров на 5×6 / 5×7.\n  — Стоковые сетки (4×6, 4×7, 5×9) не изменяются и сохраняют 100% заводскую геометрию Vivo.\n• Архитектура Xposed: ресайз виджетов вынесен в автономный модуль OriginStudioWidgetResizeHooks.\n• Размер APK: 11.68 МБ (986/986 автотестов пройдено, 12 языков)."
+  "changelog": "✨ OriginOS Studio 4.4.20 — Поддержка значков 4G/4G+/5G в новом статусе сети OriginOS 6–7, фикс локальных плееров и обложек SoundCloud в музыкальных виджетах\n\n• Статус-бар · Значки поколения сети 4G / 4G+ / LTE / 5G:\n  — Добавлены все 22 полноразмерных слота нового статуса сети (ic_4g*_updated, ic_4g_plus*_updated, ic_5g*_updated, ic_lte*_updated) с чётким 2×-масштабированием на 36px-холст и нативным рендером своей надписи.\n  — Добавлены дополнительные слоты Global/CN Vivo (vivo_ic_lte_*, vivo_ic_4_5g_*, vivo_ic_5_5g_*); запись слотов сигнала и сети переведена на writeDrawableAllNames.\n• Музыкальные виджеты и Мост Островка:\n  — Локальные плееры больше не показывают «Ничего не играет» при играющем треке с пустым METADATA_KEY_TITLE: добавлен каскад чтения из DISPLAY_TITLE, MediaDescription и Notification.EXTRA_TITLE, удержание названия на переходных кадрах и честный фолбэк «Без названия».\n  — SoundCloud и его клиенты теперь подтягивают обложки из Notification.getLargeIcon() и сетевых/локальных URI (ALBUM_ART_URI / ART_URI / DISPLAY_ICON_URI) с LRU-кэшем — в виджете 4×2, Стеке 2×2, Супер-иконке, KWGT, AOD и Мосту Островка.\n• Размер APK: 11.69 МБ (992/992 автотестов пройдено, 12 языков)."
 }
