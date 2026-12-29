@@ -1,10 +1,10 @@
 {
-  "versionCode": 40418,
-  "versionName": "4.4.18",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.18/OriginOS-Studio-4.4.18.apk",
-  "apkSizeBytes": 12247096,
-  "sha256": "149CC10DECE37A0CFBAD7DA06226A2B0C39175D89DD6757045F43221E29EC987",
+  "versionCode": 40419,
+  "versionName": "4.4.19",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.19/OriginOS-Studio-4.4.19.apk",
+  "apkSizeBytes": 12248036,
+  "sha256": "C9D6F9D31D0344CD87792D42657DDE6A13998A9CA8879217912ACAD77F944EB2",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.4.18 — Исправлен масштаб и отступы док-панели на скрытых сетках 4×5, 5×6, 5×7 (OriginOS 6 и OriginOS 7, Root / Xposed)\n\n• Root / Xposed · Устранена первопричина поломки док-панели при использовании скрытых сеток рабочего стола:\n  — Исправлено сжатие иконок дока на сетке 4×5 и их чрезмерное увеличение/растяжение к краям экрана на сетках 5×6 и 5×7 на OriginOS 6 и OriginOS 7.\n  — Системные таблицы геометрии дока a4.f (OS6) и k5.f (OS7) (число колонок l/p и коэффициент зазора u/L) знали только 3 региональные сетки и возвращали 0 и 1.0f для скрытых профилей; теперь layoutType безопасно нормализуется в штатного донора с тем же числом колонок на входе a4.f.e/l/u (OS6) и k5.f.f/p/L (OS7) для всех screenState = 1, 2, 4, 5 на CN и Global с сохранением реальных размеров ячеек и иконок выбранной сетки.\n• Размер APK: 11.68 МБ (985/985 автотестов пройдено, 12 языков)."
+  "changelog": "✨ OriginOS Studio 4.4.19 — Равномерное распределение рядов по высоте экрана на скрытых сетках 4×5, 5×6, 5×7 (OriginOS 6 и OriginOS 7, Root / Xposed)\n\n• Root / Xposed · Устранено прижатие иконок кверху и пустое пространство над доком на скрытых сетках:\n  — Для скрытых сеток 4×5, 5×6 и 5×7 вертикальный зазор heightGap (в a4.h.I на OS6 и k5.h.V на OS7) автоматически балансируется по эталонной высоте полной сетки 4×7 данного экрана — ряды равномерно заполняют высоту до дока без наезда на индикатор страниц и без отрицательных зазоров на 5×6 / 5×7.\n  — Стоковые сетки (4×6, 4×7, 5×9) не изменяются и сохраняют 100% заводскую геометрию Vivo.\n• Архитектура Xposed: ресайз виджетов вынесен в автономный модуль OriginStudioWidgetResizeHooks.\n• Размер APK: 11.68 МБ (986/986 автотестов пройдено, 12 языков)."
 }
