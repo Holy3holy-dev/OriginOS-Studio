@@ -1,10 +1,10 @@
 {
-  "versionCode": 40417,
-  "versionName": "4.4.17",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.17/OriginOS-Studio-4.4.17.apk",
-  "apkSizeBytes": 12246736,
-  "sha256": "F572092FF4ECDED21D087602375A168614669D8AE8F32FB8B3E64E5E612CC07C",
+  "versionCode": 40418,
+  "versionName": "4.4.18",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.18/OriginOS-Studio-4.4.18.apk",
+  "apkSizeBytes": 12247096,
+  "sha256": "149CC10DECE37A0CFBAD7DA06226A2B0C39175D89DD6757045F43221E29EC987",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.4.17 — Поддержка OriginOS 6 для скрытых сеток, ресайза виджетов и исправленной док-панели (Root / Xposed)\n\n• Root / Xposed · Полный порт на OriginOS 6 (Android 16, BBKLauncher2 16.0.0.672 / 16.0.0.673) + OriginOS 7:\n  — Разблокировка скрытых заводских сеток (4×5 · 5×6 · 5×7 рядом со штатными 4×6 · 4×7 · 5×9) без чёрного экрана: 2-проходное заполнение всех таблиц UIParamsManager (a4.h / k5.h) для всех screenState = 1, 2, 4, 5 (CN и Global) и хук getPreviewLayoutType().\n  — Свободный ресайз любых виджетов (1×1 — весь экран) портирован на OriginOS 6 (d9.g / d9.h).\n• Root / Xposed · Исправлена расширенная док-панель (6–7 иконок) на OriginOS 6 и OriginOS 7:\n  — Устранена поломка дока и пустое пространство справа: при 4–5 иконках сетка HotseatCellLayout не раздувается, сохраняется нативное центрирование и штатное сжатие при удалении иконок.\n  — Снят системный хардкод Math.min(count, 5) в Hotseat.Z2 (OS7) / Hotseat.w2 (OS6) перед a9 / b7, благодаря чему при 6–7 иконках корректно считаются отступы и ширина капсулы дока.\n• Размер APK: 11.68 МБ (984/984 автотестов пройдено, 12 языков)."
+  "changelog": "✨ OriginOS Studio 4.4.18 — Исправлен масштаб и отступы док-панели на скрытых сетках 4×5, 5×6, 5×7 (OriginOS 6 и OriginOS 7, Root / Xposed)\n\n• Root / Xposed · Устранена первопричина поломки док-панели при использовании скрытых сеток рабочего стола:\n  — Исправлено сжатие иконок дока на сетке 4×5 и их чрезмерное увеличение/растяжение к краям экрана на сетках 5×6 и 5×7 на OriginOS 6 и OriginOS 7.\n  — Системные таблицы геометрии дока a4.f (OS6) и k5.f (OS7) (число колонок l/p и коэффициент зазора u/L) знали только 3 региональные сетки и возвращали 0 и 1.0f для скрытых профилей; теперь layoutType безопасно нормализуется в штатного донора с тем же числом колонок на входе a4.f.e/l/u (OS6) и k5.f.f/p/L (OS7) для всех screenState = 1, 2, 4, 5 на CN и Global с сохранением реальных размеров ячеек и иконок выбранной сетки.\n• Размер APK: 11.68 МБ (985/985 автотестов пройдено, 12 языков)."
 }
