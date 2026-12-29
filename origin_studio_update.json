@@ -1,10 +1,10 @@
 {
-  "versionCode": 40415,
-  "versionName": "4.4.15",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.15/OriginOS-Studio-4.4.15.apk",
-  "apkSizeBytes": 12236668,
-  "sha256": "2EB68B6F7280BAF7EA87BDE531EC61A8A2AC4CB5B763BFA83AFBCCEA02EC31E8",
+  "versionCode": 40416,
+  "versionName": "4.4.16",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.16/OriginOS-Studio-4.4.16.apk",
+  "apkSizeBytes": 12240328,
+  "sha256": "7DD54F2CE3A3C5A308EA684230D9D7B026212B7E51410DAC1E1E4AF3F33C626D",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.4.15 — Мост Островка с «❤ Лайк» на Global, фикс «усика» Xposed-стекла и честный UX отпечатка на Android 16\n\n• Global · Мост музыкального Островка:\n  — Реализован полноценный Global-режим через стандартное MediaStyle-уведомление с векторной кнопкой сердца (❤ / 🤍) в PlaybackState.CustomAction — работает без Root в сторонних плеерах (Lane, Яндекс Музыка, VK и др.) без дублирования Spotify/YouTube Music.\n  — Убран вечный баннер про Shizuku и Origin Player на Global, добавлена кнопка выдачи разрешения уведомлений и скрыты CN-only пункты (LRC, тихий AudioTrack).\n• Root / Xposed · Жидкое стекло (фикс «усик»):\n  — Устранено залипание стеклянной подложки и растягивание/съезжание иконок при жесте возврата домой в BBKLauncher2 (ConstantState + mutate(), защита пропорций bounds и синхронизация View.setMaterialAlpha с видимостью иконки во время полёта).\n• Экран блокировки · Отпечаток на Android 16 без Root:\n  — Точное определение ограничения записи Settings.System через shell вместо цикличного совета переподключить Shizuku, исправленный заголовок диалога и быстрый переход в штатный пикер Vivo.\n• Размер APK: 11.67 МБ (977/977 автотестов пройдено, 12 языков)."
+  "changelog": "✨ OriginOS Studio 4.4.16 — Полное исправление бага «усик» жидкого стекла в BBKLauncher2 (CN + Global Root / Xposed)\n\n• Root / Xposed · Устранено сжатие летящей иконки в узкую полоску («усик»):\n  — При программном снимке летящей иконки VivoFloatingIconView стеклянные Drawable (включая сторонние borderless-иконпаки и Календарь) отдают скруглённую стеклянную карточку (alpha = 232 > 210) строго в границах стекла с сохранением maskPadding и чистым глифом с alpha = 255 поверх.\n• Root / Xposed · Устранено зависание пустой иконки после свайпа домой:\n  — setAlpha(int) и invalidateSelf() переведены на потокобезопасную работу с фоновым AnimLooper (VivoAsyncAnimBoost), исключая потерю перерисовки.\n• Root / Xposed · Убран пустой стеклянный квадрат во время полёта:\n  — Необфусцированная синхронизация через Drawable.setAlpha(int) (работает на любых сборках BBKLauncher2 независимо от R8) с полным снятием материала (clearMaterial + resetDisplayListForMaterial) на время полёта и мгновенным возвратом стекла при посадке или прерывании жеста.\n• Размер APK: 11.67 МБ (979/979 автотестов пройдено, 12 языков)."
 }
