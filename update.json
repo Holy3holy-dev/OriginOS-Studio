@@ -1,10 +1,10 @@
 {
-  "versionCode": 40412,
-  "versionName": "4.4.12",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.12/OriginOS-Studio-4.4.12.apk",
-  "apkSizeBytes": 10828328,
-  "sha256": "3A5740CDB8B9E6E111BE2A08BD327D4AFD1AE2AE4425C523019F7DD1926D0538",
+  "versionCode": 40413,
+  "versionName": "4.4.13",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.13/OriginOS-Studio-4.4.13.apk",
+  "apkSizeBytes": 12205304,
+  "sha256": "BC164CF09122489453DD24AF4F782B63CD02BED5576E60E4A9FBD0D849D3AA05",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "🛠️ OriginOS Studio 4.4.12 — Исправление вылета лаунчера на Часах (Root-стекло) и автоочистка «Стеклянной живой папки»\n\n• Root-стекло (Xposed · BBKLauncher2):\n  — Исправлен вылет лаунчера при прокрутке списка приложений до системных Часов (перевод на безопасный 0-alloc Canvas.clipOutRect + оверлей живого циферблата без подмены заводского Drawable — ClassCastException исключён, стрелки продолжают тикать штатно).\n• Стеклянная живая папка (виджет, окно раскрытия и редактор):\n  — Исправлены пустые дыры и «невидимки» после удаления приложений с телефона: удалённые пакеты автоматически вычищаются при обновлении виджета, превью, открытии папки и входе в редактор.\n  — Мгновенная самоочистка всех мега- и микропапок сразу после удаления приложения с телефона (PACKAGE_FULLY_REMOVED).\n  — В редакторе папки любые удалённые или скрытые пакеты больше не пропадают из списка, а показываются наверху с пометкой «(удалено)» и снимаются в 1 тап.\n• Размер APK: 10.33 МБ (968/968 автотестов пройдено, 12 языков)."
+  "changelog": "✨ OriginOS Studio 4.4.13 — Новый раздел «Тематические» в каталоге, 10 аниме-иконпаков и 11 аниме-статус-баров\n\n• Каталог · Раздел «Тематические» (33 пака):\n  — Выделена отдельная категория для авторских тематических иконпаков (системные и минималистичные паки остались в «Иконпаки»).\n  — Добавлены 10 новых нативных APK-иконпаков Midnight Full (по 10 286 иконок, 28 837 привязок): Bleach, Chainsaw Man, Death Note, Demon Slayer, Edgerunners, Naruto, One Piece, Solo Leveling, Attack on Titan, Tokyo Ghoul.\n  — Туда же перенесены Warhammer 40K Relics (12 паков), Vice Coast (APK + 4 .itz), Eclipse (APK + .itz), Cyberpunk, EVA и Outlaw (2 APK).\n• Конструктор Статус-бара · Категория «Аниме» (11 полных наборов):\n  — Встроены Bleach, Chainsaw Man, Death Note, Demon Slayer, Edgerunners, Jujutsu Kaisen, Naruto, One Piece, Solo Leveling, Attack on Titan и Tokyo Ghoul (638 новых PNG).\n  — Каждый набор включает 40 кадров батареи 88×44 (20 обычных + 20 зарядки), Wi-Fi, мобильную сеть, 7 системных значков IPSUI, Bluetooth и VPN — включается в 1 тап или собирается по частям.\n  — Итого в движке: 72 стиля батареи, 51 набор Wi-Fi, 73 набора сети, 27 IPSUI, 23 VPN и 22 Bluetooth.\n• Размер APK: 11.64 МБ (970/970 автотестов пройдено, 12 языков)."
 }
