@@ -1,6 +1,226 @@
 {
   "items": [
     {
+      "id": "apk_h3h_bleach_midnight",
+      "kind": "iconpack",
+      "themed": true,
+      "title": "Bleach: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле Bleach: белые клинки и огненные акценты Шинигами на обсидиане",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Bleach-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.bleachmidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_bleach_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_bleach_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_bleach_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_bleach_midnight_3.png"
+      ],
+      "primaryColor": "#111015",
+      "accentColor": "#FF7A18",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 76847359,
+      "tags": "bleach блич anime аниме shinigami ichigo bankai midnight amoled dark apk нативный иконпак тематические"
+    },
+    {
+      "id": "apk_h3h_chainsaw_midnight",
+      "kind": "iconpack",
+      "themed": true,
+      "title": "Chainsaw Man: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле Человека-бензопилы: стальные зубья и грубая штриховка на тёмном фоне",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Chainsaw-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.chainsawmidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_chainsaw_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_chainsaw_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_chainsaw_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_chainsaw_midnight_3.png"
+      ],
+      "primaryColor": "#170F0A",
+      "accentColor": "#F59E0B",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 79124735,
+      "tags": "chainsaw man человек бензопила denji pochita anime аниме manga манга midnight amoled dark apk нативный иконпак тематические"
+    },
+    {
+      "id": "apk_h3h_death_note_midnight",
+      "kind": "iconpack",
+      "themed": true,
+      "title": "Death Note: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле Тетради смерти: листы с готикой L и алыми брызгами на чёрном фоне",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Death-Note-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.deathnotemidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_death_note_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_death_note_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_death_note_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_death_note_midnight_3.png"
+      ],
+      "primaryColor": "#140B0E",
+      "accentColor": "#DC2626",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 77768959,
+      "tags": "death note тетрадь смерти kira light ryuk l anime аниме готика gothic midnight amoled dark apk нативный иконпак тематические"
+    },
+    {
+      "id": "apk_h3h_demon_slayer_midnight",
+      "kind": "iconpack",
+      "themed": true,
+      "title": "Demon Slayer: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле Клинка, рассекающего демонов: японская гравюра волн Дыхания Воды",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Demon-Slayer-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.demonslayermidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_demon_slayer_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_demon_slayer_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_demon_slayer_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_demon_slayer_midnight_3.png"
+      ],
+      "primaryColor": "#081B1E",
+      "accentColor": "#22D3EE",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 73218303,
+      "tags": "demon slayer клинок рассекающий демонов kimetsu no yaiba tanjiro anime аниме волны ukiyo-e midnight amoled dark apk нативный иконпак тематические"
+    },
+    {
+      "id": "apk_h3h_edgerunners_midnight",
+      "kind": "iconpack",
+      "themed": true,
+      "title": "Edgerunners: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле Cyberpunk: Edgerunners: неоновый глич, циан и маджента ночного Найт-Сити",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Edgerunners-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.edgerunnersmidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_edgerunners_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_edgerunners_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_edgerunners_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_edgerunners_midnight_3.png"
+      ],
+      "primaryColor": "#0D1117",
+      "accentColor": "#F43F5E",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 74721535,
+      "tags": "edgerunners cyberpunk бегущие по краю lucy david night city anime аниме neon неон glitch midnight amoled dark apk нативный иконпак тематические"
+    },
+    {
+      "id": "apk_h3h_naruto_midnight",
+      "kind": "iconpack",
+      "themed": true,
+      "title": "Naruto: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле Наруто: свитки шиноби с алыми печатями и голубой чакрой на тёмном фоне",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Naruto-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.narutomidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_naruto_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_naruto_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_naruto_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_naruto_midnight_3.png"
+      ],
+      "primaryColor": "#110E17",
+      "accentColor": "#38BDF8",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 75618559,
+      "tags": "naruto наруто shinobi chakra rasengan konoha anime аниме midnight amoled dark apk нативный иконпак тематические"
+    },
+    {
+      "id": "apk_h3h_one_piece_midnight",
+      "kind": "iconpack",
+      "themed": true,
+      "title": "One Piece: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле Ван-Пис: старинные морские карты Гранд Лайн и штормовые волны",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/One-Piece-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.onepiecemidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_one_piece_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_one_piece_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_one_piece_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_one_piece_midnight_3.png"
+      ],
+      "primaryColor": "#0B131E",
+      "accentColor": "#38BDF8",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 77109503,
+      "tags": "one piece ван пис luffy grand line pirates пираты карты море anime аниме midnight amoled dark apk нативный иконпак тематические"
+    },
+    {
+      "id": "apk_h3h_solo_leveling_midnight",
+      "kind": "iconpack",
+      "themed": true,
+      "title": "Solo Leveling: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле Поднятия уровня в одиночку: фиолетовое пламя Теневого Монарха",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Solo-Leveling-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.sololevelingmidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_solo_leveling_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_solo_leveling_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_solo_leveling_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_solo_leveling_midnight_3.png"
+      ],
+      "primaryColor": "#0F0A1F",
+      "accentColor": "#A855F7",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 76617983,
+      "tags": "solo leveling поднятие уровня в одиночку sung jinwoo arise shadow monarch anime аниме manhwa манхва фиолетовый midnight amoled dark apk нативный иконпак тематические"
+    },
+    {
+      "id": "apk_h3h_titan_midnight",
+      "kind": "iconpack",
+      "themed": true,
+      "title": "Attack on Titan: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле Атаки Титанов: сине-белые Крылья Свободы Разведкорпуса на обсидиане",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Titan-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.titanmidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_titan_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_titan_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_titan_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_titan_midnight_3.png"
+      ],
+      "primaryColor": "#0F1612",
+      "accentColor": "#60A5FA",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 76019967,
+      "tags": "attack on titan атака титанов shingeki no kyojin wings of freedom разведкорпус anime аниме midnight amoled dark apk нативный иконпак тематические"
+    },
+    {
+      "id": "apk_h3h_tokyo_ghoul_midnight",
+      "kind": "iconpack",
+      "themed": true,
+      "title": "Tokyo Ghoul: Midnight (APK)",
+      "subtitle": "Нативный APK-иконпак (10 286 иконок, 28 837 привязок) в стиле Токийского гуля: алые кагунэ и контрастные белые силуэты на чёрном фоне",
+      "author": "@Holy3holy-dev",
+      "downloadUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/catalog-apk-v1/Tokyo-Ghoul-Midnight-Full.apk",
+      "packageName": "studio.h3h.icons.tokyoghoulmidnightfull",
+      "sampleIconUrls": [
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_tokyo_ghoul_midnight_0.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_tokyo_ghoul_midnight_1.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_tokyo_ghoul_midnight_2.png",
+        "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog_previews/apk_h3h_tokyo_ghoul_midnight_3.png"
+      ],
+      "primaryColor": "#14090D",
+      "accentColor": "#EF4444",
+      "iconStyle": 1,
+      "darkPreset": true,
+      "sizeBytes": 74639615,
+      "tags": "tokyo ghoul токийский гуль kaneki kagune anime аниме красный midnight amoled dark apk нативный иконпак тематические"
+    },
+    {
       "id": "apk_h3h_vice_coast_midnight",
       "kind": "iconpack",
       "title": "Vice Coast 2: Midnight (APK)",
@@ -19,7 +239,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 97163519,
-      "tags": "vice coast gta6 gta 6 vice city neon неон закат пальмы midnight amoled dark apk нативный иконпак 10000 28000"
+      "tags": "vice coast gta6 gta 6 vice city neon неон закат пальмы midnight amoled dark apk нативный иконпак 10000 28000",
+      "themed": true
     },
     {
       "id": "apk_h3h_cyberpunk_midnight",
@@ -40,7 +261,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 68217087,
-      "tags": "cyberpunk киберпанк 2077 night city neon неон техно yellow cyan midnight dark amoled apk нативный иконпак"
+      "tags": "cyberpunk киберпанк 2077 night city neon неон техно yellow cyan midnight dark amoled apk нативный иконпак",
+      "themed": true
     },
     {
       "id": "apk_h3h_eva_midnight",
@@ -61,7 +283,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 69314815,
-      "tags": "eva evangelion евангелион unit 01 anime аниме mecha меха purple green midnight dark amoled apk нативный иконпак"
+      "tags": "eva evangelion евангелион unit 01 anime аниме mecha меха purple green midnight dark amoled apk нативный иконпак",
+      "themed": true
     },
     {
       "id": "apk_h3h_outlaw_frontier",
@@ -82,7 +305,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 78625023,
-      "tags": "outlaw frontier rdr red dead western вестерн дикий запад vintage винтаж ретро dark apk нативный иконпак"
+      "tags": "outlaw frontier rdr red dead western вестерн дикий запад vintage винтаж ретро dark apk нативный иконпак",
+      "themed": true
     },
     {
       "id": "apk_h3h_outlaw_midnight",
@@ -103,7 +327,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 78366975,
-      "tags": "outlaw midnight rdr red dead western вестерн дикий запад красные темные dark amoled apk нативный иконпак"
+      "tags": "outlaw midnight rdr red dead western вестерн дикий запад красные темные dark amoled apk нативный иконпак",
+      "themed": true
     },
     {
       "id": "apk_h3h_eclipse_plain",
@@ -124,7 +349,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 103920456,
-      "tags": "eclipse затмение готика гравюра чб монохром серебро amoled dark plain без рамок apk нативный иконпак"
+      "tags": "eclipse затмение готика гравюра чб монохром серебро amoled dark plain без рамок apk нативный иконпак",
+      "themed": true
     },
     {
       "id": "itz_vice_coast_2_clear",
@@ -144,7 +370,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 126363241,
-      "tags": "vice coast gta6 gta 6 vice city neon неон закат пальмы clear прозрачные без фона 16000 itz"
+      "tags": "vice coast gta6 gta 6 vice city neon неон закат пальмы clear прозрачные без фона 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_vice_coast_2_midnight",
@@ -164,7 +391,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 141152675,
-      "tags": "vice coast gta6 gta 6 vice city neon неон закат пальмы midnight amoled dark темные 16000 itz"
+      "tags": "vice coast gta6 gta 6 vice city neon неон закат пальмы midnight amoled dark темные 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_vice_coast_2_lite_clear",
@@ -184,7 +412,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 35014815,
-      "tags": "vice coast gta6 gta 6 vice city lite clear прозрачные легкая 613 itz"
+      "tags": "vice coast gta6 gta 6 vice city lite clear прозрачные легкая 613 itz",
+      "themed": true
     },
     {
       "id": "itz_vice_coast_2_lite_midnight",
@@ -204,7 +433,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 27553918,
-      "tags": "vice coast gta6 gta 6 vice city lite midnight dark amoled легкая 613 itz"
+      "tags": "vice coast gta6 gta 6 vice city lite midnight dark amoled легкая 613 itz",
+      "themed": true
     },
     {
       "id": "itz_eclipse_3_2_plain",
@@ -224,7 +454,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 159556021,
-      "tags": "eclipse затмение готика гравюра чб монохром amoled dark 16000 frameless plain itz"
+      "tags": "eclipse затмение готика гравюра чб монохром amoled dark 16000 frameless plain itz",
+      "themed": true
     },
     {
       "id": "itz_relics_ultramarines_plain",
@@ -244,7 +475,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 193271517,
-      "tags": "warhammer wh40k relics ultramarines ультрамарины plain без рамок 16000 itz"
+      "tags": "warhammer wh40k relics ultramarines ультрамарины plain без рамок 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_relics_ultramarines_round",
@@ -264,7 +496,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 225982490,
-      "tags": "warhammer wh40k relics ultramarines ультрамарины round круглые медальоны 16000 itz"
+      "tags": "warhammer wh40k relics ultramarines ультрамарины round круглые медальоны 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_relics_ultramarines_square",
@@ -284,7 +517,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 205352340,
-      "tags": "warhammer wh40k relics ultramarines ультрамарины square квадратные рамки 16000 itz"
+      "tags": "warhammer wh40k relics ultramarines ультрамарины square квадратные рамки 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_relics_guard_plain",
@@ -304,7 +538,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 171377780,
-      "tags": "warhammer wh40k relics guard astra militarum гвардия plain без рамок 16000 itz"
+      "tags": "warhammer wh40k relics guard astra militarum гвардия plain без рамок 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_relics_guard_round",
@@ -324,7 +559,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 202158278,
-      "tags": "warhammer wh40k relics guard astra militarum гвардия round круглые 16000 itz"
+      "tags": "warhammer wh40k relics guard astra militarum гвардия round круглые 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_relics_guard_square",
@@ -344,7 +580,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 186271171,
-      "tags": "warhammer wh40k relics guard astra militarum гвардия square квадратные 16000 itz"
+      "tags": "warhammer wh40k relics guard astra militarum гвардия square квадратные 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_relics_necrons_plain",
@@ -364,7 +601,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 181265587,
-      "tags": "warhammer wh40k relics necrons некроны неон зеленые plain без рамок 16000 itz"
+      "tags": "warhammer wh40k relics necrons некроны неон зеленые plain без рамок 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_relics_necrons_round",
@@ -384,7 +622,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 218732006,
-      "tags": "warhammer wh40k relics necrons некроны round круглые 16000 itz"
+      "tags": "warhammer wh40k relics necrons некроны round круглые 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_relics_necrons_square",
@@ -404,7 +643,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 194426308,
-      "tags": "warhammer wh40k relics necrons некроны square квадратные 16000 itz"
+      "tags": "warhammer wh40k relics necrons некроны square квадратные 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_relics_orks_plain",
@@ -424,7 +664,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 178478005,
-      "tags": "warhammer wh40k relics orks орки waaagh красные plain без рамок 16000 itz"
+      "tags": "warhammer wh40k relics orks орки waaagh красные plain без рамок 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_relics_orks_round",
@@ -444,7 +685,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 214883100,
-      "tags": "warhammer wh40k relics orks орки round круглые 16000 itz"
+      "tags": "warhammer wh40k relics orks орки round круглые 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_relics_orks_square",
@@ -464,7 +706,8 @@
       "iconStyle": 1,
       "darkPreset": true,
       "sizeBytes": 190500406,
-      "tags": "warhammer wh40k relics orks орки square квадратные 16000 itz"
+      "tags": "warhammer wh40k relics orks орки square квадратные 16000 itz",
+      "themed": true
     },
     {
       "id": "itz_oneyou_adaptive",
