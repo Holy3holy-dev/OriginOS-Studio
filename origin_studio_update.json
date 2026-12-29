@@ -1,10 +1,10 @@
 {
-  "versionCode": 40416,
-  "versionName": "4.4.16",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.16/OriginOS-Studio-4.4.16.apk",
-  "apkSizeBytes": 12240328,
-  "sha256": "7DD54F2CE3A3C5A308EA684230D9D7B026212B7E51410DAC1E1E4AF3F33C626D",
+  "versionCode": 40417,
+  "versionName": "4.4.17",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.17/OriginOS-Studio-4.4.17.apk",
+  "apkSizeBytes": 12246736,
+  "sha256": "F572092FF4ECDED21D087602375A168614669D8AE8F32FB8B3E64E5E612CC07C",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.4.16 — Полное исправление бага «усик» жидкого стекла в BBKLauncher2 (CN + Global Root / Xposed)\n\n• Root / Xposed · Устранено сжатие летящей иконки в узкую полоску («усик»):\n  — При программном снимке летящей иконки VivoFloatingIconView стеклянные Drawable (включая сторонние borderless-иконпаки и Календарь) отдают скруглённую стеклянную карточку (alpha = 232 > 210) строго в границах стекла с сохранением maskPadding и чистым глифом с alpha = 255 поверх.\n• Root / Xposed · Устранено зависание пустой иконки после свайпа домой:\n  — setAlpha(int) и invalidateSelf() переведены на потокобезопасную работу с фоновым AnimLooper (VivoAsyncAnimBoost), исключая потерю перерисовки.\n• Root / Xposed · Убран пустой стеклянный квадрат во время полёта:\n  — Необфусцированная синхронизация через Drawable.setAlpha(int) (работает на любых сборках BBKLauncher2 независимо от R8) с полным снятием материала (clearMaterial + resetDisplayListForMaterial) на время полёта и мгновенным возвратом стекла при посадке или прерывании жеста.\n• Размер APK: 11.67 МБ (979/979 автотестов пройдено, 12 языков)."
+  "changelog": "✨ OriginOS Studio 4.4.17 — Поддержка OriginOS 6 для скрытых сеток, ресайза виджетов и исправленной док-панели (Root / Xposed)\n\n• Root / Xposed · Полный порт на OriginOS 6 (Android 16, BBKLauncher2 16.0.0.672 / 16.0.0.673) + OriginOS 7:\n  — Разблокировка скрытых заводских сеток (4×5 · 5×6 · 5×7 рядом со штатными 4×6 · 4×7 · 5×9) без чёрного экрана: 2-проходное заполнение всех таблиц UIParamsManager (a4.h / k5.h) для всех screenState = 1, 2, 4, 5 (CN и Global) и хук getPreviewLayoutType().\n  — Свободный ресайз любых виджетов (1×1 — весь экран) портирован на OriginOS 6 (d9.g / d9.h).\n• Root / Xposed · Исправлена расширенная док-панель (6–7 иконок) на OriginOS 6 и OriginOS 7:\n  — Устранена поломка дока и пустое пространство справа: при 4–5 иконках сетка HotseatCellLayout не раздувается, сохраняется нативное центрирование и штатное сжатие при удалении иконок.\n  — Снят системный хардкод Math.min(count, 5) в Hotseat.Z2 (OS7) / Hotseat.w2 (OS6) перед a9 / b7, благодаря чему при 6–7 иконках корректно считаются отступы и ширина капсулы дока.\n• Размер APK: 11.68 МБ (984/984 автотестов пройдено, 12 языков)."
 }
