@@ -1,10 +1,10 @@
 {
-  "versionCode": 40427,
-  "versionName": "4.4.27",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.27/OriginOS-Studio-4.4.27.apk",
-  "apkSizeBytes": 12419152,
-  "sha256": "719CA4B794BC663304E67B2CDF3395CAFDC766619D903711693C09633DCFEE52",
+  "versionCode": 40428,
+  "versionName": "4.4.28",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.28/OriginOS-Studio-4.4.28.apk",
+  "apkSizeBytes": 12421188,
+  "sha256": "5FD1DF9797FD89A973FF7CFF7320E97945C7674ACD63DCCF5A4067D587E5A612",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.4.27 — Фикс круглых папок 1×1 / 2×2 и пропавшего фона папок 1×2 на Global (Android 16 / OriginOS 6)\n\n• Защита от сброса радиуса углов папок при сбросе иконок в сток (Global):\n  — Добавлена отложенная страховка радиуса restore_icons_guard (1.6с и 4.2с) против позднего сброса theme_icons_radius_explore=0 из BBKTheme, дописан пропущенный variable_icons_raduis=46, разделены права WRITE_SETTINGS / WRITE_SECURE_SETTINGS и добавлен сброс KEY_FOLDER_CORNER_STYLE.\n• Однокнопочный ремонт и баннер на Главной (Global):\n  — При залипании системного радиуса в круг (0) на Главной появляется компактная карточка «Починить круглые папки (1×1 / 2×2 / 1×2)».\n  — Кнопка сначала сама программно восстанавливает радиус с честным read-back; если Android 16 заблокировал Settings.System (restricted-sys-key), открывает понятную 2-шаговую инструкцию с прямым переходом в системный экран стиля значков (ThemeIconStyleSetting / LauncherSettingsIconTypePreference) и в «Темы» (i Theme).\n• Включает все исправления SDR → HDR и Global AOD из v4.4.26 и поддержку OriginOS 7 (17.2.16.9) из v4.4.25.\n• Размер APK: 11.84 МБ (1025/1025 автотестов пройдено, 12 языков)."
+  "changelog": "✨ OriginOS Studio 4.4.28 — Фикс отключения SDR → HDR и тёмно-синего оттенка экрана на Android 16 / OriginOS 6–7\n\n• Прямое управление системным контроллером SDR → HDR (vivo_display_enhance, type=7):\n  — Переключение главного тумблера SDR → HDR, отдельных плееров и кнопки «Сток» теперь обращается напрямую к системному Binder VivoDisplayEnhanceManager (в обход restricted-sys-key и блокировки Settings.System на Android 16/17), одновременно корректно сбрасывая цветовой LUT в SurfaceFlinger.\n• Устранение тёмно-синих вспышек при гашении экрана:\n  — Закрыт рассинхрон между Settings.System и Settings.Secure (sdr2hdr_software_enable), а при выключении дополнительно гасится аппаратный ключ sdr2hdr_hardware_user_switch_setting.\n• Прямой переход в системный экран «Визуальное улучшение»:\n  — Кнопка «Открыть «Улучшение видео» в системе» теперь сразу открывает экспортируемый экран Settings$EnhancedDisplaySettingsActivity (com.vivo.settings.action.ENHANCED_DISPLAY) без Root и без Shizuku.\n• Включает все исправления круглых папок 1×1/2×2/1×2 из v4.4.27 и Global AOD из v4.4.26.\n• Размер APK: 11.85 МБ (1025/1025 автотестов пройдено, 12 языков)."
 }
