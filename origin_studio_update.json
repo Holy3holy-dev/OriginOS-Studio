@@ -1,10 +1,10 @@
 {
-  "versionCode": 40428,
-  "versionName": "4.4.28",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.28/OriginOS-Studio-4.4.28.apk",
-  "apkSizeBytes": 12421188,
-  "sha256": "5FD1DF9797FD89A973FF7CFF7320E97945C7674ACD63DCCF5A4067D587E5A612",
+  "versionCode": 40429,
+  "versionName": "4.4.29",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.29/OriginOS-Studio-4.4.29.apk",
+  "apkSizeBytes": 12433140,
+  "sha256": "4ECFC1B4A4C48ECA69FEDB47FCC6A3B7FC72A0C479936ECE08F6997B88458D65",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.4.28 — Фикс отключения SDR → HDR и тёмно-синего оттенка экрана на Android 16 / OriginOS 6–7\n\n• Прямое управление системным контроллером SDR → HDR (vivo_display_enhance, type=7):\n  — Переключение главного тумблера SDR → HDR, отдельных плееров и кнопки «Сток» теперь обращается напрямую к системному Binder VivoDisplayEnhanceManager (в обход restricted-sys-key и блокировки Settings.System на Android 16/17), одновременно корректно сбрасывая цветовой LUT в SurfaceFlinger.\n• Устранение тёмно-синих вспышек при гашении экрана:\n  — Закрыт рассинхрон между Settings.System и Settings.Secure (sdr2hdr_software_enable), а при выключении дополнительно гасится аппаратный ключ sdr2hdr_hardware_user_switch_setting.\n• Прямой переход в системный экран «Визуальное улучшение»:\n  — Кнопка «Открыть «Улучшение видео» в системе» теперь сразу открывает экспортируемый экран Settings$EnhancedDisplaySettingsActivity (com.vivo.settings.action.ENHANCED_DISPLAY) без Root и без Shizuku.\n• Включает все исправления круглых папок 1×1/2×2/1×2 из v4.4.27 и Global AOD из v4.4.26.\n• Размер APK: 11.85 МБ (1025/1025 автотестов пройдено, 12 языков)."
+  "changelog": "🎄 OriginOS Studio 4.4.29 — Новогоднее оформление «Зимнее Ателье» (отключается в настройках)\n\n• Праздничное оформление интерфейса:\n  — Векторная световая гирлянда с мягким радиальным свечением и плавным «дыханием» огоньков вдоль стеклянной шапки.\n  — 3-слойный живой снегопад с 6-лучевыми векторными кристаллами-снежинками (0 аллокаций в кадре, пауза в фоне, поддержка Reduced Motion, адаптация под Dark, AMOLED и Light).\n  — Фирменная новогодняя шапочка на логотипе в шапке, еловые веточки с шариками в углах превью и золотисто-ледяной акцент стеклянных кромок.\n• Управление в 1 тап:\n  — Добавлен тумблер «Новогоднее оформление» в «Система → Оформление» (и в поиске по настройкам) с плавным переключением и сохранением выбора; локализовано на все 12 языков.\n• Включает все исправления SDR → HDR и тёмно-синего оттенка экрана (v4.4.28) и круглых папок 1×1/2×2/1×2 (v4.4.27).\n• Размер APK: 11.86 МБ (1028/1028 автотестов пройдено, 12 языков)."
 }
