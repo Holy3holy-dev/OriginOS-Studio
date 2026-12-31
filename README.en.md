@@ -8,7 +8,7 @@
   <p><strong>Unified customization studio for vivo and iQOO smartphones without root (CN OriginOS &amp; Global Funtouch OS)</strong></p>
 
   <p>
-    <a href="https://github.com/Holy3holy-dev/OriginOS-Studio/releases/tag/v4.4.25"><img src="https://img.shields.io/badge/Release-v4.4.25-6D28D9?style=for-the-badge" alt="Release v4.4.25" /></a>
+    <a href="https://github.com/Holy3holy-dev/OriginOS-Studio/releases/tag/v4.4.26"><img src="https://img.shields.io/badge/Release-v4.4.26-6D28D9?style=for-the-badge" alt="Release v4.4.26" /></a>
     <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/CN_%2B_Global-Unified_APK-10B981?style=for-the-badge" alt="CN + Global Unified" /></a>
     <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/Android-8.1_--_17-0284C7?style=for-the-badge" alt="Android 8.1-17" /></a>
     <a href="#installation--quick-start"><img src="https://img.shields.io/badge/Root-Not_Required-F59E0B?style=for-the-badge" alt="No Root" /></a>
@@ -18,16 +18,16 @@
 
 ---
 
-## Download OriginOS Studio 4.4.25
+## Download OriginOS Studio 4.4.26
 
 No more choosing between four separate builds (**CN Stable**, **CN Beta**, **Global Stable**, and **Global Beta**) — starting with **4.0.0**, everything is unified into a **single APK** with automatic firmware region detection, cloud compatibility profiles, UI 4.0 at 120 Hz, and **12 languages**.
 
 | Version | Firmware | Size | Download |
 | --- | --- | --- | --- |
-| **`v4.4.25`** *(build `40425`)* | **OriginOS CN 4–7** &amp; **Global Funtouch OS / OriginOS** | `11.83 MB` | **[⬇ Download OriginOS-Studio-4.4.25.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.25/OriginOS-Studio-4.4.25.apk)** |
+| **`v4.4.26`** *(build `40426`)* | **OriginOS CN 4–7** &amp; **Global Funtouch OS / OriginOS** | `11.83 MB` | **[⬇ Download OriginOS-Studio-4.4.26.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.26/OriginOS-Studio-4.4.26.apk)** |
 
-- **SHA-256:** `60C1BBB32B9E282364CAAF2FFC85673EE322DDDAEF9029DD742070DEC688DDBF` ([verify `.sha256`](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.25/OriginOS-Studio-4.4.25.apk.sha256))
-- **[v4.4.25 Release Page &amp; Archive (GitHub Releases)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases)**
+- **SHA-256:** `B474E993BE729B5119FF5BBCFAAE5691B23CBD198ECEBE8741B89678E7569EEC` ([verify `.sha256`](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.26/OriginOS-Studio-4.4.26.apk.sha256))
+- **[v4.4.26 Release Page &amp; Archive (GitHub Releases)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases)**
 
 > [!IMPORTANT]
 > **Upgrading from older builds:**
