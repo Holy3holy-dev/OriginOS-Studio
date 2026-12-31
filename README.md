@@ -8,7 +8,7 @@
   <p><strong>Единый центр кастомизации смартфонов vivo и iQOO без root-прав (CN OriginOS &amp; Global Funtouch OS)</strong></p>
 
   <p>
-    <a href="https://github.com/Holy3holy-dev/OriginOS-Studio/releases/tag/v4.4.21"><img src="https://img.shields.io/badge/Release-v4.4.21-6D28D9?style=for-the-badge" alt="Release v4.4.21" /></a>
+    <a href="https://github.com/Holy3holy-dev/OriginOS-Studio/releases/tag/v4.4.22"><img src="https://img.shields.io/badge/Release-v4.4.22-6D28D9?style=for-the-badge" alt="Release v4.4.22" /></a>
     <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/CN_%2B_Global-Unified_APK-10B981?style=for-the-badge" alt="CN + Global Unified" /></a>
     <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/Android-8.1_--_17-0284C7?style=for-the-badge" alt="Android 8.1-17" /></a>
     <a href="#установка-и-быстрый-старт"><img src="https://img.shields.io/badge/Root-Не_требуется-F59E0B?style=for-the-badge" alt="No Root" /></a>
@@ -18,16 +18,16 @@
 
 ---
 
-## Скачать OriginOS Studio 4.4.21
+## Скачать OriginOS Studio 4.4.22
 
 Больше не нужно выбирать между четырьмя отдельными версиями (**CN Stable**, **CN Beta**, **Global Stable** и **Global Beta**) — начиная с **4.0.0** все прошивки объединены в **один единый APK** с автоопределением региона прошивки, облачными профилями совместимости и поддержкой **12 языков**.
 
 | Версия | Прошивки | Размер | Скачать |
 | --- | --- | --- | --- |
-| **`v4.4.21`** *(build `40421`)* | **OriginOS CN 4–7** &amp; **Global Funtouch OS / OriginOS** | `11.79 МБ` | **[⬇ Скачать OriginOS-Studio-4.4.21.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.21/OriginOS-Studio-4.4.21.apk)** |
+| **`v4.4.22`** *(build `40422`)* | **OriginOS CN 4–7** &amp; **Global Funtouch OS / OriginOS** | `11.82 МБ` | **[⬇ Скачать OriginOS-Studio-4.4.22.apk](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.22/OriginOS-Studio-4.4.22.apk)** |
 
-- **SHA-256:** `CFD09DAC37D43CCA0193F65E7028B3ECD8C31D4072E826CE50C24BBE0CC95C4F` ([проверить `.sha256`](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.21/OriginOS-Studio-4.4.21.apk.sha256))
-- **[Страница релиза v4.4.21 и все прошлые версии (GitHub Releases)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases)**
+- **SHA-256:** `FBADE9F822C2780E57515BB23297BBD61365914DF6FB9F2D99F9E8873605982E` ([проверить `.sha256`](https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.22/OriginOS-Studio-4.4.22.apk.sha256))
+- **[Страница релиза v4.4.22 и все прошлые версии (GitHub Releases)](https://github.com/Holy3holy-dev/OriginOS-Studio/releases)**
 
 > [!IMPORTANT]
 > **Как обновиться со старых версий:**
