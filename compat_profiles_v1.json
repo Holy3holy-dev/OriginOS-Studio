@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "profileVersion": "1.2",
-  "updatedAt": "2026-12-19",
+  "profileVersion": "1.3",
+  "updatedAt": "2027-01-01",
   "regions": {
     "cn": {
       "forceFreeLicenseFlagsOnStatusBar": true,
@@ -10,7 +10,8 @@
       "globalFallbackCategoryOnHang": 1,
       "globalApplyHangTimeoutMs": 15000,
       "enableOriginOs7NativeApkPacks": true,
-      "allowCnId22MorphCards": false
+      "allowCnId22MorphCards": false,
+      "disabledFeatures": []
     },
     "global": {
       "forceFreeLicenseFlagsOnStatusBar": true,
@@ -19,7 +20,8 @@
       "globalFallbackCategoryOnHang": 1,
       "globalApplyHangTimeoutMs": 15000,
       "enableOriginOs7NativeApkPacks": false,
-      "allowCnId22MorphCards": false
+      "allowCnId22MorphCards": false,
+      "disabledFeatures": []
     },
     "pct_kz": {
       "forceFreeLicenseFlagsOnStatusBar": true,
@@ -28,7 +30,8 @@
       "globalFallbackCategoryOnHang": 1,
       "globalApplyHangTimeoutMs": 15000,
       "enableOriginOs7NativeApkPacks": true,
-      "allowCnId22MorphCards": false
+      "allowCnId22MorphCards": false,
+      "disabledFeatures": []
     }
   },
   "overrides": [
