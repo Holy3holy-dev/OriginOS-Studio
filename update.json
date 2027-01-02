@@ -1,10 +1,10 @@
 {
-  "versionCode": 40433,
-  "versionName": "4.4.33",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.33/OriginOS-Studio-4.4.33.apk",
-  "apkSizeBytes": 12610088,
-  "sha256": "EC16D3CE634A939D4CBDA8179358278FD6FB84709199E28A301B6D5C5FCF3788",
+  "versionCode": 40434,
+  "versionName": "4.4.34",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.34/OriginOS-Studio-4.4.34.apk",
+  "apkSizeBytes": 12618088,
+  "sha256": "02C3936E272DC647AE2C7C95FFA999A472397165654B543411716372CAABD50D",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "🔒 OriginOS Studio 4.4.33 — Хотфикс позиции пилюли Now Bar на блокировке\n\n• Исправлено перекрытие сканера отпечатка: пилюля Now Bar по умолчанию перенесена в самый низ экрана между кнопками Телефона и Камеры (36 dp вместо 150 dp).\n• Компактнее ширина заголовка пилюли (135 dp вместо 220 dp), чтобы не задевать боковые иконки.\n• В карточке Now Bar добавлен выбор позиции: «Внизу (между кнопками)» или «Выше отпечатка» (265 dp).\n• Размер APK: 12.03 МБ (12 языков)."
+  "changelog": "✨ OriginOS Studio 4.4.34 — Живое стекло и анимации Острова у камеры и Now Bar\n\n• Живое стекло (Liquid Glass) и аппаратное размытие фона (Android 12+) для раскрытого меню у камеры, меню перетаскивания и карточки Now Bar на экране блокировки.\n• Плавное пружинное раскрытие и сворачивание карточек с мягким эффектом фокусировки, выезд уведомлений PEEK и уважение Reduced Motion.\n• Скользящие стеклянные вкладки «Сейчас · Управление · Приложения» с живым перетаскиванием страниц за пальцем и вытягивающимися точками.\n• Тактильное сжатие плиток + хаптик, автоконтраст иконок на светлых акцентах, стеклянные кнопки-пилюли и бейдж таймера в Now Bar, ледяная пилюля на блокировке с пульсирующей точкой.\n• Размер APK: 12.03 МБ (12 языков)."
 }
