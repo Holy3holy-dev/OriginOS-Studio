@@ -1,10 +1,10 @@
 {
-  "versionCode": 40435,
-  "versionName": "4.4.35",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.35/OriginOS-Studio-4.4.35.apk",
-  "apkSizeBytes": 12620380,
-  "sha256": "993B1866793F1D28BB74203A0EE6BDECD839D87E0F16DCD859E525F57C180675",
+  "versionCode": 40436,
+  "versionName": "4.4.36",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.36/OriginOS-Studio-4.4.36.apk",
+  "apkSizeBytes": 12643348,
+  "sha256": "9FFF7E6A7854DF7A08B3D94AB6E8372F73D7154049FFB62BC6ADAC221B61A609",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "🛠️ OriginOS Studio 4.4.35 — Исправления AOD (CN OriginOS 7 / Android 17) и Global Android 16\n\n• CN OriginOS 7 / Android 17 AOD: штатный стиль 351/352 без ложного предупреждения о рассинхроне; при блокировке Settings.System прошивкой принудительный сброс больше не перекашивает Settings.Secure и подсказывает перезагрузку.\n• Global Android 16: поддержка multi-user хранилища и автоматический резервный каталог Download/OriginOS-Studio при блокировке Android/data/com.bbk.theme (применение иконок, восстановление и шрифты).\n• Понятная подсказка при сбое создания каталога тем (первый запуск «Тем» Vivo + «Доступ ко всем файлам») и английский перевод ошибок помощника AOD/блокировки.\n• Размер APK: 12.04 МБ (12 языков)."
+  "changelog": "✨ OriginOS Studio 4.4.36 — Остров у камеры 2.0 (AMOLED, свой цвет и картинка, размеры, фото и быстрый ответ)\n\n• 4 стиля оформления Острова и Now Bar: Живое стекло, Чистый AMOLED (#000000), Свой цвет фона и акцента, Своя картинка из галереи с ползунком затемнения.\n• Регулировка размеров Острова (ширина капсулы 70–160%, ширина карточки 75–108%) и плавный сдвиг высоты пилюли Now Bar на блокировке (16–420 dp + 3 пресета).\n• Уведомления мессенджеров (Telegram, WhatsApp) у камеры: аватарка, просмотр присланных фотографий прямо в карточке и встроенное поле быстрого ответа.\n• Мгновенное (0 мс) скрытие пилюли блокировки при разблокировке, надёжный отклик нажатия пальцем на камеру после отпечатка и фильтр видео в чатах.\n• Размер APK: 12.06 МБ (12 языков)."
 }
