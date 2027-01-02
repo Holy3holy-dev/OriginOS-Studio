@@ -1,10 +1,10 @@
 {
-  "versionCode": 40432,
-  "versionName": "4.4.32",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.32/OriginOS-Studio-4.4.32.apk",
-  "apkSizeBytes": 12607436,
-  "sha256": "6CE5E60B8EF5F549AD1F8E38275C3E5F5127C8D1751ED4F30B8D296F15F3D8C1",
+  "versionCode": 40433,
+  "versionName": "4.4.33",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.33/OriginOS-Studio-4.4.33.apk",
+  "apkSizeBytes": 12610088,
+  "sha256": "EC16D3CE634A939D4CBDA8179358278FD6FB84709199E28A301B6D5C5FCF3788",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "🏝 OriginOS Studio 4.4.32 — Многостраничное меню камеры и Now Bar на блокировке\n\n• Многостраничное меню «Острова у камеры»:\n  — Свайп влево-вправо и точки-индикаторы между страницами «Сейчас», «Управление» и «Приложения».\n  — «Сейчас»: до 3 активных процессов (VPN, музыка, таймеры, загрузки, навигация) с живыми таймерами, прогрессом и кнопками действий.\n  — «Управление»: переключатели Wi-Fi, Bluetooth, фонарик, VPN, поворот + быстрые действия «Скриншот», «Блокировка», «Шторка», «Уведомления».\n  — «Приложения»: избранные иконки и полка перетащенных файлов.\n• Now Bar на экране блокировки:\n  — Пилюля активного процесса внизу экрана блокировки с раскрытием карточки, кнопками, приватностью (VISIBILITY_PRIVATE) и списком исключений.\n  — Постоянный чип из строки состояния убран.\n• Размер APK: 12.02 МБ (12 языков)."
+  "changelog": "🔒 OriginOS Studio 4.4.33 — Хотфикс позиции пилюли Now Bar на блокировке\n\n• Исправлено перекрытие сканера отпечатка: пилюля Now Bar по умолчанию перенесена в самый низ экрана между кнопками Телефона и Камеры (36 dp вместо 150 dp).\n• Компактнее ширина заголовка пилюли (135 dp вместо 220 dp), чтобы не задевать боковые иконки.\n• В карточке Now Bar добавлен выбор позиции: «Внизу (между кнопками)» или «Выше отпечатка» (265 dp).\n• Размер APK: 12.03 МБ (12 языков)."
 }
