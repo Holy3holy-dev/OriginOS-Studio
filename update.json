@@ -1,10 +1,10 @@
 {
-  "versionCode": 40434,
-  "versionName": "4.4.34",
-  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.34/OriginOS-Studio-4.4.34.apk",
-  "apkSizeBytes": 12618088,
-  "sha256": "02C3936E272DC647AE2C7C95FFA999A472397165654B543411716372CAABD50D",
+  "versionCode": 40435,
+  "versionName": "4.4.35",
+  "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.4.35/OriginOS-Studio-4.4.35.apk",
+  "apkSizeBytes": 12620380,
+  "sha256": "993B1866793F1D28BB74203A0EE6BDECD839D87E0F16DCD859E525F57C180675",
   "bannerUrl": "https://raw.githubusercontent.com/elementary/wallpapers/master/backgrounds/odin.jpg",
   "catalogUrl": "https://raw.githubusercontent.com/Holy3holy-dev/OriginOS-Studio/main/catalog.json",
-  "changelog": "✨ OriginOS Studio 4.4.34 — Живое стекло и анимации Острова у камеры и Now Bar\n\n• Живое стекло (Liquid Glass) и аппаратное размытие фона (Android 12+) для раскрытого меню у камеры, меню перетаскивания и карточки Now Bar на экране блокировки.\n• Плавное пружинное раскрытие и сворачивание карточек с мягким эффектом фокусировки, выезд уведомлений PEEK и уважение Reduced Motion.\n• Скользящие стеклянные вкладки «Сейчас · Управление · Приложения» с живым перетаскиванием страниц за пальцем и вытягивающимися точками.\n• Тактильное сжатие плиток + хаптик, автоконтраст иконок на светлых акцентах, стеклянные кнопки-пилюли и бейдж таймера в Now Bar, ледяная пилюля на блокировке с пульсирующей точкой.\n• Размер APK: 12.03 МБ (12 языков)."
+  "changelog": "🛠️ OriginOS Studio 4.4.35 — Исправления AOD (CN OriginOS 7 / Android 17) и Global Android 16\n\n• CN OriginOS 7 / Android 17 AOD: штатный стиль 351/352 без ложного предупреждения о рассинхроне; при блокировке Settings.System прошивкой принудительный сброс больше не перекашивает Settings.Secure и подсказывает перезагрузку.\n• Global Android 16: поддержка multi-user хранилища и автоматический резервный каталог Download/OriginOS-Studio при блокировке Android/data/com.bbk.theme (применение иконок, восстановление и шрифты).\n• Понятная подсказка при сбое создания каталога тем (первый запуск «Тем» Vivo + «Доступ ко всем файлам») и английский перевод ошибок помощника AOD/блокировки.\n• Размер APK: 12.04 МБ (12 языков)."
 }
